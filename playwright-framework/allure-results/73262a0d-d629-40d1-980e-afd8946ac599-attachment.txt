@@ -1,0 +1,283 @@
+[32mINFO    [0m framework:test_login.py:31 
+================================================================================
+[32mINFO    [0m framework:test_login.py:32 TEST STARTED
+[32mINFO    [0m framework:test_login.py:33 ================================================================================
+[32mINFO    [0m framework:test_login.py:237 
+🗺️  Starting Navigation Structure Test...
+
+[32mINFO    [0m framework:test_login.py:244 STEP 1: Launching Application
+[32mINFO    [0m framework:base_page.py:18 Opening URL: https://www.inheritx.com
+[32mINFO    [0m framework:base_page.py:21 URL loaded successfully. Title: Top AI, Web, and Mobile App Development for Startups & Enterprises | InheritX
+[32mINFO    [0m framework:test_login.py:248 STEP 2: Capturing All Menu Items
+[32mINFO    [0m framework:navigation_page.py:23 ============================================================
+[32mINFO    [0m framework:navigation_page.py:24 CAPTURING MENU ITEMS
+[32mINFO    [0m framework:navigation_page.py:25 ============================================================
+[32mINFO    [0m framework:base_page.py:116 Getting all text contents from: nav a, nav button, header a, .menu a, [class*='navbar'] a
+[32mINFO    [0m framework:navigation_page.py:40 Found 47 menu items
+[32mINFO    [0m framework:navigation_page.py:42   1. About Us
+[32mINFO    [0m framework:navigation_page.py:42   2. Services
+[32mINFO    [0m framework:navigation_page.py:42   3. iPhone App Development
+[32mINFO    [0m framework:navigation_page.py:42   4. Android App Development
+[32mINFO    [0m framework:navigation_page.py:42   5. Kotlin App Development
+[32mINFO    [0m framework:navigation_page.py:42   6. Flutter App Development
+[32mINFO    [0m framework:navigation_page.py:42   7. React Native App Development
+[32mINFO    [0m framework:navigation_page.py:42   8. iPad/Tablet App Development
+[32mINFO    [0m framework:navigation_page.py:42   9. Xamarin App Development
+[32mINFO    [0m framework:navigation_page.py:42   10. Ionic App Development
+[32mINFO    [0m framework:navigation_page.py:42   11. Python Development
+[32mINFO    [0m framework:navigation_page.py:42   12. NextJS Development
+[32mINFO    [0m framework:navigation_page.py:42   13. Laravel Development
+[32mINFO    [0m framework:navigation_page.py:42   14. ReactJS Development
+[32mINFO    [0m framework:navigation_page.py:42   15. Node.js Development
+[32mINFO    [0m framework:navigation_page.py:42   16. PHP Development
+[32mINFO    [0m framework:navigation_page.py:42   17. JAVA Development
+[32mINFO    [0m framework:navigation_page.py:42   18. WordPress Development
+[32mINFO    [0m framework:navigation_page.py:42   19. Magento Development
+[32mINFO    [0m framework:navigation_page.py:42   20. Machine Learning Development
+[32mINFO    [0m framework:navigation_page.py:42   21. AI Agents
+[32mINFO    [0m framework:navigation_page.py:42   22. AI & ML Model Expertise
+[32mINFO    [0m framework:navigation_page.py:42   23. AWS Services
+[32mINFO    [0m framework:navigation_page.py:42   24. Google Cloud Services
+[32mINFO    [0m framework:navigation_page.py:42   25. PWA Development
+[32mINFO    [0m framework:navigation_page.py:42   26. SEO Services
+[32mINFO    [0m framework:navigation_page.py:42   27. IOT Development
+[32mINFO    [0m framework:navigation_page.py:42   28. Hire Experts
+[32mINFO    [0m framework:navigation_page.py:42   29. Hire iPhone Developer
+[32mINFO    [0m framework:navigation_page.py:42   30. Hire Android Developer
+[32mINFO    [0m framework:navigation_page.py:42   31. Hire React Native Developer
+[32mINFO    [0m framework:navigation_page.py:42   32. Hire Flutter Developer
+[32mINFO    [0m framework:navigation_page.py:42   33. Hire Phonegap Developer
+[32mINFO    [0m framework:navigation_page.py:42   34. Hire AngularJS Developer
+[32mINFO    [0m framework:navigation_page.py:42   35. Hire ReactJS Developer
+[32mINFO    [0m framework:navigation_page.py:42   36. Hire Node.js Developer
+[32mINFO    [0m framework:navigation_page.py:42   37. Hire PHP Developer
+[32mINFO    [0m framework:navigation_page.py:42   38. Hire Laravel Developer
+[32mINFO    [0m framework:navigation_page.py:42   39. Hire Python Developer
+[32mINFO    [0m framework:navigation_page.py:42   40. Hire WordPress Developer
+[32mINFO    [0m framework:navigation_page.py:42   41. Hire ASP Developer
+[32mINFO    [0m framework:navigation_page.py:42   42. Portfolio
+[32mINFO    [0m framework:navigation_page.py:42   43. Case Studies
+[32mINFO    [0m framework:navigation_page.py:42   44. Blog
+[32mINFO    [0m framework:navigation_page.py:42   45. Join Our Team
+[32mINFO    [0m framework:navigation_page.py:42   46. Get in Touch
+[32mINFO    [0m framework:navigation_page.py:42   47. Get A Quote
+[32mINFO    [0m framework:assertions.py:58 Assertion passed: Menu items should be captured
+[32mINFO    [0m framework:test_login.py:253 STEP 3: Identifying Dropdown Menus
+[32mINFO    [0m framework:navigation_page.py:52 ------------------------------------------------------------
+[32mINFO    [0m framework:navigation_page.py:53 IDENTIFYING DROPDOWN MENUS
+[32mINFO    [0m framework:navigation_page.py:54 ------------------------------------------------------------
+[32mINFO    [0m framework:base_page.py:124 Found 98 elements matching nav a, nav button, header a, .menu a, [class*='navbar'] a
+[32mINFO    [0m framework:base_page.py:98 Hard wait for 0.5 seconds
+[32mINFO    [0m framework:navigation_page.py:79   ✓ Dropdown found: About Us
+[32mINFO    [0m framework:base_page.py:98 Hard wait for 0.5 seconds
+[32mINFO    [0m framework:navigation_page.py:79   ✓ Dropdown found: Services
+[32mINFO    [0m framework:base_page.py:98 Hard wait for 0.5 seconds
+[32mINFO    [0m framework:navigation_page.py:79   ✓ Dropdown found: iPhone App Development
+[32mINFO    [0m framework:base_page.py:98 Hard wait for 0.5 seconds
+[32mINFO    [0m framework:navigation_page.py:79   ✓ Dropdown found: Android App Development
+[32mINFO    [0m framework:base_page.py:98 Hard wait for 0.5 seconds
+[32mINFO    [0m framework:navigation_page.py:79   ✓ Dropdown found: Kotlin App Development
+[32mINFO    [0m framework:base_page.py:98 Hard wait for 0.5 seconds
+[32mINFO    [0m framework:navigation_page.py:79   ✓ Dropdown found: Flutter App Development
+[32mINFO    [0m framework:base_page.py:98 Hard wait for 0.5 seconds
+[32mINFO    [0m framework:navigation_page.py:79   ✓ Dropdown found: React Native App Development
+[32mINFO    [0m framework:base_page.py:98 Hard wait for 0.5 seconds
+[32mINFO    [0m framework:navigation_page.py:79   ✓ Dropdown found: iPad/Tablet App Development
+[32mINFO    [0m framework:base_page.py:98 Hard wait for 0.5 seconds
+[32mINFO    [0m framework:navigation_page.py:79   ✓ Dropdown found: Xamarin App Development
+[32mINFO    [0m framework:base_page.py:98 Hard wait for 0.5 seconds
+[32mINFO    [0m framework:navigation_page.py:79   ✓ Dropdown found: Ionic App Development
+[32mINFO    [0m framework:base_page.py:98 Hard wait for 0.5 seconds
+[32mINFO    [0m framework:navigation_page.py:79   ✓ Dropdown found: Python Development
+[32mINFO    [0m framework:base_page.py:98 Hard wait for 0.5 seconds
+[32mINFO    [0m framework:navigation_page.py:79   ✓ Dropdown found: NextJS Development
+[32mINFO    [0m framework:base_page.py:98 Hard wait for 0.5 seconds
+[32mINFO    [0m framework:navigation_page.py:79   ✓ Dropdown found: Laravel Development
+[32mINFO    [0m framework:base_page.py:98 Hard wait for 0.5 seconds
+[32mINFO    [0m framework:navigation_page.py:79   ✓ Dropdown found: ReactJS Development
+[32mINFO    [0m framework:base_page.py:98 Hard wait for 0.5 seconds
+[32mINFO    [0m framework:navigation_page.py:79   ✓ Dropdown found: Node.js Development
+[32mINFO    [0m framework:base_page.py:98 Hard wait for 0.5 seconds
+[32mINFO    [0m framework:navigation_page.py:79   ✓ Dropdown found: PHP Development
+[32mINFO    [0m framework:base_page.py:98 Hard wait for 0.5 seconds
+[32mINFO    [0m framework:navigation_page.py:79   ✓ Dropdown found: JAVA Development
+[32mINFO    [0m framework:base_page.py:98 Hard wait for 0.5 seconds
+[32mINFO    [0m framework:navigation_page.py:79   ✓ Dropdown found: WordPress Development
+[32mINFO    [0m framework:base_page.py:98 Hard wait for 0.5 seconds
+[32mINFO    [0m framework:navigation_page.py:79   ✓ Dropdown found: Magento Development
+[32mINFO    [0m framework:base_page.py:98 Hard wait for 0.5 seconds
+[32mINFO    [0m framework:navigation_page.py:79   ✓ Dropdown found: Machine Learning Development
+[32mINFO    [0m framework:base_page.py:98 Hard wait for 0.5 seconds
+[32mINFO    [0m framework:navigation_page.py:79   ✓ Dropdown found: AI Agents
+[32mINFO    [0m framework:base_page.py:98 Hard wait for 0.5 seconds
+[32mINFO    [0m framework:navigation_page.py:79   ✓ Dropdown found: AI & ML Model Expertise
+[32mINFO    [0m framework:base_page.py:98 Hard wait for 0.5 seconds
+[32mINFO    [0m framework:navigation_page.py:79   ✓ Dropdown found: AWS Services
+[32mINFO    [0m framework:base_page.py:98 Hard wait for 0.5 seconds
+[32mINFO    [0m framework:navigation_page.py:79   ✓ Dropdown found: Google Cloud Services
+[32mINFO    [0m framework:base_page.py:98 Hard wait for 0.5 seconds
+[32mINFO    [0m framework:navigation_page.py:79   ✓ Dropdown found: PWA Development
+[32mINFO    [0m framework:base_page.py:98 Hard wait for 0.5 seconds
+[32mINFO    [0m framework:navigation_page.py:79   ✓ Dropdown found: SEO Services
+[32mINFO    [0m framework:base_page.py:98 Hard wait for 0.5 seconds
+[32mINFO    [0m framework:navigation_page.py:79   ✓ Dropdown found: IOT Development
+[32mINFO    [0m framework:base_page.py:98 Hard wait for 0.5 seconds
+[32mINFO    [0m framework:navigation_page.py:79   ✓ Dropdown found: Hire Experts
+[32mINFO    [0m framework:base_page.py:98 Hard wait for 0.5 seconds
+[32mINFO    [0m framework:navigation_page.py:79   ✓ Dropdown found: Hire iPhone Developer
+[32mINFO    [0m framework:base_page.py:98 Hard wait for 0.5 seconds
+[32mINFO    [0m framework:navigation_page.py:79   ✓ Dropdown found: Hire Android Developer
+[32mINFO    [0m framework:base_page.py:98 Hard wait for 0.5 seconds
+[32mINFO    [0m framework:navigation_page.py:79   ✓ Dropdown found: Hire React Native Developer
+[32mINFO    [0m framework:base_page.py:98 Hard wait for 0.5 seconds
+[32mINFO    [0m framework:navigation_page.py:79   ✓ Dropdown found: Hire Flutter Developer
+[32mINFO    [0m framework:base_page.py:98 Hard wait for 0.5 seconds
+[32mINFO    [0m framework:navigation_page.py:79   ✓ Dropdown found: Hire Phonegap Developer
+[32mINFO    [0m framework:base_page.py:98 Hard wait for 0.5 seconds
+[32mINFO    [0m framework:navigation_page.py:79   ✓ Dropdown found: Hire AngularJS Developer
+[32mINFO    [0m framework:base_page.py:98 Hard wait for 0.5 seconds
+[32mINFO    [0m framework:navigation_page.py:79   ✓ Dropdown found: Hire ReactJS Developer
+[32mINFO    [0m framework:base_page.py:98 Hard wait for 0.5 seconds
+[32mINFO    [0m framework:navigation_page.py:79   ✓ Dropdown found: Hire Node.js Developer
+[32mINFO    [0m framework:base_page.py:98 Hard wait for 0.5 seconds
+[32mINFO    [0m framework:navigation_page.py:79   ✓ Dropdown found: Hire PHP Developer
+[32mINFO    [0m framework:base_page.py:98 Hard wait for 0.5 seconds
+[32mINFO    [0m framework:navigation_page.py:79   ✓ Dropdown found: Hire Laravel Developer
+[32mINFO    [0m framework:base_page.py:98 Hard wait for 0.5 seconds
+[32mINFO    [0m framework:navigation_page.py:79   ✓ Dropdown found: Hire Python Developer
+[32mINFO    [0m framework:base_page.py:98 Hard wait for 0.5 seconds
+[32mINFO    [0m framework:navigation_page.py:79   ✓ Dropdown found: Hire WordPress Developer
+[32mINFO    [0m framework:base_page.py:98 Hard wait for 0.5 seconds
+[32mINFO    [0m framework:navigation_page.py:79   ✓ Dropdown found: Hire ASP Developer
+[32mINFO    [0m framework:base_page.py:98 Hard wait for 0.5 seconds
+[32mINFO    [0m framework:navigation_page.py:79   ✓ Dropdown found: Portfolio
+[32mINFO    [0m framework:base_page.py:98 Hard wait for 0.5 seconds
+[32mINFO    [0m framework:navigation_page.py:79   ✓ Dropdown found: Case Studies
+[32mINFO    [0m framework:base_page.py:98 Hard wait for 0.5 seconds
+[32mINFO    [0m framework:navigation_page.py:79   ✓ Dropdown found: Blog
+[32mINFO    [0m framework:base_page.py:98 Hard wait for 0.5 seconds
+[32mINFO    [0m framework:navigation_page.py:79   ✓ Dropdown found: Join Our Team
+[32mINFO    [0m framework:base_page.py:98 Hard wait for 0.5 seconds
+[32mINFO    [0m framework:navigation_page.py:79   ✓ Dropdown found: Get in Touch
+[32mINFO    [0m framework:base_page.py:98 Hard wait for 0.5 seconds
+[32mINFO    [0m framework:navigation_page.py:79   ✓ Dropdown found: Get A Quote
+[32mINFO    [0m framework:navigation_page.py:92 Total dropdown menus: 47
+[32mINFO    [0m framework:test_login.py:255 Found 47 dropdown menu(s)
+[32mINFO    [0m framework:test_login.py:258 STEP 4: Validating Navigation Structure
+[32mINFO    [0m framework:navigation_page.py:199 
+VALIDATING NAVIGATION STRUCTURE:
+[32mINFO    [0m framework:navigation_page.py:200 ------------------------------------------------------------
+[32mINFO    [0m framework:base_page.py:124 Found 98 elements matching nav a, nav button, header a, .menu a, [class*='navbar'] a
+[32mINFO    [0m framework:navigation_page.py:52 ------------------------------------------------------------
+[32mINFO    [0m framework:navigation_page.py:53 IDENTIFYING DROPDOWN MENUS
+[32mINFO    [0m framework:navigation_page.py:54 ------------------------------------------------------------
+[32mINFO    [0m framework:base_page.py:124 Found 98 elements matching nav a, nav button, header a, .menu a, [class*='navbar'] a
+[32mINFO    [0m framework:base_page.py:98 Hard wait for 0.5 seconds
+[32mINFO    [0m framework:navigation_page.py:79   ✓ Dropdown found: About Us
+[32mINFO    [0m framework:base_page.py:98 Hard wait for 0.5 seconds
+[32mINFO    [0m framework:navigation_page.py:79   ✓ Dropdown found: Services
+[32mINFO    [0m framework:base_page.py:98 Hard wait for 0.5 seconds
+[32mINFO    [0m framework:navigation_page.py:79   ✓ Dropdown found: iPhone App Development
+[32mINFO    [0m framework:base_page.py:98 Hard wait for 0.5 seconds
+[32mINFO    [0m framework:navigation_page.py:79   ✓ Dropdown found: Android App Development
+[32mINFO    [0m framework:base_page.py:98 Hard wait for 0.5 seconds
+[32mINFO    [0m framework:navigation_page.py:79   ✓ Dropdown found: Kotlin App Development
+[32mINFO    [0m framework:base_page.py:98 Hard wait for 0.5 seconds
+[32mINFO    [0m framework:navigation_page.py:79   ✓ Dropdown found: Flutter App Development
+[32mINFO    [0m framework:base_page.py:98 Hard wait for 0.5 seconds
+[32mINFO    [0m framework:navigation_page.py:79   ✓ Dropdown found: React Native App Development
+[32mINFO    [0m framework:base_page.py:98 Hard wait for 0.5 seconds
+[32mINFO    [0m framework:navigation_page.py:79   ✓ Dropdown found: iPad/Tablet App Development
+[32mINFO    [0m framework:base_page.py:98 Hard wait for 0.5 seconds
+[32mINFO    [0m framework:navigation_page.py:79   ✓ Dropdown found: Xamarin App Development
+[32mINFO    [0m framework:base_page.py:98 Hard wait for 0.5 seconds
+[32mINFO    [0m framework:navigation_page.py:79   ✓ Dropdown found: Ionic App Development
+[32mINFO    [0m framework:base_page.py:98 Hard wait for 0.5 seconds
+[32mINFO    [0m framework:navigation_page.py:79   ✓ Dropdown found: Python Development
+[32mINFO    [0m framework:base_page.py:98 Hard wait for 0.5 seconds
+[32mINFO    [0m framework:navigation_page.py:79   ✓ Dropdown found: NextJS Development
+[32mINFO    [0m framework:base_page.py:98 Hard wait for 0.5 seconds
+[32mINFO    [0m framework:navigation_page.py:79   ✓ Dropdown found: Laravel Development
+[32mINFO    [0m framework:base_page.py:98 Hard wait for 0.5 seconds
+[32mINFO    [0m framework:navigation_page.py:79   ✓ Dropdown found: ReactJS Development
+[32mINFO    [0m framework:base_page.py:98 Hard wait for 0.5 seconds
+[32mINFO    [0m framework:navigation_page.py:79   ✓ Dropdown found: Node.js Development
+[32mINFO    [0m framework:base_page.py:98 Hard wait for 0.5 seconds
+[32mINFO    [0m framework:navigation_page.py:79   ✓ Dropdown found: PHP Development
+[32mINFO    [0m framework:base_page.py:98 Hard wait for 0.5 seconds
+[32mINFO    [0m framework:navigation_page.py:79   ✓ Dropdown found: JAVA Development
+[32mINFO    [0m framework:base_page.py:98 Hard wait for 0.5 seconds
+[32mINFO    [0m framework:navigation_page.py:79   ✓ Dropdown found: WordPress Development
+[32mINFO    [0m framework:base_page.py:98 Hard wait for 0.5 seconds
+[32mINFO    [0m framework:navigation_page.py:79   ✓ Dropdown found: Magento Development
+[32mINFO    [0m framework:base_page.py:98 Hard wait for 0.5 seconds
+[32mINFO    [0m framework:navigation_page.py:79   ✓ Dropdown found: Machine Learning Development
+[32mINFO    [0m framework:base_page.py:98 Hard wait for 0.5 seconds
+[32mINFO    [0m framework:navigation_page.py:79   ✓ Dropdown found: AI Agents
+[32mINFO    [0m framework:base_page.py:98 Hard wait for 0.5 seconds
+[32mINFO    [0m framework:navigation_page.py:79   ✓ Dropdown found: AI & ML Model Expertise
+[32mINFO    [0m framework:base_page.py:98 Hard wait for 0.5 seconds
+[32mINFO    [0m framework:navigation_page.py:79   ✓ Dropdown found: AWS Services
+[32mINFO    [0m framework:base_page.py:98 Hard wait for 0.5 seconds
+[32mINFO    [0m framework:navigation_page.py:79   ✓ Dropdown found: Google Cloud Services
+[32mINFO    [0m framework:base_page.py:98 Hard wait for 0.5 seconds
+[32mINFO    [0m framework:navigation_page.py:79   ✓ Dropdown found: PWA Development
+[32mINFO    [0m framework:base_page.py:98 Hard wait for 0.5 seconds
+[32mINFO    [0m framework:navigation_page.py:79   ✓ Dropdown found: SEO Services
+[32mINFO    [0m framework:base_page.py:98 Hard wait for 0.5 seconds
+[32mINFO    [0m framework:navigation_page.py:79   ✓ Dropdown found: IOT Development
+[32mINFO    [0m framework:base_page.py:98 Hard wait for 0.5 seconds
+[32mINFO    [0m framework:navigation_page.py:79   ✓ Dropdown found: Hire Experts
+[32mINFO    [0m framework:base_page.py:98 Hard wait for 0.5 seconds
+[32mINFO    [0m framework:navigation_page.py:79   ✓ Dropdown found: Hire iPhone Developer
+[32mINFO    [0m framework:base_page.py:98 Hard wait for 0.5 seconds
+[32mINFO    [0m framework:navigation_page.py:79   ✓ Dropdown found: Hire Android Developer
+[32mINFO    [0m framework:base_page.py:98 Hard wait for 0.5 seconds
+[32mINFO    [0m framework:navigation_page.py:79   ✓ Dropdown found: Hire React Native Developer
+[32mINFO    [0m framework:base_page.py:98 Hard wait for 0.5 seconds
+[32mINFO    [0m framework:navigation_page.py:79   ✓ Dropdown found: Hire Flutter Developer
+[32mINFO    [0m framework:base_page.py:98 Hard wait for 0.5 seconds
+[32mINFO    [0m framework:navigation_page.py:79   ✓ Dropdown found: Hire Phonegap Developer
+[32mINFO    [0m framework:base_page.py:98 Hard wait for 0.5 seconds
+[32mINFO    [0m framework:navigation_page.py:79   ✓ Dropdown found: Hire AngularJS Developer
+[32mINFO    [0m framework:base_page.py:98 Hard wait for 0.5 seconds
+[32mINFO    [0m framework:navigation_page.py:79   ✓ Dropdown found: Hire ReactJS Developer
+[32mINFO    [0m framework:base_page.py:98 Hard wait for 0.5 seconds
+[32mINFO    [0m framework:navigation_page.py:79   ✓ Dropdown found: Hire Node.js Developer
+[32mINFO    [0m framework:base_page.py:98 Hard wait for 0.5 seconds
+[32mINFO    [0m framework:navigation_page.py:79   ✓ Dropdown found: Hire PHP Developer
+[32mINFO    [0m framework:base_page.py:98 Hard wait for 0.5 seconds
+[32mINFO    [0m framework:navigation_page.py:79   ✓ Dropdown found: Hire Laravel Developer
+[32mINFO    [0m framework:base_page.py:98 Hard wait for 0.5 seconds
+[32mINFO    [0m framework:navigation_page.py:79   ✓ Dropdown found: Hire Python Developer
+[32mINFO    [0m framework:base_page.py:98 Hard wait for 0.5 seconds
+[32mINFO    [0m framework:navigation_page.py:79   ✓ Dropdown found: Hire WordPress Developer
+[32mINFO    [0m framework:base_page.py:98 Hard wait for 0.5 seconds
+[32mINFO    [0m framework:navigation_page.py:79   ✓ Dropdown found: Hire ASP Developer
+[32mINFO    [0m framework:base_page.py:98 Hard wait for 0.5 seconds
+[32mINFO    [0m framework:navigation_page.py:79   ✓ Dropdown found: Portfolio
+[32mINFO    [0m framework:base_page.py:98 Hard wait for 0.5 seconds
+[32mINFO    [0m framework:navigation_page.py:79   ✓ Dropdown found: Case Studies
+[32mINFO    [0m framework:base_page.py:98 Hard wait for 0.5 seconds
+[32mINFO    [0m framework:navigation_page.py:79   ✓ Dropdown found: Blog
+[32mINFO    [0m framework:base_page.py:98 Hard wait for 0.5 seconds
+[32mINFO    [0m framework:navigation_page.py:79   ✓ Dropdown found: Join Our Team
+[32mINFO    [0m framework:base_page.py:98 Hard wait for 0.5 seconds
+[32mINFO    [0m framework:navigation_page.py:79   ✓ Dropdown found: Get in Touch
+[32mINFO    [0m framework:base_page.py:98 Hard wait for 0.5 seconds
+[32mINFO    [0m framework:navigation_page.py:79   ✓ Dropdown found: Get A Quote
+[32mINFO    [0m framework:navigation_page.py:92 Total dropdown menus: 47
+[32mINFO    [0m framework:navigation_page.py:209 Navigation container exists: True
+[32mINFO    [0m framework:navigation_page.py:210 Menu items: 98
+[32mINFO    [0m framework:navigation_page.py:211 Dropdowns: 47
+[32mINFO    [0m framework:navigation_page.py:212 All sections accessible: True
+[32mINFO    [0m framework:assertions.py:18 Assertion passed: Navigation container should exist
+[32mINFO    [0m framework:assertions.py:18 Assertion passed: Should have menu items
+[32mINFO    [0m framework:test_login.py:280 ✓ Navigation structure saved to: /Users/vijender/Downloads/PlaywrightFramework/playwright-framework/reports/navigation_structure.json
+[32mINFO    [0m framework:assertions.py:84 No soft assertion failures!
+[32mINFO    [0m framework:test_login.py:285 
+✅ Navigation Structure Test PASSED
+[32mINFO    [0m framework:test_login.py:35 
+================================================================================
+[32mINFO    [0m framework:test_login.py:36 TEST COMPLETED
+[32mINFO    [0m framework:test_login.py:37 ================================================================================

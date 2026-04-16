@@ -1,0 +1,4 @@
+[32mINFO    [0m framework:test_login.py:455 Running legacy About Us navigation test...
+[32mINFO    [0m framework:base_page.py:18 Opening URL: https://www.inheritx.com
+[32mINFO    [0m framework:base_page.py:21 URL loaded successfully. Title: Top AI, Web, and Mobile App Development for Startups & Enterprises | InheritX
+[32mINFO    [0m framework:base_page.py:43 Clicking on element: .item-link[href='/about-us']

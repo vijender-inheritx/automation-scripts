@@ -1,0 +1,293 @@
+[32mINFO    [0m framework:test_login.py:30 
+================================================================================
+[32mINFO    [0m framework:test_login.py:31 TEST STARTED
+[32mINFO    [0m framework:test_login.py:32 ================================================================================
+[32mINFO    [0m framework:test_login.py:284 
+🚀 Starting Complete Website Validation...
+
+[32mINFO    [0m framework:test_login.py:292 ================================================================================
+[32mINFO    [0m framework:test_login.py:293 PHASE 1: Header & Company Information
+[32mINFO    [0m framework:test_login.py:294 ================================================================================
+[32mINFO    [0m framework:base_page.py:18 Opening URL: https://www.inheritx.com
+[32mINFO    [0m framework:base_page.py:21 URL loaded successfully. Title: Top AI, Web, and Mobile App Development for Startups & Enterprises | InheritX
+[32mINFO    [0m framework:header_page.py:43 Locating header container...
+[32mINFO    [0m framework:base_page.py:78 Waiting for element: header
+[32mINFO    [0m framework:header_page.py:46 Header found. Highlighting...
+[32mINFO    [0m framework:base_page.py:159 Highlighting element: header
+[32mINFO    [0m framework:base_page.py:94 Hard wait for 0.5 seconds
+[32mINFO    [0m framework:base_page.py:154 Element screenshot saved: /Users/vijender/Downloads/PlaywrightFramework/playwright-framework/screenshots/header_highlighted_20260407_180405.png
+[32mINFO    [0m framework:header_page.py:152 
+============================================================
+[32mINFO    [0m framework:header_page.py:153 COMPLETE HEADER DATA EXTRACTION
+[32mINFO    [0m framework:header_page.py:154 ============================================================
+[32mINFO    [0m framework:header_page.py:25 ============================================================
+[32mINFO    [0m framework:header_page.py:26 VALIDATING PAGE LOAD
+[32mINFO    [0m framework:header_page.py:27 ============================================================
+[32mINFO    [0m framework:header_page.py:32 Page URL: https://www.inheritx.com/
+[32mINFO    [0m framework:header_page.py:33 Page Title: Top AI, Web, and Mobile App Development for Startups & Enterprises | InheritX
+[32mINFO    [0m framework:header_page.py:55 ------------------------------------------------------------
+[32mINFO    [0m framework:header_page.py:56 EXTRACTING COMPANY INFORMATION
+[32mINFO    [0m framework:header_page.py:57 ------------------------------------------------------------
+[32mINFO    [0m framework:base_page.py:100 Got text from h1, span[class*='logo']: Because we deliver the best solutions to stay ahead
+[32mINFO    [0m framework:header_page.py:66 Company Name: Because we deliver the best solutions to stay ahead
+[33mWARNING [0m framework:header_page.py:82 Logo not found
+[32mINFO    [0m framework:header_page.py:91 ------------------------------------------------------------
+[32mINFO    [0m framework:header_page.py:92 EXTRACTING CONTACT INFORMATION
+[32mINFO    [0m framework:header_page.py:93 ------------------------------------------------------------
+[32mINFO    [0m framework:base_page.py:100 Got text from header: About Us
+Services
+Hire Experts
+Portfolio
+Case Studies
+Blog
+Join Our Team
+Get in Touch
+Get A Quote
+[32mINFO    [0m framework:data_extractor.py:16 Extracted 0 email(s): []
+[32mINFO    [0m framework:header_page.py:105 Found 0 email(s)
+[32mINFO    [0m framework:data_extractor.py:24 Extracted 0 phone number(s): []
+[32mINFO    [0m framework:header_page.py:110 Found 0 phone(s)
+[32mINFO    [0m framework:header_page.py:119 ------------------------------------------------------------
+[32mINFO    [0m framework:header_page.py:120 VALIDATING CONTACT INFORMATION
+[32mINFO    [0m framework:header_page.py:121 ------------------------------------------------------------
+[32mINFO    [0m framework:header_page.py:167 
+============================================================
+[32mINFO    [0m framework:header_page.py:168 HEADER DATA EXTRACTION COMPLETE
+[32mINFO    [0m framework:header_page.py:169 ============================================================
+[32mINFO    [0m framework:assertions.py:58 Assertion passed: Company name is required
+[32mINFO    [0m framework:test_login.py:305 
+================================================================================
+[32mINFO    [0m framework:test_login.py:306 PHASE 2: Navigation Analysis
+[32mINFO    [0m framework:test_login.py:307 ================================================================================
+[32mINFO    [0m framework:navigation_page.py:23 ============================================================
+[32mINFO    [0m framework:navigation_page.py:24 CAPTURING MENU ITEMS
+[32mINFO    [0m framework:navigation_page.py:25 ============================================================
+[32mINFO    [0m framework:base_page.py:110 Getting all text contents from: nav a, nav button, header a, .menu a, [class*='navbar'] a
+[32mINFO    [0m framework:navigation_page.py:40 Found 47 menu items
+[32mINFO    [0m framework:navigation_page.py:42   1. About Us
+[32mINFO    [0m framework:navigation_page.py:42   2. Services
+[32mINFO    [0m framework:navigation_page.py:42   3. iPhone App Development
+[32mINFO    [0m framework:navigation_page.py:42   4. Android App Development
+[32mINFO    [0m framework:navigation_page.py:42   5. Kotlin App Development
+[32mINFO    [0m framework:navigation_page.py:42   6. Flutter App Development
+[32mINFO    [0m framework:navigation_page.py:42   7. React Native App Development
+[32mINFO    [0m framework:navigation_page.py:42   8. iPad/Tablet App Development
+[32mINFO    [0m framework:navigation_page.py:42   9. Xamarin App Development
+[32mINFO    [0m framework:navigation_page.py:42   10. Ionic App Development
+[32mINFO    [0m framework:navigation_page.py:42   11. Python Development
+[32mINFO    [0m framework:navigation_page.py:42   12. NextJS Development
+[32mINFO    [0m framework:navigation_page.py:42   13. Laravel Development
+[32mINFO    [0m framework:navigation_page.py:42   14. ReactJS Development
+[32mINFO    [0m framework:navigation_page.py:42   15. Node.js Development
+[32mINFO    [0m framework:navigation_page.py:42   16. PHP Development
+[32mINFO    [0m framework:navigation_page.py:42   17. JAVA Development
+[32mINFO    [0m framework:navigation_page.py:42   18. WordPress Development
+[32mINFO    [0m framework:navigation_page.py:42   19. Magento Development
+[32mINFO    [0m framework:navigation_page.py:42   20. Machine Learning Development
+[32mINFO    [0m framework:navigation_page.py:42   21. AI Agents
+[32mINFO    [0m framework:navigation_page.py:42   22. AI & ML Model Expertise
+[32mINFO    [0m framework:navigation_page.py:42   23. AWS Services
+[32mINFO    [0m framework:navigation_page.py:42   24. Google Cloud Services
+[32mINFO    [0m framework:navigation_page.py:42   25. PWA Development
+[32mINFO    [0m framework:navigation_page.py:42   26. SEO Services
+[32mINFO    [0m framework:navigation_page.py:42   27. IOT Development
+[32mINFO    [0m framework:navigation_page.py:42   28. Hire Experts
+[32mINFO    [0m framework:navigation_page.py:42   29. Hire iPhone Developer
+[32mINFO    [0m framework:navigation_page.py:42   30. Hire Android Developer
+[32mINFO    [0m framework:navigation_page.py:42   31. Hire React Native Developer
+[32mINFO    [0m framework:navigation_page.py:42   32. Hire Flutter Developer
+[32mINFO    [0m framework:navigation_page.py:42   33. Hire Phonegap Developer
+[32mINFO    [0m framework:navigation_page.py:42   34. Hire AngularJS Developer
+[32mINFO    [0m framework:navigation_page.py:42   35. Hire ReactJS Developer
+[32mINFO    [0m framework:navigation_page.py:42   36. Hire Node.js Developer
+[32mINFO    [0m framework:navigation_page.py:42   37. Hire PHP Developer
+[32mINFO    [0m framework:navigation_page.py:42   38. Hire Laravel Developer
+[32mINFO    [0m framework:navigation_page.py:42   39. Hire Python Developer
+[32mINFO    [0m framework:navigation_page.py:42   40. Hire WordPress Developer
+[32mINFO    [0m framework:navigation_page.py:42   41. Hire ASP Developer
+[32mINFO    [0m framework:navigation_page.py:42   42. Portfolio
+[32mINFO    [0m framework:navigation_page.py:42   43. Case Studies
+[32mINFO    [0m framework:navigation_page.py:42   44. Blog
+[32mINFO    [0m framework:navigation_page.py:42   45. Join Our Team
+[32mINFO    [0m framework:navigation_page.py:42   46. Get in Touch
+[32mINFO    [0m framework:navigation_page.py:42   47. Get A Quote
+[32mINFO    [0m framework:navigation_page.py:52 ------------------------------------------------------------
+[32mINFO    [0m framework:navigation_page.py:53 IDENTIFYING DROPDOWN MENUS
+[32mINFO    [0m framework:navigation_page.py:54 ------------------------------------------------------------
+[32mINFO    [0m framework:base_page.py:116 Found 98 elements matching nav a, nav button, header a, .menu a, [class*='navbar'] a
+[32mINFO    [0m framework:base_page.py:94 Hard wait for 0.5 seconds
+[32mINFO    [0m framework:navigation_page.py:86   - Regular item: About Us
+[32mINFO    [0m framework:base_page.py:94 Hard wait for 0.5 seconds
+[32mINFO    [0m framework:navigation_page.py:86   - Regular item: Services
+[32mINFO    [0m framework:base_page.py:94 Hard wait for 0.5 seconds
+[32mINFO    [0m framework:navigation_page.py:86   - Regular item: iPhone App Development
+[32mINFO    [0m framework:base_page.py:94 Hard wait for 0.5 seconds
+[32mINFO    [0m framework:navigation_page.py:86   - Regular item: Android App Development
+[32mINFO    [0m framework:base_page.py:94 Hard wait for 0.5 seconds
+[32mINFO    [0m framework:navigation_page.py:86   - Regular item: Kotlin App Development
+[32mINFO    [0m framework:base_page.py:94 Hard wait for 0.5 seconds
+[32mINFO    [0m framework:navigation_page.py:86   - Regular item: Flutter App Development
+[32mINFO    [0m framework:base_page.py:94 Hard wait for 0.5 seconds
+[32mINFO    [0m framework:navigation_page.py:86   - Regular item: React Native App Development
+[32mINFO    [0m framework:base_page.py:94 Hard wait for 0.5 seconds
+[32mINFO    [0m framework:navigation_page.py:86   - Regular item: iPad/Tablet App Development
+[32mINFO    [0m framework:base_page.py:94 Hard wait for 0.5 seconds
+[32mINFO    [0m framework:navigation_page.py:86   - Regular item: Xamarin App Development
+[32mINFO    [0m framework:base_page.py:94 Hard wait for 0.5 seconds
+[32mINFO    [0m framework:navigation_page.py:86   - Regular item: Ionic App Development
+[32mINFO    [0m framework:base_page.py:94 Hard wait for 0.5 seconds
+[32mINFO    [0m framework:navigation_page.py:86   - Regular item: Python Development
+[32mINFO    [0m framework:base_page.py:94 Hard wait for 0.5 seconds
+[32mINFO    [0m framework:navigation_page.py:86   - Regular item: NextJS Development
+[32mINFO    [0m framework:base_page.py:94 Hard wait for 0.5 seconds
+[32mINFO    [0m framework:navigation_page.py:86   - Regular item: Laravel Development
+[32mINFO    [0m framework:base_page.py:94 Hard wait for 0.5 seconds
+[32mINFO    [0m framework:navigation_page.py:86   - Regular item: ReactJS Development
+[32mINFO    [0m framework:base_page.py:94 Hard wait for 0.5 seconds
+[32mINFO    [0m framework:navigation_page.py:86   - Regular item: Node.js Development
+[32mINFO    [0m framework:base_page.py:94 Hard wait for 0.5 seconds
+[32mINFO    [0m framework:navigation_page.py:86   - Regular item: PHP Development
+[32mINFO    [0m framework:base_page.py:94 Hard wait for 0.5 seconds
+[32mINFO    [0m framework:navigation_page.py:86   - Regular item: JAVA Development
+[32mINFO    [0m framework:base_page.py:94 Hard wait for 0.5 seconds
+[32mINFO    [0m framework:navigation_page.py:86   - Regular item: WordPress Development
+[32mINFO    [0m framework:base_page.py:94 Hard wait for 0.5 seconds
+[32mINFO    [0m framework:navigation_page.py:86   - Regular item: Magento Development
+[32mINFO    [0m framework:base_page.py:94 Hard wait for 0.5 seconds
+[32mINFO    [0m framework:navigation_page.py:86   - Regular item: Machine Learning Development
+[32mINFO    [0m framework:base_page.py:94 Hard wait for 0.5 seconds
+[32mINFO    [0m framework:navigation_page.py:86   - Regular item: AI Agents
+[32mINFO    [0m framework:base_page.py:94 Hard wait for 0.5 seconds
+[32mINFO    [0m framework:navigation_page.py:86   - Regular item: AI & ML Model Expertise
+[32mINFO    [0m framework:base_page.py:94 Hard wait for 0.5 seconds
+[32mINFO    [0m framework:navigation_page.py:86   - Regular item: AWS Services
+[32mINFO    [0m framework:base_page.py:94 Hard wait for 0.5 seconds
+[32mINFO    [0m framework:navigation_page.py:86   - Regular item: Google Cloud Services
+[32mINFO    [0m framework:base_page.py:94 Hard wait for 0.5 seconds
+[32mINFO    [0m framework:navigation_page.py:86   - Regular item: PWA Development
+[32mINFO    [0m framework:base_page.py:94 Hard wait for 0.5 seconds
+[32mINFO    [0m framework:navigation_page.py:86   - Regular item: SEO Services
+[32mINFO    [0m framework:base_page.py:94 Hard wait for 0.5 seconds
+[32mINFO    [0m framework:navigation_page.py:86   - Regular item: IOT Development
+[32mINFO    [0m framework:base_page.py:94 Hard wait for 0.5 seconds
+[32mINFO    [0m framework:navigation_page.py:86   - Regular item: Hire Experts
+[32mINFO    [0m framework:base_page.py:94 Hard wait for 0.5 seconds
+[32mINFO    [0m framework:navigation_page.py:86   - Regular item: Hire iPhone Developer
+[32mINFO    [0m framework:base_page.py:94 Hard wait for 0.5 seconds
+[32mINFO    [0m framework:navigation_page.py:86   - Regular item: Hire Android Developer
+[32mINFO    [0m framework:base_page.py:94 Hard wait for 0.5 seconds
+[32mINFO    [0m framework:navigation_page.py:86   - Regular item: Hire React Native Developer
+[32mINFO    [0m framework:base_page.py:94 Hard wait for 0.5 seconds
+[32mINFO    [0m framework:navigation_page.py:86   - Regular item: Hire Flutter Developer
+[32mINFO    [0m framework:base_page.py:94 Hard wait for 0.5 seconds
+[32mINFO    [0m framework:navigation_page.py:86   - Regular item: Hire Phonegap Developer
+[32mINFO    [0m framework:base_page.py:94 Hard wait for 0.5 seconds
+[32mINFO    [0m framework:navigation_page.py:86   - Regular item: Hire AngularJS Developer
+[32mINFO    [0m framework:base_page.py:94 Hard wait for 0.5 seconds
+[32mINFO    [0m framework:navigation_page.py:86   - Regular item: Hire ReactJS Developer
+[32mINFO    [0m framework:base_page.py:94 Hard wait for 0.5 seconds
+[32mINFO    [0m framework:navigation_page.py:86   - Regular item: Hire Node.js Developer
+[32mINFO    [0m framework:base_page.py:94 Hard wait for 0.5 seconds
+[32mINFO    [0m framework:navigation_page.py:86   - Regular item: Hire PHP Developer
+[32mINFO    [0m framework:base_page.py:94 Hard wait for 0.5 seconds
+[32mINFO    [0m framework:navigation_page.py:86   - Regular item: Hire Laravel Developer
+[32mINFO    [0m framework:base_page.py:94 Hard wait for 0.5 seconds
+[32mINFO    [0m framework:navigation_page.py:86   - Regular item: Hire Python Developer
+[32mINFO    [0m framework:base_page.py:94 Hard wait for 0.5 seconds
+[32mINFO    [0m framework:navigation_page.py:86   - Regular item: Hire WordPress Developer
+[32mINFO    [0m framework:base_page.py:94 Hard wait for 0.5 seconds
+[32mINFO    [0m framework:navigation_page.py:86   - Regular item: Hire ASP Developer
+[32mINFO    [0m framework:base_page.py:94 Hard wait for 0.5 seconds
+[32mINFO    [0m framework:navigation_page.py:86   - Regular item: Portfolio
+[32mINFO    [0m framework:base_page.py:94 Hard wait for 0.5 seconds
+[32mINFO    [0m framework:navigation_page.py:86   - Regular item: Case Studies
+[32mINFO    [0m framework:base_page.py:94 Hard wait for 0.5 seconds
+[32mINFO    [0m framework:navigation_page.py:86   - Regular item: Blog
+[32mINFO    [0m framework:base_page.py:94 Hard wait for 0.5 seconds
+[32mINFO    [0m framework:navigation_page.py:86   - Regular item: Join Our Team
+[32mINFO    [0m framework:base_page.py:94 Hard wait for 0.5 seconds
+[32mINFO    [0m framework:navigation_page.py:86   - Regular item: Get in Touch
+[32mINFO    [0m framework:base_page.py:94 Hard wait for 0.5 seconds
+[32mINFO    [0m framework:navigation_page.py:86   - Regular item: Get A Quote
+[32mINFO    [0m framework:navigation_page.py:92 Total dropdown menus: 0
+[32mINFO    [0m framework:assertions.py:58 Assertion passed: Menu items are required
+[32mINFO    [0m framework:test_login.py:314 
+================================================================================
+[32mINFO    [0m framework:test_login.py:315 PHASE 3: Section Navigation
+[32mINFO    [0m framework:test_login.py:316 ================================================================================
+[32mINFO    [0m framework:navigation_page.py:155 
+============================================================
+[32mINFO    [0m framework:navigation_page.py:156 NAVIGATING ALL SECTIONS
+[32mINFO    [0m framework:navigation_page.py:157 ============================================================
+[32mINFO    [0m framework:navigation_page.py:101 ------------------------------------------------------------
+[32mINFO    [0m framework:navigation_page.py:102 NAVIGATING TO: About Us
+[32mINFO    [0m framework:navigation_page.py:103 ------------------------------------------------------------
+[32mINFO    [0m framework:navigation_page.py:124 Attempting partial match for: About Us
+[32mINFO    [0m framework:base_page.py:43 Clicking on element: text=About Us
+[1m[31mERROR   [0m framework:navigation_page.py:146 Error navigating to About Us: Locator.click: Error: strict mode violation: locator("text=About Us") resolved to 4 elements:
+    1) <span>About Us</span> aka get_by_role("link", name="About Us")
+    2) <a href="/about-us">About Us</a> aka locator("#menu-mobile").get_by_text("About Us")
+    3) <span>Learn More About Us</span> aka get_by_role("link", name="Learn more about InheritX")
+    4) <span class="fw-3">About Us</span> aka get_by_role("main").get_by_text("About Us", exact=True)
+
+Call log:
+  - waiting for locator("text=About Us")
+
+[32mINFO    [0m framework:navigation_page.py:166 Returning to home...
+[32mINFO    [0m framework:base_page.py:34 Going back to previous page
+[32mINFO    [0m framework:base_page.py:90 Waiting for page load state: networkidle
+[32mINFO    [0m framework:base_page.py:94 Hard wait for 0.5 seconds
+[32mINFO    [0m framework:navigation_page.py:101 ------------------------------------------------------------
+[32mINFO    [0m framework:navigation_page.py:102 NAVIGATING TO: Services
+[32mINFO    [0m framework:navigation_page.py:103 ------------------------------------------------------------
+[32mINFO    [0m framework:navigation_page.py:124 Attempting partial match for: Services
+[32mINFO    [0m framework:base_page.py:43 Clicking on element: text=Services
+[1m[31mERROR   [0m framework:navigation_page.py:146 Error navigating to Services: Locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator("text=Services")
+
+[32mINFO    [0m framework:navigation_page.py:166 Returning to home...
+[32mINFO    [0m framework:base_page.py:34 Going back to previous page
+[32mINFO    [0m framework:base_page.py:90 Waiting for page load state: networkidle
+[32mINFO    [0m framework:base_page.py:94 Hard wait for 0.5 seconds
+[32mINFO    [0m framework:navigation_page.py:101 ------------------------------------------------------------
+[32mINFO    [0m framework:navigation_page.py:102 NAVIGATING TO: Contact
+[32mINFO    [0m framework:navigation_page.py:103 ------------------------------------------------------------
+[32mINFO    [0m framework:navigation_page.py:124 Attempting partial match for: Contact
+[32mINFO    [0m framework:base_page.py:43 Clicking on element: text=Contact
+[1m[31mERROR   [0m framework:navigation_page.py:146 Error navigating to Contact: Locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator("text=Contact")
+
+[32mINFO    [0m framework:navigation_page.py:166 Returning to home...
+[32mINFO    [0m framework:base_page.py:34 Going back to previous page
+[32mINFO    [0m framework:base_page.py:90 Waiting for page load state: networkidle
+[32mINFO    [0m framework:base_page.py:94 Hard wait for 0.5 seconds
+[32mINFO    [0m framework:navigation_page.py:171 
+============================================================
+[32mINFO    [0m framework:navigation_page.py:172 NAVIGATION SUMMARY
+[32mINFO    [0m framework:navigation_page.py:173 ============================================================
+[32mINFO    [0m framework:navigation_page.py:176 Total sections: 3
+[32mINFO    [0m framework:navigation_page.py:177 Successful: 0
+[32mINFO    [0m framework:navigation_page.py:178 Failed: 3
+[33mWARNING [0m framework:assertions.py:32 Assertion failed: All 3 sections should be accessible | Expected: 3, Got: 0
+[32mINFO    [0m framework:test_login.py:328 
+================================================================================
+[32mINFO    [0m framework:test_login.py:329 FINAL REPORT
+[32mINFO    [0m framework:test_login.py:330 ================================================================================
+[32mINFO    [0m framework:test_login.py:347 ✓ Final report saved to: /Users/vijender/Downloads/PlaywrightFramework/playwright-framework/reports/complete_validation_report.json
+[1m[31mERROR   [0m framework:assertions.py:79 
+========== SOFT ASSERTION FAILURES (1) ==========
+[1m[31mERROR   [0m framework:assertions.py:81 1. FAILED: All 3 sections should be accessible | Expected: 3, Got: 0
+[1m[31mERROR   [0m framework:assertions.py:82 ============================================================
+[1m[31mERROR   [0m framework:test_login.py:355 
+❌ Complete Website Validation FAILED: Complete validation failed
+assert not True
+ +  where True = has_failures()
+ +    where has_failures = <utils.assertions.SoftAssertions object at 0x1049102b0>.has_failures
+
+[32mINFO    [0m framework:base_page.py:144 Screenshot saved: /Users/vijender/Downloads/PlaywrightFramework/playwright-framework/screenshots/complete_validation_failure_20260407_180543.png
+[32mINFO    [0m framework:test_login.py:34 
+================================================================================
+[32mINFO    [0m framework:test_login.py:35 TEST COMPLETED
+[32mINFO    [0m framework:test_login.py:36 ================================================================================

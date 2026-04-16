@@ -1,0 +1,118 @@
+INFO     framework:test_login.py:30 
+================================================================================
+INFO     framework:test_login.py:31 TEST STARTED
+INFO     framework:test_login.py:32 ================================================================================
+INFO     framework:test_login.py:55 
+🔍 Starting Header Validation Test...
+
+INFO     framework:test_login.py:63 STEP 1: Launching Application
+INFO     framework:base_page.py:18 Opening URL: https://www.inheritx.com
+INFO     framework:base_page.py:21 URL loaded successfully. Title: Top AI, Web, and Mobile App Development for Startups & Enterprises | InheritX
+INFO     framework:test_login.py:67 STEP 2: Validating Page Load
+INFO     framework:header_page.py:25 ============================================================
+INFO     framework:header_page.py:26 VALIDATING PAGE LOAD
+INFO     framework:header_page.py:27 ============================================================
+INFO     framework:header_page.py:32 Page URL: https://www.inheritx.com/
+INFO     framework:header_page.py:33 Page Title: Top AI, Web, and Mobile App Development for Startups & Enterprises | InheritX
+INFO     framework:assertions.py:58 Assertion passed: Page title should not be empty
+INFO     framework:assertions.py:58 Assertion passed: Page URL should not be empty
+INFO     framework:test_login.py:73 STEP 3: Locating Header Container
+INFO     framework:header_page.py:43 Locating header container...
+INFO     framework:base_page.py:78 Waiting for element: header
+INFO     framework:header_page.py:46 Header found. Highlighting...
+INFO     framework:base_page.py:159 Highlighting element: header
+INFO     framework:base_page.py:94 Hard wait for 0.5 seconds
+INFO     framework:base_page.py:154 Element screenshot saved: /Users/vijender/Downloads/PlaywrightFramework/playwright-framework/screenshots/header_highlighted_20260407_174322.png
+INFO     framework:assertions.py:18 Assertion passed: Header container should exist
+INFO     framework:test_login.py:78 STEP 4: Extracting Company Information
+INFO     framework:header_page.py:55 ------------------------------------------------------------
+INFO     framework:header_page.py:56 EXTRACTING COMPANY INFORMATION
+INFO     framework:header_page.py:57 ------------------------------------------------------------
+INFO     framework:base_page.py:100 Got text from h1, span[class*='logo']: Because we deliver the best solutions to stay ahead
+INFO     framework:header_page.py:66 Company Name: Because we deliver the best solutions to stay ahead
+WARNING  framework:header_page.py:82 Logo not found
+INFO     framework:assertions.py:58 Assertion passed: Company name should be extracted
+INFO     framework:test_login.py:81 🏢 Company Info: {'name': 'Because we deliver\xa0the\xa0best solutions to stay\xa0ahead', 'logo_alt': 'Not found'}
+INFO     framework:test_login.py:84 STEP 5: Extracting Contact Information
+INFO     framework:header_page.py:91 ------------------------------------------------------------
+INFO     framework:header_page.py:92 EXTRACTING CONTACT INFORMATION
+INFO     framework:header_page.py:93 ------------------------------------------------------------
+INFO     framework:base_page.py:100 Got text from header: About Us
+Services
+Hire Experts
+Portfolio
+Case Studies
+Blog
+Join Our Team
+Get in Touch
+Get A Quote
+INFO     framework:data_extractor.py:16 Extracted 0 email(s): []
+INFO     framework:header_page.py:105 Found 0 email(s)
+INFO     framework:data_extractor.py:24 Extracted 0 phone number(s): []
+INFO     framework:header_page.py:110 Found 0 phone(s)
+WARNING  framework:assertions.py:56 Assertion failed: Emails should be extracted
+WARNING  framework:assertions.py:56 Assertion failed: Phones should be extracted
+INFO     framework:test_login.py:90 STEP 6: Validating Contact Information
+INFO     framework:header_page.py:119 ------------------------------------------------------------
+INFO     framework:header_page.py:120 VALIDATING CONTACT INFORMATION
+INFO     framework:header_page.py:121 ------------------------------------------------------------
+WARNING  framework:assertions.py:56 Assertion failed: At least one valid email should be found
+WARNING  framework:assertions.py:56 Assertion failed: At least one valid phone should be found
+INFO     framework:test_login.py:102 STEP 7: Generating Header Report
+INFO     framework:header_page.py:152 
+============================================================
+INFO     framework:header_page.py:153 COMPLETE HEADER DATA EXTRACTION
+INFO     framework:header_page.py:154 ============================================================
+INFO     framework:header_page.py:25 ============================================================
+INFO     framework:header_page.py:26 VALIDATING PAGE LOAD
+INFO     framework:header_page.py:27 ============================================================
+INFO     framework:header_page.py:32 Page URL: https://www.inheritx.com/
+INFO     framework:header_page.py:33 Page Title: Top AI, Web, and Mobile App Development for Startups & Enterprises | InheritX
+INFO     framework:header_page.py:55 ------------------------------------------------------------
+INFO     framework:header_page.py:56 EXTRACTING COMPANY INFORMATION
+INFO     framework:header_page.py:57 ------------------------------------------------------------
+INFO     framework:base_page.py:100 Got text from h1, span[class*='logo']: Because we deliver the best solutions to stay ahead
+INFO     framework:header_page.py:66 Company Name: Because we deliver the best solutions to stay ahead
+WARNING  framework:header_page.py:82 Logo not found
+INFO     framework:header_page.py:91 ------------------------------------------------------------
+INFO     framework:header_page.py:92 EXTRACTING CONTACT INFORMATION
+INFO     framework:header_page.py:93 ------------------------------------------------------------
+INFO     framework:base_page.py:100 Got text from header: About Us
+Services
+Hire Experts
+Portfolio
+Case Studies
+Blog
+Join Our Team
+Get in Touch
+Get A Quote
+INFO     framework:data_extractor.py:16 Extracted 0 email(s): []
+INFO     framework:header_page.py:105 Found 0 email(s)
+INFO     framework:data_extractor.py:24 Extracted 0 phone number(s): []
+INFO     framework:header_page.py:110 Found 0 phone(s)
+INFO     framework:header_page.py:119 ------------------------------------------------------------
+INFO     framework:header_page.py:120 VALIDATING CONTACT INFORMATION
+INFO     framework:header_page.py:121 ------------------------------------------------------------
+INFO     framework:header_page.py:167 
+============================================================
+INFO     framework:header_page.py:168 HEADER DATA EXTRACTION COMPLETE
+INFO     framework:header_page.py:169 ============================================================
+INFO     framework:test_login.py:110 ✓ Header data saved to: /Users/vijender/Downloads/PlaywrightFramework/playwright-framework/reports/header_data.json
+ERROR    framework:assertions.py:79 
+========== SOFT ASSERTION FAILURES (4) ==========
+ERROR    framework:assertions.py:81 1. FAILED: Emails should be extracted | Value is empty
+ERROR    framework:assertions.py:81 2. FAILED: Phones should be extracted | Value is empty
+ERROR    framework:assertions.py:81 3. FAILED: At least one valid email should be found | Value is empty
+ERROR    framework:assertions.py:81 4. FAILED: At least one valid phone should be found | Value is empty
+ERROR    framework:assertions.py:82 ============================================================
+ERROR    framework:test_login.py:121 
+❌ Header Validation Test FAILED: Header validation failed with soft assertion errors
+assert not True
+ +  where True = has_failures()
+ +    where has_failures = <utils.assertions.SoftAssertions object at 0x105111160>.has_failures
+
+INFO     framework:base_page.py:144 Screenshot saved: /Users/vijender/Downloads/PlaywrightFramework/playwright-framework/screenshots/header_test_failure_20260407_174323.png
+INFO     framework:test_login.py:34 
+================================================================================
+INFO     framework:test_login.py:35 TEST COMPLETED
+INFO     framework:test_login.py:36 ================================================================================

@@ -1,0 +1,103 @@
+{
+  "website": "https://www.inheritx.com",
+  "page_title": "",
+  "page_url": "about:blank",
+  "header_data": {
+    "page_info": {
+      "url": "https://www.inheritx.com/",
+      "title": "Top AI, Web, and Mobile App Development for Startups & Enterprises | InheritX",
+      "is_loaded": "https://www.inheritx.com/"
+    },
+    "company_info": {
+      "name": "Because we deliver\u00a0the\u00a0best solutions to stay\u00a0ahead",
+      "logo_alt": "Not found"
+    },
+    "contact_info": {
+      "emails": [],
+      "phones": []
+    },
+    "contact_validation": {
+      "emails_valid": [],
+      "emails_invalid": [],
+      "phones_valid": [],
+      "phones_invalid": []
+    }
+  },
+  "menu_items": [
+    "About Us",
+    "Services",
+    "iPhone App Development",
+    "Android App Development",
+    "Kotlin App Development",
+    "Flutter App Development",
+    "React Native App Development",
+    "iPad/Tablet App Development",
+    "Xamarin App Development",
+    "Ionic App Development",
+    "Python Development",
+    "NextJS Development",
+    "Laravel Development",
+    "ReactJS Development",
+    "Node.js Development",
+    "PHP Development",
+    "JAVA Development",
+    "WordPress Development",
+    "Magento Development",
+    "Machine Learning Development",
+    "AI Agents",
+    "AI & ML Model Expertise",
+    "AWS Services",
+    "Google Cloud Services",
+    "PWA Development",
+    "SEO Services",
+    "IOT Development",
+    "Hire Experts",
+    "Hire iPhone Developer",
+    "Hire Android Developer",
+    "Hire React Native Developer",
+    "Hire Flutter Developer",
+    "Hire Phonegap Developer",
+    "Hire AngularJS Developer",
+    "Hire ReactJS Developer",
+    "Hire Node.js Developer",
+    "Hire PHP Developer",
+    "Hire Laravel Developer",
+    "Hire Python Developer",
+    "Hire WordPress Developer",
+    "Hire ASP Developer",
+    "Portfolio",
+    "Case Studies",
+    "Blog",
+    "Join Our Team",
+    "Get in Touch",
+    "Get A Quote"
+  ],
+  "dropdowns": [],
+  "navigation_results": [
+    {
+      "section": "About Us",
+      "success": false,
+      "url_before": "https://www.inheritx.com/",
+      "url_after": "https://www.inheritx.com/",
+      "page_title": "Top AI, Web, and Mobile App Development for Startups & Enterprises | InheritX",
+      "error": "Locator.click: Error: strict mode violation: locator(\"text=About Us\") resolved to 4 elements:\n    1) <span>About Us</span> aka get_by_role(\"link\", name=\"About Us\")\n    2) <a href=\"/about-us\">About Us</a> aka locator(\"#menu-mobile\").get_by_text(\"About Us\")\n    3) <span>Learn More About Us</span> aka get_by_role(\"link\", name=\"Learn more about InheritX\")\n    4) <span class=\"fw-3\">About Us</span> aka get_by_role(\"main\").get_by_text(\"About Us\", exact=True)\n\nCall log:\n  - waiting for locator(\"text=About Us\")\n"
+    },
+    {
+      "section": "Services",
+      "success": false,
+      "url_before": "about:blank",
+      "url_after": "about:blank",
+      "page_title": "",
+      "error": "Locator.click: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\"text=Services\")\n"
+    },
+    {
+      "section": "Contact",
+      "success": false,
+      "url_before": "about:blank",
+      "url_after": "about:blank",
+      "page_title": "",
+      "error": "Locator.click: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\"text=Contact\")\n"
+    }
+  ],
+  "test_status": "FAILED"
+}

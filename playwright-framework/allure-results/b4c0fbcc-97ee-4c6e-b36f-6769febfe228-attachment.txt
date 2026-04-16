@@ -1,0 +1,121 @@
+[32mINFO    [0m framework:test_login.py:31 
+================================================================================
+[32mINFO    [0m framework:test_login.py:32 TEST STARTED
+[32mINFO    [0m framework:test_login.py:33 ================================================================================
+[32mINFO    [0m framework:test_login.py:138 
+🔎 Starting Phase 1: Header + About Us Validation...
+
+[32mINFO    [0m framework:test_login.py:145 STEP 1: Launch application and verify header
+[32mINFO    [0m framework:base_page.py:18 Opening URL: https://www.inheritx.com
+[32mINFO    [0m framework:base_page.py:21 URL loaded successfully. Title: Top AI, Web, and Mobile App Development for Startups & Enterprises | InheritX
+[32mINFO    [0m framework:header_page.py:29 ============================================================
+[32mINFO    [0m framework:header_page.py:30 VALIDATING PAGE LOAD
+[32mINFO    [0m framework:header_page.py:31 ============================================================
+[32mINFO    [0m framework:header_page.py:36 Page URL: https://www.inheritx.com/
+[32mINFO    [0m framework:header_page.py:37 Page Title: Top AI, Web, and Mobile App Development for Startups & Enterprises | InheritX
+[32mINFO    [0m framework:assertions.py:58 Assertion passed: Page title should not be empty
+[32mINFO    [0m framework:assertions.py:58 Assertion passed: Page URL should not be empty
+[32mINFO    [0m framework:test_login.py:151 STEP 2: Header extraction and visual validation
+[32mINFO    [0m framework:header_page.py:47 Locating header container...
+[32mINFO    [0m framework:base_page.py:78 Waiting for element: header
+[32mINFO    [0m framework:header_page.py:50 Header found. Highlighting...
+[32mINFO    [0m framework:base_page.py:166 Highlighting element: header with color=cyan
+[32mINFO    [0m framework:base_page.py:145 Screenshot saved: /Users/vijender/Downloads/PlaywrightFramework/playwright-framework/screenshots/header_container_20260408_111544.png
+[32mINFO    [0m framework:assertions.py:18 Assertion passed: Header container should exist
+[32mINFO    [0m framework:header_page.py:60 ------------------------------------------------------------
+[32mINFO    [0m framework:header_page.py:61 EXTRACTING LOGO METADATA
+[32mINFO    [0m framework:header_page.py:62 ------------------------------------------------------------
+[32mINFO    [0m framework:base_page.py:166 Highlighting element: header img[alt*='InheritX'], header img[alt*='logo'], a[href='/'] img with color=#00ff99
+[1m[31mERROR   [0m framework:header_page.py:85 Error extracting logo metadata: Locator.get_attribute: Error: strict mode violation: locator("header img[alt*='InheritX'], header img[alt*='logo'], a[href='/'] img") resolved to 3 elements:
+    1) <img width="250" height="40" data-nimg="1" decoding="async" alt="InheritX logo" fetchpriority="high" src="/image/logo/inx-logo.svg"/> aka locator("#header").get_by_role("link", name="InheritX - Go to homepage")
+    2) <img width="250" height="40" data-nimg="1" decoding="async" alt="InheritX logo" fetchpriority="high" src="/image/logo/inx-logo.svg"/> aka locator("#canvasMobile").get_by_alt_text("InheritX logo")
+    3) <img alt="logo" width="250" height="40" data-nimg="1" loading="lazy" decoding="async" src="/image/logo/inx-logo.svg"/> aka locator("#footer").get_by_role("link", name="InheritX - Go to homepage")
+
+Call log:
+  - waiting for locator("header img[alt*='InheritX'], header img[alt*='logo'], a[href='/'] img")
+
+[33mWARNING [0m framework:assertions.py:16 Assertion failed: Logo should be visible
+[32mINFO    [0m framework:assertions.py:18 Assertion passed: Logo should not be broken
+[33mWARNING [0m framework:assertions.py:16 Assertion failed: Logo dimensions should be valid
+[32mINFO    [0m framework:test_login.py:159 STEP 3: Top header contact information extraction
+[32mINFO    [0m framework:header_page.py:91 ------------------------------------------------------------
+[32mINFO    [0m framework:header_page.py:92 EXTRACTING TOP HEADER CONTACT EMAILS
+[32mINFO    [0m framework:header_page.py:93 ------------------------------------------------------------
+[32mINFO    [0m framework:base_page.py:166 Highlighting element: .top-bar, .topbar, .top-header, .header-top with color=cyan
+[32mINFO    [0m framework:base_page.py:94 Hard wait for 0.3 seconds
+[32mINFO    [0m framework:data_extractor.py:32 Email 'contact@inheritx.com' validation: True
+[32mINFO    [0m framework:data_extractor.py:32 Email 'contact@inheritx.com' validation: True
+[32mINFO    [0m framework:header_page.py:115 Sales inquiries label found
+[32mINFO    [0m framework:header_page.py:117 Career inquiries label found
+[32mINFO    [0m framework:header_page.py:121 Top header emails: {'contact_email': 'contact@inheritx.com', 'sales_email': '', 'career_email': ''}
+[32mINFO    [0m framework:base_page.py:166 Highlighting element: a[href^='mailto:'] with color=#00ff99
+[32mINFO    [0m framework:base_page.py:166 Highlighting element: text=Sales Inquiries with color=#00ff99
+[32mINFO    [0m framework:base_page.py:166 Highlighting element: text=Career Inquiries with color=#00ff99
+[32mINFO    [0m framework:base_page.py:145 Screenshot saved: /Users/vijender/Downloads/PlaywrightFramework/playwright-framework/screenshots/header_contact_highlights_20260408_111545.png
+[32mINFO    [0m framework:header_page.py:129 ------------------------------------------------------------
+[32mINFO    [0m framework:header_page.py:130 VALIDATING HEADER EMAILS
+[32mINFO    [0m framework:header_page.py:131 ------------------------------------------------------------
+[32mINFO    [0m framework:data_extractor.py:32 Email 'contact@inheritx.com' validation: True
+[32mINFO    [0m framework:header_page.py:138 ✓ contact_email valid: contact@inheritx.com
+[33mWARNING [0m framework:header_page.py:140 ✗ sales_email invalid or missing: 
+[33mWARNING [0m framework:header_page.py:140 ✗ career_email invalid or missing: 
+[32mINFO    [0m framework:assertions.py:18 Assertion passed: Contact email should be present and valid
+[32mINFO    [0m framework:test_login.py:165 STEP 4: Saving header report
+[32mINFO    [0m framework:test_login.py:176 ✓ Header report saved to: /Users/vijender/Downloads/PlaywrightFramework/playwright-framework/reports/phase1_header_report.json
+[32mINFO    [0m framework:test_login.py:178 STEP 5: Navigate to About Us page
+[32mINFO    [0m framework:about_us_page.py:22 Navigating to the About Us page
+[32mINFO    [0m framework:base_page.py:166 Highlighting element: a:has-text('About Us') with color=#00ffcc
+[32mINFO    [0m framework:base_page.py:43 Clicking on element: a:has-text('About Us')
+[1m[31mERROR   [0m framework:about_us_page.py:34 Error navigating to About Us: Locator.click: Error: strict mode violation: locator("a:has-text('About Us')") resolved to 3 elements:
+    1) <a href="/about-us" class="item-link body-2">…</a> aka get_by_role("link", name="About Us")
+    2) <a href="/about-us">About Us</a> aka locator("#menu-mobile").get_by_text("About Us")
+    3) <a href="/about-us" class="tf-btn no-bg text-underline" aria-label="Learn more about InheritX Solutions">…</a> aka get_by_role("link", name="Learn more about InheritX")
+
+Call log:
+  - waiting for locator("a:has-text('About Us')")
+
+[33mWARNING [0m framework:assertions.py:16 Assertion failed: About Us navigation should succeed
+[32mINFO    [0m framework:about_us_page.py:38 Validating About Us page load
+[32mINFO    [0m framework:about_us_page.py:52 About Us URL: https://www.inheritx.com/
+[32mINFO    [0m framework:about_us_page.py:53 About Us heading found: About Us
+[32mINFO    [0m framework:assertions.py:18 Assertion passed: Should be on About Us page
+[32mINFO    [0m framework:test_login.py:184 STEP 6: Extract About Us introductory content
+[32mINFO    [0m framework:about_us_page.py:62 Extracting first visible introduction section from About Us
+[32mINFO    [0m framework:base_page.py:166 Highlighting element: <Locator frame=<Frame name= url='https://www.inheritx.com/'> selector='section >> nth=0'> with color=#00ff99
+[1m[31mERROR   [0m framework:about_us_page.py:77 Error extracting intro section: Locator.screenshot: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator("about_us_intro_0").first
+
+[32mINFO    [0m framework:assertions.py:18 Assertion passed: Intro text should be meaningful
+[32mINFO    [0m framework:test_login.py:188 STEP 7: Locate journey section and timeline
+[32mINFO    [0m framework:about_us_page.py:82 Locating journey section heading
+[33mWARNING [0m framework:about_us_page.py:92 Journey heading not found
+[33mWARNING [0m framework:assertions.py:16 Assertion failed: Journey heading should be found
+[32mINFO    [0m framework:about_us_page.py:99 Extracting timeline year items from About Us page
+[32mINFO    [0m framework:about_us_page.py:104 Found 0 timeline year elements
+[33mWARNING [0m framework:assertions.py:56 Assertion failed: Timeline items should be extracted
+[32mINFO    [0m framework:about_us_page.py:128 Validating timeline data order and completeness
+[32mINFO    [0m framework:assertions.py:18 Assertion passed: Timeline years should be chronological
+[32mINFO    [0m framework:assertions.py:18 Assertion passed: Timeline should contain no duplicate years
+[32mINFO    [0m framework:assertions.py:18 Assertion passed: Each timeline entry should have a description
+[32mINFO    [0m framework:test_login.py:199 STEP 8: Save About Us data
+[32mINFO    [0m framework:test_login.py:210 ✓ About Us report saved to: /Users/vijender/Downloads/PlaywrightFramework/playwright-framework/reports/phase1_about_us_report.json
+[1m[31mERROR   [0m framework:assertions.py:79 
+========== SOFT ASSERTION FAILURES (5) ==========
+[1m[31mERROR   [0m framework:assertions.py:81 1. FAILED: Logo should be visible
+[1m[31mERROR   [0m framework:assertions.py:81 2. FAILED: Logo dimensions should be valid
+[1m[31mERROR   [0m framework:assertions.py:81 3. FAILED: About Us navigation should succeed
+[1m[31mERROR   [0m framework:assertions.py:81 4. FAILED: Journey heading should be found
+[1m[31mERROR   [0m framework:assertions.py:81 5. FAILED: Timeline items should be extracted | Value is empty
+[1m[31mERROR   [0m framework:assertions.py:82 ============================================================
+[1m[31mERROR   [0m framework:test_login.py:218 
+❌ Phase 1 Header + About Us Validation FAILED: Phase 1 validation had one or more failures
+assert not True
+ +  where True = has_failures()
+ +    where has_failures = <utils.assertions.SoftAssertions object at 0x1077e5160>.has_failures
+
+[32mINFO    [0m framework:base_page.py:145 Screenshot saved: /Users/vijender/Downloads/PlaywrightFramework/playwright-framework/screenshots/phase1_failure_20260408_111617.png
+[32mINFO    [0m framework:test_login.py:35 
+================================================================================
+[32mINFO    [0m framework:test_login.py:36 TEST COMPLETED
+[32mINFO    [0m framework:test_login.py:37 ================================================================================

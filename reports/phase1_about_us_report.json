@@ -1,0 +1,93 @@
+{
+  "about_page_info": {
+    "url": "https://www.inheritx.com/about-us",
+    "heading": "Our Exciting Journey So Far",
+    "is_about_page": true
+  },
+  "intro_text": "Who We Are\n\nSince 2011, excellent customer service has not just been a phrase, but a core value of InheritX Solutions. Developing high-quality solutions in the web and mobile app domains has been a way of life at InheritX for over fourteen years. Our client-centric approach and no compromise on performance have made us an undisputed leader in mobile app, web, game, and digital marketing.\n\nAt InheritX, our aim has remained the same since inception \u2013 to make and keep our clients happy. This is the reason why we have a large clientele across different industry sectors worldwide. Our happy clients include startups, SMEs, and even a few Fortune 500 companies. Our in-house team of experienced developers makes it possible to transform your creative concepts into innovative IT solutions.",
+  "journey_heading": "Our Exciting Journey So Far",
+  "timeline_items": [
+    {
+      "year": "2011",
+      "description": "Birth of InheritX"
+    },
+    {
+      "year": "2012",
+      "description": "Steady Growth"
+    },
+    {
+      "year": "2013",
+      "description": "Expansion Phase"
+    },
+    {
+      "year": "2014",
+      "description": "International Presence"
+    },
+    {
+      "year": "2015",
+      "description": "Gaining Recognition"
+    },
+    {
+      "year": "2016",
+      "description": "Milestone Achieved"
+    },
+    {
+      "year": "2017",
+      "description": "Diversifying Expertise"
+    },
+    {
+      "year": "2018",
+      "description": "Global Recognition"
+    },
+    {
+      "year": "2019",
+      "description": "Expanding Horizons"
+    },
+    {
+      "year": "2020",
+      "description": "Resilience and Innovation"
+    },
+    {
+      "year": "2021",
+      "description": "Technological Leadership"
+    },
+    {
+      "year": "2022",
+      "description": "Expanding Clientele"
+    },
+    {
+      "year": "2023",
+      "description": "Strengthening Ecosystem"
+    },
+    {
+      "year": "2024",
+      "description": "Future-Ready"
+    },
+    {
+      "year": "2025",
+      "description": "Expanding Horizons"
+    }
+  ],
+  "timeline_validation": {
+    "years_present": [
+      "2011",
+      "2012",
+      "2013",
+      "2014",
+      "2015",
+      "2016",
+      "2017",
+      "2018",
+      "2019",
+      "2020",
+      "2021",
+      "2022",
+      "2023",
+      "2024",
+      "2025"
+    ],
+    "duplicates": [],
+    "chronological": true,
+    "missing_description": []
+  }
+}

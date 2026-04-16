@@ -1,0 +1,111 @@
+[32mINFO    [0m framework:test_login.py:31 
+================================================================================
+[32mINFO    [0m framework:test_login.py:32 TEST STARTED
+[32mINFO    [0m framework:test_login.py:33 ================================================================================
+[32mINFO    [0m framework:test_login.py:307 
+🧭 Starting Full Navigation Test...
+
+[32mINFO    [0m framework:test_login.py:314 STEP 1: Launching Application
+[32mINFO    [0m framework:base_page.py:18 Opening URL: https://www.inheritx.com
+[32mINFO    [0m framework:base_page.py:21 URL loaded successfully. Title: Top AI, Web, and Mobile App Development for Startups & Enterprises | InheritX
+[32mINFO    [0m framework:test_login.py:326 STEP 2: Defined 4 sections to navigate
+[32mINFO    [0m framework:test_login.py:328   1. About Us
+[32mINFO    [0m framework:test_login.py:328   2. Services
+[32mINFO    [0m framework:test_login.py:328   3. Portfolio
+[32mINFO    [0m framework:test_login.py:328   4. Contact
+[32mINFO    [0m framework:test_login.py:331 STEP 3: Navigating All Sections
+[32mINFO    [0m framework:navigation_page.py:155 
+============================================================
+[32mINFO    [0m framework:navigation_page.py:156 NAVIGATING ALL SECTIONS
+[32mINFO    [0m framework:navigation_page.py:157 ============================================================
+[32mINFO    [0m framework:navigation_page.py:101 ------------------------------------------------------------
+[32mINFO    [0m framework:navigation_page.py:102 NAVIGATING TO: About Us
+[32mINFO    [0m framework:navigation_page.py:103 ------------------------------------------------------------
+[32mINFO    [0m framework:navigation_page.py:120 Clicking on: About Us
+[32mINFO    [0m framework:base_page.py:43 Clicking on element: text=About Us
+[32mINFO    [0m framework:base_page.py:94 Waiting for page load state: networkidle
+[32mINFO    [0m framework:base_page.py:98 Hard wait for 1 seconds
+[33mWARNING [0m framework:navigation_page.py:142 URL did not change for About Us
+[32mINFO    [0m framework:navigation_page.py:166 Returning to home...
+[32mINFO    [0m framework:base_page.py:34 Going back to previous page
+[32mINFO    [0m framework:base_page.py:94 Waiting for page load state: networkidle
+[32mINFO    [0m framework:base_page.py:98 Hard wait for 0.5 seconds
+[32mINFO    [0m framework:navigation_page.py:101 ------------------------------------------------------------
+[32mINFO    [0m framework:navigation_page.py:102 NAVIGATING TO: Services
+[32mINFO    [0m framework:navigation_page.py:103 ------------------------------------------------------------
+[32mINFO    [0m framework:navigation_page.py:120 Clicking on: Services
+[32mINFO    [0m framework:base_page.py:43 Clicking on element: text=Services
+[32mINFO    [0m framework:base_page.py:94 Waiting for page load state: networkidle
+[32mINFO    [0m framework:base_page.py:98 Hard wait for 1 seconds
+[33mWARNING [0m framework:navigation_page.py:142 URL did not change for Services
+[32mINFO    [0m framework:navigation_page.py:166 Returning to home...
+[32mINFO    [0m framework:base_page.py:34 Going back to previous page
+[32mINFO    [0m framework:base_page.py:94 Waiting for page load state: networkidle
+[32mINFO    [0m framework:base_page.py:98 Hard wait for 0.5 seconds
+[32mINFO    [0m framework:navigation_page.py:101 ------------------------------------------------------------
+[32mINFO    [0m framework:navigation_page.py:102 NAVIGATING TO: Portfolio
+[32mINFO    [0m framework:navigation_page.py:103 ------------------------------------------------------------
+[32mINFO    [0m framework:navigation_page.py:120 Clicking on: Portfolio
+[32mINFO    [0m framework:base_page.py:43 Clicking on element: text=Portfolio
+[32mINFO    [0m framework:base_page.py:94 Waiting for page load state: networkidle
+[32mINFO    [0m framework:base_page.py:98 Hard wait for 1 seconds
+[33mWARNING [0m framework:navigation_page.py:142 URL did not change for Portfolio
+[32mINFO    [0m framework:navigation_page.py:166 Returning to home...
+[32mINFO    [0m framework:base_page.py:34 Going back to previous page
+[32mINFO    [0m framework:base_page.py:94 Waiting for page load state: networkidle
+[32mINFO    [0m framework:base_page.py:98 Hard wait for 0.5 seconds
+[32mINFO    [0m framework:navigation_page.py:101 ------------------------------------------------------------
+[32mINFO    [0m framework:navigation_page.py:102 NAVIGATING TO: Contact
+[32mINFO    [0m framework:navigation_page.py:103 ------------------------------------------------------------
+[32mINFO    [0m framework:navigation_page.py:120 Clicking on: Contact
+[32mINFO    [0m framework:base_page.py:43 Clicking on element: text=Contact
+[32mINFO    [0m framework:base_page.py:94 Waiting for page load state: networkidle
+[32mINFO    [0m framework:base_page.py:98 Hard wait for 1 seconds
+[33mWARNING [0m framework:navigation_page.py:142 URL did not change for Contact
+[32mINFO    [0m framework:navigation_page.py:166 Returning to home...
+[32mINFO    [0m framework:base_page.py:34 Going back to previous page
+[32mINFO    [0m framework:base_page.py:94 Waiting for page load state: networkidle
+[32mINFO    [0m framework:base_page.py:98 Hard wait for 0.5 seconds
+[32mINFO    [0m framework:navigation_page.py:171 
+============================================================
+[32mINFO    [0m framework:navigation_page.py:172 NAVIGATION SUMMARY
+[32mINFO    [0m framework:navigation_page.py:173 ============================================================
+[32mINFO    [0m framework:navigation_page.py:176 Total sections: 4
+[32mINFO    [0m framework:navigation_page.py:177 Successful: 0
+[32mINFO    [0m framework:navigation_page.py:178 Failed: 4
+[32mINFO    [0m framework:test_login.py:335 STEP 4: Validating Navigation Results
+[33mWARNING [0m framework:assertions.py:16 Assertion failed: Navigation to 'About Us' should be successful
+[33mWARNING [0m framework:assertions.py:16 Assertion failed: Navigation to 'Services' should be successful
+[33mWARNING [0m framework:assertions.py:16 Assertion failed: Navigation to 'Portfolio' should be successful
+[33mWARNING [0m framework:assertions.py:16 Assertion failed: Navigation to 'Contact' should be successful
+[32mINFO    [0m framework:test_login.py:343 STEP 5: Generating Navigation Report
+[32mINFO    [0m framework:navigation_page.py:184 
+NAVIGATION RESULTS SUMMARY:
+[32mINFO    [0m framework:navigation_page.py:185 ------------------------------------------------------------
+[32mINFO    [0m framework:navigation_page.py:189 1. About Us: ✗ FAILED
+[32mINFO    [0m framework:navigation_page.py:191    Error: URL did not change
+[32mINFO    [0m framework:navigation_page.py:189 2. Services: ✗ FAILED
+[32mINFO    [0m framework:navigation_page.py:191    Error: URL did not change
+[32mINFO    [0m framework:navigation_page.py:189 3. Portfolio: ✗ FAILED
+[32mINFO    [0m framework:navigation_page.py:191    Error: URL did not change
+[32mINFO    [0m framework:navigation_page.py:189 4. Contact: ✗ FAILED
+[32mINFO    [0m framework:navigation_page.py:191    Error: URL did not change
+[32mINFO    [0m framework:test_login.py:351 ✓ Navigation results saved to: /Users/vijender/Downloads/PlaywrightFramework/playwright-framework/reports/navigation_results.json
+[1m[31mERROR   [0m framework:assertions.py:79 
+========== SOFT ASSERTION FAILURES (4) ==========
+[1m[31mERROR   [0m framework:assertions.py:81 1. FAILED: Navigation to 'About Us' should be successful
+[1m[31mERROR   [0m framework:assertions.py:81 2. FAILED: Navigation to 'Services' should be successful
+[1m[31mERROR   [0m framework:assertions.py:81 3. FAILED: Navigation to 'Portfolio' should be successful
+[1m[31mERROR   [0m framework:assertions.py:81 4. FAILED: Navigation to 'Contact' should be successful
+[1m[31mERROR   [0m framework:assertions.py:82 ============================================================
+[1m[31mERROR   [0m framework:test_login.py:359 
+❌ Full Navigation Test FAILED: Navigation test failed
+assert not True
+ +  where True = has_failures()
+ +    where has_failures = <utils.assertions.SoftAssertions object at 0x1087849d0>.has_failures
+
+[32mINFO    [0m framework:base_page.py:156 Screenshot saved: /Users/vijender/Downloads/PlaywrightFramework/playwright-framework/screenshots/navigation_failure_20260408_124206.png
+[32mINFO    [0m framework:test_login.py:35 
+================================================================================
+[32mINFO    [0m framework:test_login.py:36 TEST COMPLETED
+[32mINFO    [0m framework:test_login.py:37 ================================================================================

@@ -1,0 +1,632 @@
+2026-04-08 11:59:06,984 - INFO - 
+================================================================================
+2026-04-08 11:59:06,984 - INFO - TEST STARTED
+2026-04-08 11:59:06,984 - INFO - ================================================================================
+2026-04-08 11:59:09,975 - INFO - 
+🔍 Starting Header Validation Test...
+
+2026-04-08 11:59:09,975 - INFO - STEP 1: Launching Application
+2026-04-08 11:59:09,975 - INFO - Opening URL: https://www.inheritx.com
+2026-04-08 11:59:14,033 - INFO - URL loaded successfully. Title: Top AI, Web, and Mobile App Development for Startups & Enterprises | InheritX
+2026-04-08 11:59:14,033 - INFO - STEP 2: Validating Page Load
+2026-04-08 11:59:14,033 - INFO - ============================================================
+2026-04-08 11:59:14,033 - INFO - VALIDATING PAGE LOAD
+2026-04-08 11:59:14,033 - INFO - ============================================================
+2026-04-08 11:59:14,035 - INFO - Page URL: https://www.inheritx.com/
+2026-04-08 11:59:14,035 - INFO - Page Title: Top AI, Web, and Mobile App Development for Startups & Enterprises | InheritX
+2026-04-08 11:59:14,035 - INFO - Assertion passed: Page title should not be empty
+2026-04-08 11:59:14,035 - INFO - Assertion passed: Page URL should not be empty
+2026-04-08 11:59:14,035 - INFO - STEP 3: Locating Header Container
+2026-04-08 11:59:14,035 - INFO - Locating header container...
+2026-04-08 11:59:14,035 - INFO - Waiting for element: header
+2026-04-08 11:59:14,058 - INFO - Header found. Highlighting...
+2026-04-08 11:59:14,058 - INFO - Highlighting element: header with color=cyan
+2026-04-08 11:59:14,265 - INFO - Screenshot saved: /Users/vijender/Downloads/PlaywrightFramework/screenshots/header_container_20260408_115914.png
+2026-04-08 11:59:14,265 - INFO - Assertion passed: Header container should exist
+2026-04-08 11:59:14,265 - INFO - STEP 4: Extracting Company Information
+2026-04-08 11:59:14,265 - ERROR - 
+❌ Header Validation Test FAILED: 'HeaderPage' object has no attribute 'extract_company_info'
+
+2026-04-08 11:59:14,462 - INFO - Screenshot saved: /Users/vijender/Downloads/PlaywrightFramework/screenshots/header_test_failure_20260408_115914.png
+2026-04-08 11:59:14,741 - INFO - 
+================================================================================
+2026-04-08 11:59:14,741 - INFO - TEST COMPLETED
+2026-04-08 11:59:14,741 - INFO - ================================================================================
+2026-04-08 11:59:14,741 - INFO - 
+================================================================================
+2026-04-08 11:59:14,741 - INFO - TEST STARTED
+2026-04-08 11:59:14,742 - INFO - ================================================================================
+2026-04-08 11:59:16,427 - INFO - 
+🔎 Starting Phase 1: Header + About Us Validation...
+
+2026-04-08 11:59:16,427 - INFO - STEP 1: Launch application and verify header
+2026-04-08 11:59:16,427 - INFO - Opening URL: https://www.inheritx.com
+2026-04-08 11:59:20,248 - INFO - URL loaded successfully. Title: Top AI, Web, and Mobile App Development for Startups & Enterprises | InheritX
+2026-04-08 11:59:20,248 - INFO - ============================================================
+2026-04-08 11:59:20,248 - INFO - VALIDATING PAGE LOAD
+2026-04-08 11:59:20,248 - INFO - ============================================================
+2026-04-08 11:59:20,250 - INFO - Page URL: https://www.inheritx.com/
+2026-04-08 11:59:20,250 - INFO - Page Title: Top AI, Web, and Mobile App Development for Startups & Enterprises | InheritX
+2026-04-08 11:59:20,250 - INFO - Assertion passed: Page title should not be empty
+2026-04-08 11:59:20,250 - INFO - Assertion passed: Page URL should not be empty
+2026-04-08 11:59:20,250 - INFO - STEP 2: Header extraction and visual validation
+2026-04-08 11:59:20,250 - INFO - Locating header container...
+2026-04-08 11:59:20,250 - INFO - Waiting for element: header
+2026-04-08 11:59:20,272 - INFO - Header found. Highlighting...
+2026-04-08 11:59:20,272 - INFO - Highlighting element: header with color=cyan
+2026-04-08 11:59:20,469 - INFO - Screenshot saved: /Users/vijender/Downloads/PlaywrightFramework/screenshots/header_container_20260408_115920.png
+2026-04-08 11:59:20,470 - INFO - Assertion passed: Header container should exist
+2026-04-08 11:59:20,470 - INFO - ------------------------------------------------------------
+2026-04-08 11:59:20,470 - INFO - EXTRACTING LOGO METADATA
+2026-04-08 11:59:20,470 - INFO - ------------------------------------------------------------
+2026-04-08 11:59:20,475 - INFO - Highlighting element: header img[alt='InheritX logo'], header a img[alt='InheritX logo'] with color=#00ff99
+2026-04-08 11:59:20,493 - INFO - Got attribute 'alt' from header img[alt='InheritX logo'], header a img[alt='InheritX logo']: InheritX logo
+2026-04-08 11:59:20,493 - INFO - Getting dimensions for element: header img[alt='InheritX logo'], header a img[alt='InheritX logo']
+2026-04-08 11:59:20,503 - INFO - Dimensions: {'width': 296, 'height': 42}
+2026-04-08 11:59:20,506 - INFO - Checking if element is broken: header img[alt='InheritX logo'], header a img[alt='InheritX logo']
+2026-04-08 11:59:20,511 - INFO - Logo metadata: {'alt': 'InheritX logo', 'width': 296, 'height': 42, 'visible': True, 'broken': False}
+2026-04-08 11:59:20,770 - INFO - Element screenshot saved: /Users/vijender/Downloads/PlaywrightFramework/screenshots/logo_metadata_20260408_115920.png
+2026-04-08 11:59:20,770 - INFO - Assertion passed: Logo should be visible
+2026-04-08 11:59:20,770 - INFO - Assertion passed: Logo should not be broken
+2026-04-08 11:59:20,770 - INFO - Assertion passed: Logo dimensions should be valid
+2026-04-08 11:59:20,770 - INFO - STEP 3: Top header contact information extraction
+2026-04-08 11:59:20,770 - INFO - ------------------------------------------------------------
+2026-04-08 11:59:20,770 - INFO - EXTRACTING TOP HEADER CONTACT EMAILS
+2026-04-08 11:59:20,770 - INFO - ------------------------------------------------------------
+2026-04-08 11:59:20,775 - INFO - Highlighting element: .top-bar, .topbar, .top-header, .header-top with color=cyan
+2026-04-08 11:59:20,779 - INFO - Hard wait for 0.3 seconds
+2026-04-08 11:59:21,090 - INFO - Email 'contact@inheritx.com' validation: True
+2026-04-08 11:59:21,093 - INFO - Email 'contact@inheritx.com' validation: True
+2026-04-08 11:59:21,103 - INFO - Sales inquiries label found
+2026-04-08 11:59:21,110 - INFO - Career inquiries label found
+2026-04-08 11:59:21,111 - INFO - Top header emails: {'contact_email': 'contact@inheritx.com', 'sales_email': '', 'career_email': ''}
+2026-04-08 11:59:21,111 - INFO - Highlighting element: a[href^='mailto:'] with color=#00ff99
+2026-04-08 11:59:21,117 - INFO - Highlighting element: text=Sales Inquiries with color=#00ff99
+2026-04-08 11:59:21,124 - INFO - Highlighting element: text=Career Inquiries with color=#00ff99
+2026-04-08 11:59:21,376 - INFO - Screenshot saved: /Users/vijender/Downloads/PlaywrightFramework/screenshots/header_contact_highlights_20260408_115921.png
+2026-04-08 11:59:21,376 - INFO - ------------------------------------------------------------
+2026-04-08 11:59:21,376 - INFO - VALIDATING HEADER EMAILS
+2026-04-08 11:59:21,376 - INFO - ------------------------------------------------------------
+2026-04-08 11:59:21,376 - INFO - Email 'contact@inheritx.com' validation: True
+2026-04-08 11:59:21,376 - INFO - ✓ contact_email valid: contact@inheritx.com
+2026-04-08 11:59:21,376 - WARNING - ✗ sales_email invalid or missing: 
+2026-04-08 11:59:21,376 - WARNING - ✗ career_email invalid or missing: 
+2026-04-08 11:59:21,376 - INFO - Assertion passed: Contact email should be present and valid
+2026-04-08 11:59:21,376 - INFO - STEP 4: Saving header report
+2026-04-08 11:59:21,377 - INFO - ✓ Header report saved to: /Users/vijender/Downloads/PlaywrightFramework/reports/phase1_header_report.json
+2026-04-08 11:59:21,377 - INFO - STEP 5: Navigate to About Us page
+2026-04-08 11:59:21,377 - INFO - Navigating to the About Us page
+2026-04-08 11:59:21,389 - INFO - Highlighting element: a:has-text('About Us') with color=#00ffcc
+2026-04-08 11:59:21,397 - INFO - Clicking on element: a:has-text('About Us')
+2026-04-08 11:59:21,471 - INFO - Waiting for page load state: networkidle
+2026-04-08 11:59:21,473 - INFO - Hard wait for 1 seconds
+2026-04-08 11:59:22,695 - INFO - Screenshot saved: /Users/vijender/Downloads/PlaywrightFramework/screenshots/about_us_navigation_20260408_115922.png
+2026-04-08 11:59:22,696 - INFO - Assertion passed: About Us navigation should succeed
+2026-04-08 11:59:22,696 - INFO - Validating About Us page load
+2026-04-08 11:59:22,714 - INFO - About Us URL: https://www.inheritx.com/about-us
+2026-04-08 11:59:22,714 - INFO - About Us heading found: Our Exciting Journey So Far
+2026-04-08 11:59:22,714 - INFO - Assertion passed: Should be on About Us page
+2026-04-08 11:59:22,714 - INFO - STEP 6: Extract About Us introductory content
+2026-04-08 11:59:22,714 - INFO - Extracting first visible introduction section from About Us
+2026-04-08 11:59:22,730 - INFO - Highlighting element: <Locator frame=<Frame name= url='https://www.inheritx.com/about-us'> selector='section >> nth=0'> with color=#00ff99
+2026-04-08 11:59:23,293 - INFO - Element screenshot saved: /Users/vijender/Downloads/PlaywrightFramework/screenshots/about_us_intro_0_20260408_115922.png
+2026-04-08 11:59:23,293 - INFO - Intro section found at section index 0
+2026-04-08 11:59:23,293 - INFO - Assertion passed: Intro text should be meaningful
+2026-04-08 11:59:23,293 - INFO - STEP 7: Locate journey section and timeline
+2026-04-08 11:59:23,293 - INFO - Locating journey section heading
+2026-04-08 11:59:23,309 - INFO - Highlighting element: text=/journey/i with color=#00ffff
+2026-04-08 11:59:23,421 - INFO - Element screenshot saved: /Users/vijender/Downloads/PlaywrightFramework/screenshots/about_us_journey_heading_20260408_115923.png
+2026-04-08 11:59:23,421 - INFO - Journey heading located: Our Exciting Journey So Far
+2026-04-08 11:59:23,421 - INFO - Assertion passed: Journey heading should be found
+2026-04-08 11:59:23,421 - INFO - Extracting timeline year items from About Us page
+2026-04-08 11:59:23,425 - INFO - Found 15 timeline cards
+2026-04-08 11:59:23,437 - INFO - Highlighting element: <Locator frame=<Frame name= url='https://www.inheritx.com/about-us'> selector='.journey-card, [data-journey-card="true"] >> nth=0'> with color=#00ff99
+2026-04-08 11:59:23,847 - INFO - Element screenshot saved: /Users/vijender/Downloads/PlaywrightFramework/screenshots/timeline_card_2011_20260408_115923.png
+2026-04-08 11:59:23,852 - INFO - Timeline item extracted: year=2011, description=Birth of InheritX
+2026-04-08 11:59:23,852 - INFO - Timeline item location: html.__className_edb924 > body.counter-scroll > div.d-flex.flex-column.min-vh-100 > div.flex-grow-1 > main > div.main-content > section.section-about.tf-spacing-6 > div.tf-container > div.row > div.col-12.col-sm-6.col-lg-4.col-xxl-3.mb-5 > div.journey-card.d-flex.flex-column.gap-4.mb-0.border.border-light.rounded-4.overflow-hidden.p-4.h-100.is-visible
+2026-04-08 11:59:23,860 - INFO - Highlighting element: <Locator frame=<Frame name= url='https://www.inheritx.com/about-us'> selector='.journey-card, [data-journey-card="true"] >> nth=1'> with color=#00ff99
+2026-04-08 11:59:24,890 - INFO - Element screenshot saved: /Users/vijender/Downloads/PlaywrightFramework/screenshots/timeline_card_2012_20260408_115923.png
+2026-04-08 11:59:24,895 - INFO - Timeline item extracted: year=2012, description=Steady Growth
+2026-04-08 11:59:24,895 - INFO - Timeline item location: html.__className_edb924 > body.counter-scroll > div.d-flex.flex-column.min-vh-100 > div.flex-grow-1 > main > div.main-content > section.section-about.tf-spacing-6 > div.tf-container > div.row > div.col-12.col-sm-6.col-lg-4.col-xxl-3.mb-5 > div.journey-card.d-flex.flex-column.gap-4.mb-0.border.border-light.rounded-4.overflow-hidden.p-4.h-100.is-visible
+2026-04-08 11:59:24,904 - INFO - Highlighting element: <Locator frame=<Frame name= url='https://www.inheritx.com/about-us'> selector='.journey-card, [data-journey-card="true"] >> nth=2'> with color=#00ff99
+2026-04-08 11:59:25,312 - INFO - Element screenshot saved: /Users/vijender/Downloads/PlaywrightFramework/screenshots/timeline_card_2013_20260408_115924.png
+2026-04-08 11:59:25,322 - INFO - Timeline item extracted: year=2013, description=Expansion Phase
+2026-04-08 11:59:25,322 - INFO - Timeline item location: html.__className_edb924 > body.counter-scroll > div.d-flex.flex-column.min-vh-100 > div.flex-grow-1 > main > div.main-content > section.section-about.tf-spacing-6 > div.tf-container > div.row > div.col-12.col-sm-6.col-lg-4.col-xxl-3.mb-5 > div.journey-card.d-flex.flex-column.gap-4.mb-0.border.border-light.rounded-4.overflow-hidden.p-4.h-100.is-visible
+2026-04-08 11:59:25,331 - INFO - Highlighting element: <Locator frame=<Frame name= url='https://www.inheritx.com/about-us'> selector='.journey-card, [data-journey-card="true"] >> nth=3'> with color=#00ff99
+2026-04-08 11:59:25,592 - INFO - Element screenshot saved: /Users/vijender/Downloads/PlaywrightFramework/screenshots/timeline_card_2014_20260408_115925.png
+2026-04-08 11:59:25,599 - INFO - Timeline item extracted: year=2014, description=International Presence
+2026-04-08 11:59:25,599 - INFO - Timeline item location: html.__className_edb924 > body.counter-scroll > div.d-flex.flex-column.min-vh-100 > div.flex-grow-1 > main > div.main-content > section.section-about.tf-spacing-6 > div.tf-container > div.row > div.col-12.col-sm-6.col-lg-4.col-xxl-3.mb-5 > div.journey-card.d-flex.flex-column.gap-4.mb-0.border.border-light.rounded-4.overflow-hidden.p-4.h-100.is-visible
+2026-04-08 11:59:25,612 - INFO - Highlighting element: <Locator frame=<Frame name= url='https://www.inheritx.com/about-us'> selector='.journey-card, [data-journey-card="true"] >> nth=4'> with color=#00ff99
+2026-04-08 11:59:26,263 - INFO - Element screenshot saved: /Users/vijender/Downloads/PlaywrightFramework/screenshots/timeline_card_2015_20260408_115925.png
+2026-04-08 11:59:26,268 - INFO - Timeline item extracted: year=2015, description=Gaining Recognition
+2026-04-08 11:59:26,268 - INFO - Timeline item location: html.__className_edb924 > body.counter-scroll > div.d-flex.flex-column.min-vh-100 > div.flex-grow-1 > main > div.main-content > section.section-about.tf-spacing-6 > div.tf-container > div.row > div.col-12.col-sm-6.col-lg-4.col-xxl-3.mb-5 > div.journey-card.d-flex.flex-column.gap-4.mb-0.border.border-light.rounded-4.overflow-hidden.p-4.h-100.is-visible
+2026-04-08 11:59:26,279 - INFO - Highlighting element: <Locator frame=<Frame name= url='https://www.inheritx.com/about-us'> selector='.journey-card, [data-journey-card="true"] >> nth=5'> with color=#00ff99
+2026-04-08 11:59:26,716 - INFO - Element screenshot saved: /Users/vijender/Downloads/PlaywrightFramework/screenshots/timeline_card_2016_20260408_115926.png
+2026-04-08 11:59:26,732 - INFO - Timeline item extracted: year=2016, description=Milestone Achieved
+2026-04-08 11:59:26,732 - INFO - Timeline item location: html.__className_edb924 > body.counter-scroll > div.d-flex.flex-column.min-vh-100 > div.flex-grow-1 > main > div.main-content > section.section-about.tf-spacing-6 > div.tf-container > div.row > div.col-12.col-sm-6.col-lg-4.col-xxl-3.mb-5 > div.journey-card.d-flex.flex-column.gap-4.mb-0.border.border-light.rounded-4.overflow-hidden.p-4.h-100.is-visible
+2026-04-08 11:59:26,741 - INFO - Highlighting element: <Locator frame=<Frame name= url='https://www.inheritx.com/about-us'> selector='.journey-card, [data-journey-card="true"] >> nth=6'> with color=#00ff99
+2026-04-08 11:59:27,263 - INFO - Element screenshot saved: /Users/vijender/Downloads/PlaywrightFramework/screenshots/timeline_card_2017_20260408_115926.png
+2026-04-08 11:59:27,272 - INFO - Timeline item extracted: year=2017, description=Diversifying Expertise
+2026-04-08 11:59:27,272 - INFO - Timeline item location: html.__className_edb924 > body.counter-scroll > div.d-flex.flex-column.min-vh-100 > div.flex-grow-1 > main > div.main-content > section.section-about.tf-spacing-6 > div.tf-container > div.row > div.col-12.col-sm-6.col-lg-4.col-xxl-3.mb-5 > div.journey-card.d-flex.flex-column.gap-4.mb-0.border.border-light.rounded-4.overflow-hidden.p-4.h-100.is-visible
+2026-04-08 11:59:27,281 - INFO - Highlighting element: <Locator frame=<Frame name= url='https://www.inheritx.com/about-us'> selector='.journey-card, [data-journey-card="true"] >> nth=7'> with color=#00ff99
+2026-04-08 11:59:27,601 - INFO - Element screenshot saved: /Users/vijender/Downloads/PlaywrightFramework/screenshots/timeline_card_2018_20260408_115927.png
+2026-04-08 11:59:27,605 - INFO - Timeline item extracted: year=2018, description=Global Recognition
+2026-04-08 11:59:27,605 - INFO - Timeline item location: html.__className_edb924 > body.counter-scroll > div.d-flex.flex-column.min-vh-100 > div.flex-grow-1 > main > div.main-content > section.section-about.tf-spacing-6 > div.tf-container > div.row > div.col-12.col-sm-6.col-lg-4.col-xxl-3.mb-5 > div.journey-card.d-flex.flex-column.gap-4.mb-0.border.border-light.rounded-4.overflow-hidden.p-4.h-100.is-visible
+2026-04-08 11:59:27,611 - INFO - Highlighting element: <Locator frame=<Frame name= url='https://www.inheritx.com/about-us'> selector='.journey-card, [data-journey-card="true"] >> nth=8'> with color=#00ff99
+2026-04-08 11:59:28,219 - INFO - Element screenshot saved: /Users/vijender/Downloads/PlaywrightFramework/screenshots/timeline_card_2019_20260408_115927.png
+2026-04-08 11:59:28,227 - INFO - Timeline item extracted: year=2019, description=Expanding Horizons
+2026-04-08 11:59:28,227 - INFO - Timeline item location: html.__className_edb924 > body.counter-scroll > div.d-flex.flex-column.min-vh-100 > div.flex-grow-1 > main > div.main-content > section.section-about.tf-spacing-6 > div.tf-container > div.row > div.col-12.col-sm-6.col-lg-4.col-xxl-3.mb-5 > div.journey-card.d-flex.flex-column.gap-4.mb-0.border.border-light.rounded-4.overflow-hidden.p-4.h-100.is-visible
+2026-04-08 11:59:28,238 - INFO - Highlighting element: <Locator frame=<Frame name= url='https://www.inheritx.com/about-us'> selector='.journey-card, [data-journey-card="true"] >> nth=9'> with color=#00ff99
+2026-04-08 11:59:28,632 - INFO - Element screenshot saved: /Users/vijender/Downloads/PlaywrightFramework/screenshots/timeline_card_2020_20260408_115928.png
+2026-04-08 11:59:28,636 - INFO - Timeline item extracted: year=2020, description=Resilience and Innovation
+2026-04-08 11:59:28,636 - INFO - Timeline item location: html.__className_edb924 > body.counter-scroll > div.d-flex.flex-column.min-vh-100 > div.flex-grow-1 > main > div.main-content > section.section-about.tf-spacing-6 > div.tf-container > div.row > div.col-12.col-sm-6.col-lg-4.col-xxl-3.mb-5 > div.journey-card.d-flex.flex-column.gap-4.mb-0.border.border-light.rounded-4.overflow-hidden.p-4.h-100.is-visible
+2026-04-08 11:59:28,647 - INFO - Highlighting element: <Locator frame=<Frame name= url='https://www.inheritx.com/about-us'> selector='.journey-card, [data-journey-card="true"] >> nth=10'> with color=#00ff99
+2026-04-08 11:59:29,024 - INFO - Element screenshot saved: /Users/vijender/Downloads/PlaywrightFramework/screenshots/timeline_card_2021_20260408_115928.png
+2026-04-08 11:59:29,032 - INFO - Timeline item extracted: year=2021, description=Technological Leadership
+2026-04-08 11:59:29,032 - INFO - Timeline item location: html.__className_edb924 > body.counter-scroll > div.d-flex.flex-column.min-vh-100 > div.flex-grow-1 > main > div.main-content > section.section-about.tf-spacing-6 > div.tf-container > div.row > div.col-12.col-sm-6.col-lg-4.col-xxl-3.mb-5 > div.journey-card.d-flex.flex-column.gap-4.mb-0.border.border-light.rounded-4.overflow-hidden.p-4.h-100.is-visible
+2026-04-08 11:59:29,040 - INFO - Highlighting element: <Locator frame=<Frame name= url='https://www.inheritx.com/about-us'> selector='.journey-card, [data-journey-card="true"] >> nth=11'> with color=#00ff99
+2026-04-08 11:59:29,435 - INFO - Element screenshot saved: /Users/vijender/Downloads/PlaywrightFramework/screenshots/timeline_card_2022_20260408_115929.png
+2026-04-08 11:59:29,438 - INFO - Timeline item extracted: year=2022, description=Expanding Clientele
+2026-04-08 11:59:29,439 - INFO - Timeline item location: html.__className_edb924 > body.counter-scroll > div.d-flex.flex-column.min-vh-100 > div.flex-grow-1 > main > div.main-content > section.section-about.tf-spacing-6 > div.tf-container > div.row > div.col-12.col-sm-6.col-lg-4.col-xxl-3.mb-5 > div.journey-card.d-flex.flex-column.gap-4.mb-0.border.border-light.rounded-4.overflow-hidden.p-4.h-100.is-visible
+2026-04-08 11:59:29,444 - INFO - Highlighting element: <Locator frame=<Frame name= url='https://www.inheritx.com/about-us'> selector='.journey-card, [data-journey-card="true"] >> nth=12'> with color=#00ff99
+2026-04-08 11:59:29,953 - INFO - Element screenshot saved: /Users/vijender/Downloads/PlaywrightFramework/screenshots/timeline_card_2023_20260408_115929.png
+2026-04-08 11:59:29,957 - INFO - Timeline item extracted: year=2023, description=Strengthening Ecosystem
+2026-04-08 11:59:29,957 - INFO - Timeline item location: html.__className_edb924 > body.counter-scroll > div.d-flex.flex-column.min-vh-100 > div.flex-grow-1 > main > div.main-content > section.section-about.tf-spacing-6 > div.tf-container > div.row > div.col-12.col-sm-6.col-lg-4.col-xxl-3.mb-5 > div.journey-card.d-flex.flex-column.gap-4.mb-0.border.border-light.rounded-4.overflow-hidden.p-4.h-100.is-visible
+2026-04-08 11:59:29,966 - INFO - Highlighting element: <Locator frame=<Frame name= url='https://www.inheritx.com/about-us'> selector='.journey-card, [data-journey-card="true"] >> nth=13'> with color=#00ff99
+2026-04-08 11:59:30,259 - INFO - Element screenshot saved: /Users/vijender/Downloads/PlaywrightFramework/screenshots/timeline_card_2024_20260408_115929.png
+2026-04-08 11:59:30,262 - INFO - Timeline item extracted: year=2024, description=Future-Ready
+2026-04-08 11:59:30,262 - INFO - Timeline item location: html.__className_edb924 > body.counter-scroll > div.d-flex.flex-column.min-vh-100 > div.flex-grow-1 > main > div.main-content > section.section-about.tf-spacing-6 > div.tf-container > div.row > div.col-12.col-sm-6.col-lg-4.col-xxl-3.mb-5 > div.journey-card.d-flex.flex-column.gap-4.mb-0.border.border-light.rounded-4.overflow-hidden.p-4.h-100.is-visible
+2026-04-08 11:59:30,275 - INFO - Highlighting element: <Locator frame=<Frame name= url='https://www.inheritx.com/about-us'> selector='.journey-card, [data-journey-card="true"] >> nth=14'> with color=#00ff99
+2026-04-08 11:59:30,696 - INFO - Element screenshot saved: /Users/vijender/Downloads/PlaywrightFramework/screenshots/timeline_card_2025_20260408_115930.png
+2026-04-08 11:59:30,702 - INFO - Timeline item extracted: year=2025, description=Expanding Horizons
+2026-04-08 11:59:30,702 - INFO - Timeline item location: html.__className_edb924 > body.counter-scroll > div.d-flex.flex-column.min-vh-100 > div.flex-grow-1 > main > div.main-content > section.section-about.tf-spacing-6 > div.tf-container > div.row > div.col-12.col-sm-6.col-lg-4.col-xxl-3.mb-5 > div.journey-card.d-flex.flex-column.gap-4.mb-0.border.border-light.rounded-4.overflow-hidden.p-4.h-100.is-visible
+2026-04-08 11:59:30,947 - INFO - Screenshot saved: /Users/vijender/Downloads/PlaywrightFramework/screenshots/about_us_timeline_20260408_115930.png
+2026-04-08 11:59:30,948 - INFO - Assertion passed: Timeline items should be extracted
+2026-04-08 11:59:30,948 - INFO - Validating timeline data order and completeness
+2026-04-08 11:59:30,948 - INFO - Assertion passed: Timeline years should be chronological
+2026-04-08 11:59:30,948 - INFO - Assertion passed: Timeline should contain no duplicate years
+2026-04-08 11:59:30,948 - INFO - Assertion passed: Each timeline entry should have a description
+2026-04-08 11:59:30,948 - INFO - STEP 8: Save About Us data
+2026-04-08 11:59:30,949 - INFO - ✓ About Us report saved to: /Users/vijender/Downloads/PlaywrightFramework/reports/phase1_about_us_report.json
+2026-04-08 11:59:30,949 - INFO - No soft assertion failures!
+2026-04-08 11:59:30,949 - INFO - 
+✅ Phase 1 Header + About Us Validation PASSED
+
+2026-04-08 11:59:31,173 - INFO - 
+================================================================================
+2026-04-08 11:59:31,173 - INFO - TEST COMPLETED
+2026-04-08 11:59:31,173 - INFO - ================================================================================
+2026-04-08 11:59:31,173 - INFO - 
+================================================================================
+2026-04-08 11:59:31,173 - INFO - TEST STARTED
+2026-04-08 11:59:31,173 - INFO - ================================================================================
+2026-04-08 11:59:32,921 - INFO - 
+🗺️  Starting Navigation Structure Test...
+
+2026-04-08 11:59:32,921 - INFO - STEP 1: Launching Application
+2026-04-08 11:59:32,921 - INFO - Opening URL: https://www.inheritx.com
+2026-04-08 11:59:36,720 - INFO - URL loaded successfully. Title: Top AI, Web, and Mobile App Development for Startups & Enterprises | InheritX
+2026-04-08 11:59:36,720 - INFO - STEP 2: Capturing All Menu Items
+2026-04-08 11:59:36,720 - INFO - ============================================================
+2026-04-08 11:59:36,721 - INFO - CAPTURING MENU ITEMS
+2026-04-08 11:59:36,721 - INFO - ============================================================
+2026-04-08 11:59:36,721 - INFO - Getting all text contents from: nav a, nav button, header a, .menu a, [class*='navbar'] a
+2026-04-08 11:59:36,741 - INFO - Found 47 menu items
+2026-04-08 11:59:36,742 - INFO -   1. About Us
+2026-04-08 11:59:36,742 - INFO -   2. Services
+2026-04-08 11:59:36,742 - INFO -   3. iPhone App Development
+2026-04-08 11:59:36,742 - INFO -   4. Android App Development
+2026-04-08 11:59:36,742 - INFO -   5. Kotlin App Development
+2026-04-08 11:59:36,742 - INFO -   6. Flutter App Development
+2026-04-08 11:59:36,742 - INFO -   7. React Native App Development
+2026-04-08 11:59:36,742 - INFO -   8. iPad/Tablet App Development
+2026-04-08 11:59:36,742 - INFO -   9. Xamarin App Development
+2026-04-08 11:59:36,742 - INFO -   10. Ionic App Development
+2026-04-08 11:59:36,742 - INFO -   11. Python Development
+2026-04-08 11:59:36,742 - INFO -   12. NextJS Development
+2026-04-08 11:59:36,742 - INFO -   13. Laravel Development
+2026-04-08 11:59:36,742 - INFO -   14. ReactJS Development
+2026-04-08 11:59:36,742 - INFO -   15. Node.js Development
+2026-04-08 11:59:36,742 - INFO -   16. PHP Development
+2026-04-08 11:59:36,742 - INFO -   17. JAVA Development
+2026-04-08 11:59:36,742 - INFO -   18. WordPress Development
+2026-04-08 11:59:36,742 - INFO -   19. Magento Development
+2026-04-08 11:59:36,742 - INFO -   20. Machine Learning Development
+2026-04-08 11:59:36,742 - INFO -   21. AI Agents
+2026-04-08 11:59:36,742 - INFO -   22. AI & ML Model Expertise
+2026-04-08 11:59:36,742 - INFO -   23. AWS Services
+2026-04-08 11:59:36,742 - INFO -   24. Google Cloud Services
+2026-04-08 11:59:36,742 - INFO -   25. PWA Development
+2026-04-08 11:59:36,742 - INFO -   26. SEO Services
+2026-04-08 11:59:36,742 - INFO -   27. IOT Development
+2026-04-08 11:59:36,742 - INFO -   28. Hire Experts
+2026-04-08 11:59:36,742 - INFO -   29. Hire iPhone Developer
+2026-04-08 11:59:36,742 - INFO -   30. Hire Android Developer
+2026-04-08 11:59:36,742 - INFO -   31. Hire React Native Developer
+2026-04-08 11:59:36,742 - INFO -   32. Hire Flutter Developer
+2026-04-08 11:59:36,742 - INFO -   33. Hire Phonegap Developer
+2026-04-08 11:59:36,742 - INFO -   34. Hire AngularJS Developer
+2026-04-08 11:59:36,742 - INFO -   35. Hire ReactJS Developer
+2026-04-08 11:59:36,742 - INFO -   36. Hire Node.js Developer
+2026-04-08 11:59:36,742 - INFO -   37. Hire PHP Developer
+2026-04-08 11:59:36,742 - INFO -   38. Hire Laravel Developer
+2026-04-08 11:59:36,742 - INFO -   39. Hire Python Developer
+2026-04-08 11:59:36,742 - INFO -   40. Hire WordPress Developer
+2026-04-08 11:59:36,742 - INFO -   41. Hire ASP Developer
+2026-04-08 11:59:36,742 - INFO -   42. Portfolio
+2026-04-08 11:59:36,742 - INFO -   43. Case Studies
+2026-04-08 11:59:36,742 - INFO -   44. Blog
+2026-04-08 11:59:36,742 - INFO -   45. Join Our Team
+2026-04-08 11:59:36,742 - INFO -   46. Get in Touch
+2026-04-08 11:59:36,742 - INFO -   47. Get A Quote
+2026-04-08 11:59:36,742 - INFO - Assertion passed: Menu items should be captured
+2026-04-08 11:59:36,742 - INFO - STEP 3: Identifying Dropdown Menus
+2026-04-08 11:59:36,742 - INFO - ------------------------------------------------------------
+2026-04-08 11:59:36,742 - INFO - IDENTIFYING DROPDOWN MENUS
+2026-04-08 11:59:36,743 - INFO - ------------------------------------------------------------
+2026-04-08 11:59:36,757 - INFO - Found 98 elements matching nav a, nav button, header a, .menu a, [class*='navbar'] a
+2026-04-08 11:59:36,821 - INFO - Hard wait for 0.5 seconds
+2026-04-08 11:59:37,341 - INFO -   ✓ Dropdown found: About Us
+2026-04-08 11:59:37,397 - INFO - Hard wait for 0.5 seconds
+2026-04-08 11:59:37,907 - INFO -   ✓ Dropdown found: Services
+2026-04-08 11:59:37,958 - INFO - Hard wait for 0.5 seconds
+2026-04-08 11:59:38,475 - INFO -   ✓ Dropdown found: iPhone App Development
+2026-04-08 11:59:38,531 - INFO - Hard wait for 0.5 seconds
+2026-04-08 11:59:39,047 - INFO -   ✓ Dropdown found: Android App Development
+2026-04-08 11:59:39,101 - INFO - Hard wait for 0.5 seconds
+2026-04-08 11:59:39,626 - INFO -   ✓ Dropdown found: Kotlin App Development
+2026-04-08 11:59:39,682 - INFO - Hard wait for 0.5 seconds
+2026-04-08 11:59:40,207 - INFO -   ✓ Dropdown found: Flutter App Development
+2026-04-08 11:59:40,270 - INFO - Hard wait for 0.5 seconds
+2026-04-08 11:59:40,795 - INFO -   ✓ Dropdown found: React Native App Development
+2026-04-08 11:59:40,860 - INFO - Hard wait for 0.5 seconds
+2026-04-08 11:59:41,381 - INFO -   ✓ Dropdown found: iPad/Tablet App Development
+2026-04-08 11:59:41,440 - INFO - Hard wait for 0.5 seconds
+2026-04-08 11:59:41,964 - INFO -   ✓ Dropdown found: Xamarin App Development
+2026-04-08 11:59:42,023 - INFO - Hard wait for 0.5 seconds
+2026-04-08 11:59:42,543 - INFO -   ✓ Dropdown found: Ionic App Development
+2026-04-08 11:59:42,607 - INFO - Hard wait for 0.5 seconds
+2026-04-08 11:59:43,132 - INFO -   ✓ Dropdown found: Python Development
+2026-04-08 11:59:43,188 - INFO - Hard wait for 0.5 seconds
+2026-04-08 11:59:43,706 - INFO -   ✓ Dropdown found: NextJS Development
+2026-04-08 11:59:43,758 - INFO - Hard wait for 0.5 seconds
+2026-04-08 11:59:44,270 - INFO -   ✓ Dropdown found: Laravel Development
+2026-04-08 11:59:44,314 - INFO - Hard wait for 0.5 seconds
+2026-04-08 11:59:44,827 - INFO -   ✓ Dropdown found: ReactJS Development
+2026-04-08 11:59:44,873 - INFO - Hard wait for 0.5 seconds
+2026-04-08 11:59:45,385 - INFO -   ✓ Dropdown found: Node.js Development
+2026-04-08 11:59:45,441 - INFO - Hard wait for 0.5 seconds
+2026-04-08 11:59:45,953 - INFO -   ✓ Dropdown found: PHP Development
+2026-04-08 11:59:45,997 - INFO - Hard wait for 0.5 seconds
+2026-04-08 11:59:46,507 - INFO -   ✓ Dropdown found: JAVA Development
+2026-04-08 11:59:46,553 - INFO - Hard wait for 0.5 seconds
+2026-04-08 11:59:47,065 - INFO -   ✓ Dropdown found: WordPress Development
+2026-04-08 11:59:47,123 - INFO - Hard wait for 0.5 seconds
+2026-04-08 11:59:47,636 - INFO -   ✓ Dropdown found: Magento Development
+2026-04-08 11:59:47,683 - INFO - Hard wait for 0.5 seconds
+2026-04-08 11:59:48,195 - INFO -   ✓ Dropdown found: Machine Learning Development
+2026-04-08 11:59:48,236 - INFO - Hard wait for 0.5 seconds
+2026-04-08 11:59:48,749 - INFO -   ✓ Dropdown found: AI Agents
+2026-04-08 11:59:48,792 - INFO - Hard wait for 0.5 seconds
+2026-04-08 11:59:49,311 - INFO -   ✓ Dropdown found: AI & ML Model Expertise
+2026-04-08 11:59:49,361 - INFO - Hard wait for 0.5 seconds
+2026-04-08 11:59:49,885 - INFO -   ✓ Dropdown found: AWS Services
+2026-04-08 11:59:49,936 - INFO - Hard wait for 0.5 seconds
+2026-04-08 11:59:50,462 - INFO -   ✓ Dropdown found: Google Cloud Services
+2026-04-08 11:59:50,515 - INFO - Hard wait for 0.5 seconds
+2026-04-08 11:59:51,040 - INFO -   ✓ Dropdown found: PWA Development
+2026-04-08 11:59:51,103 - INFO - Hard wait for 0.5 seconds
+2026-04-08 11:59:51,628 - INFO -   ✓ Dropdown found: SEO Services
+2026-04-08 11:59:51,691 - INFO - Hard wait for 0.5 seconds
+2026-04-08 11:59:52,213 - INFO -   ✓ Dropdown found: IOT Development
+2026-04-08 11:59:52,310 - INFO - Hard wait for 0.5 seconds
+2026-04-08 11:59:52,830 - INFO -   ✓ Dropdown found: Hire Experts
+2026-04-08 11:59:52,943 - INFO - Hard wait for 0.5 seconds
+2026-04-08 11:59:53,475 - INFO -   ✓ Dropdown found: Hire iPhone Developer
+2026-04-08 11:59:53,536 - INFO - Hard wait for 0.5 seconds
+2026-04-08 11:59:54,062 - INFO -   ✓ Dropdown found: Hire Android Developer
+2026-04-08 11:59:54,117 - INFO - Hard wait for 0.5 seconds
+2026-04-08 11:59:54,640 - INFO -   ✓ Dropdown found: Hire React Native Developer
+2026-04-08 11:59:54,706 - INFO - Hard wait for 0.5 seconds
+2026-04-08 11:59:55,232 - INFO -   ✓ Dropdown found: Hire Flutter Developer
+2026-04-08 11:59:55,291 - INFO - Hard wait for 0.5 seconds
+2026-04-08 11:59:55,816 - INFO -   ✓ Dropdown found: Hire Phonegap Developer
+2026-04-08 11:59:55,873 - INFO - Hard wait for 0.5 seconds
+2026-04-08 11:59:56,398 - INFO -   ✓ Dropdown found: Hire AngularJS Developer
+2026-04-08 11:59:56,471 - INFO - Hard wait for 0.5 seconds
+2026-04-08 11:59:56,995 - INFO -   ✓ Dropdown found: Hire ReactJS Developer
+2026-04-08 11:59:57,055 - INFO - Hard wait for 0.5 seconds
+2026-04-08 11:59:57,580 - INFO -   ✓ Dropdown found: Hire Node.js Developer
+2026-04-08 11:59:57,639 - INFO - Hard wait for 0.5 seconds
+2026-04-08 11:59:58,164 - INFO -   ✓ Dropdown found: Hire PHP Developer
+2026-04-08 11:59:58,219 - INFO - Hard wait for 0.5 seconds
+2026-04-08 11:59:58,743 - INFO -   ✓ Dropdown found: Hire Laravel Developer
+2026-04-08 11:59:58,808 - INFO - Hard wait for 0.5 seconds
+2026-04-08 11:59:59,328 - INFO -   ✓ Dropdown found: Hire Python Developer
+2026-04-08 11:59:59,387 - INFO - Hard wait for 0.5 seconds
+2026-04-08 11:59:59,910 - INFO -   ✓ Dropdown found: Hire WordPress Developer
+2026-04-08 11:59:59,962 - INFO - Hard wait for 0.5 seconds
+2026-04-08 12:00:00,480 - INFO -   ✓ Dropdown found: Hire ASP Developer
+2026-04-08 12:00:00,540 - INFO - Hard wait for 0.5 seconds
+2026-04-08 12:00:01,062 - INFO -   ✓ Dropdown found: Portfolio
+2026-04-08 12:00:01,120 - INFO - Hard wait for 0.5 seconds
+2026-04-08 12:00:01,644 - INFO -   ✓ Dropdown found: Case Studies
+2026-04-08 12:00:01,702 - INFO - Hard wait for 0.5 seconds
+2026-04-08 12:00:02,228 - INFO -   ✓ Dropdown found: Blog
+2026-04-08 12:00:02,289 - INFO - Hard wait for 0.5 seconds
+2026-04-08 12:00:02,812 - INFO -   ✓ Dropdown found: Join Our Team
+2026-04-08 12:00:02,872 - INFO - Hard wait for 0.5 seconds
+2026-04-08 12:00:03,395 - INFO -   ✓ Dropdown found: Get in Touch
+2026-04-08 12:00:03,449 - INFO - Hard wait for 0.5 seconds
+2026-04-08 12:00:03,965 - INFO -   ✓ Dropdown found: Get A Quote
+2026-04-08 12:00:04,124 - INFO - Total dropdown menus: 47
+2026-04-08 12:00:04,124 - INFO - Found 47 dropdown menu(s)
+2026-04-08 12:00:04,124 - INFO - STEP 4: Validating Navigation Structure
+2026-04-08 12:00:04,124 - INFO - 
+VALIDATING NAVIGATION STRUCTURE:
+2026-04-08 12:00:04,124 - INFO - ------------------------------------------------------------
+2026-04-08 12:00:04,133 - INFO - Found 98 elements matching nav a, nav button, header a, .menu a, [class*='navbar'] a
+2026-04-08 12:00:04,133 - INFO - ------------------------------------------------------------
+2026-04-08 12:00:04,133 - INFO - IDENTIFYING DROPDOWN MENUS
+2026-04-08 12:00:04,133 - INFO - ------------------------------------------------------------
+2026-04-08 12:00:04,136 - INFO - Found 98 elements matching nav a, nav button, header a, .menu a, [class*='navbar'] a
+2026-04-08 12:00:04,190 - INFO - Hard wait for 0.5 seconds
+2026-04-08 12:00:04,701 - INFO -   ✓ Dropdown found: About Us
+2026-04-08 12:00:04,789 - INFO - Hard wait for 0.5 seconds
+2026-04-08 12:00:05,313 - INFO -   ✓ Dropdown found: Services
+2026-04-08 12:00:05,367 - INFO - Hard wait for 0.5 seconds
+2026-04-08 12:00:05,888 - INFO -   ✓ Dropdown found: iPhone App Development
+2026-04-08 12:00:05,941 - INFO - Hard wait for 0.5 seconds
+2026-04-08 12:00:06,467 - INFO -   ✓ Dropdown found: Android App Development
+2026-04-08 12:00:06,526 - INFO - Hard wait for 0.5 seconds
+2026-04-08 12:00:07,050 - INFO -   ✓ Dropdown found: Kotlin App Development
+2026-04-08 12:00:07,110 - INFO - Hard wait for 0.5 seconds
+2026-04-08 12:00:07,626 - INFO -   ✓ Dropdown found: Flutter App Development
+2026-04-08 12:00:07,678 - INFO - Hard wait for 0.5 seconds
+2026-04-08 12:00:08,200 - INFO -   ✓ Dropdown found: React Native App Development
+2026-04-08 12:00:08,265 - INFO - Hard wait for 0.5 seconds
+2026-04-08 12:00:08,789 - INFO -   ✓ Dropdown found: iPad/Tablet App Development
+2026-04-08 12:00:08,848 - INFO - Hard wait for 0.5 seconds
+2026-04-08 12:00:09,368 - INFO -   ✓ Dropdown found: Xamarin App Development
+2026-04-08 12:00:09,414 - INFO - Hard wait for 0.5 seconds
+2026-04-08 12:00:09,937 - INFO -   ✓ Dropdown found: Ionic App Development
+2026-04-08 12:00:10,002 - INFO - Hard wait for 0.5 seconds
+2026-04-08 12:00:10,526 - INFO -   ✓ Dropdown found: Python Development
+2026-04-08 12:00:10,582 - INFO - Hard wait for 0.5 seconds
+2026-04-08 12:00:11,104 - INFO -   ✓ Dropdown found: NextJS Development
+2026-04-08 12:00:11,169 - INFO - Hard wait for 0.5 seconds
+2026-04-08 12:00:11,692 - INFO -   ✓ Dropdown found: Laravel Development
+2026-04-08 12:00:11,759 - INFO - Hard wait for 0.5 seconds
+2026-04-08 12:00:12,283 - INFO -   ✓ Dropdown found: ReactJS Development
+2026-04-08 12:00:12,339 - INFO - Hard wait for 0.5 seconds
+2026-04-08 12:00:12,856 - INFO -   ✓ Dropdown found: Node.js Development
+2026-04-08 12:00:12,908 - INFO - Hard wait for 0.5 seconds
+2026-04-08 12:00:13,427 - INFO -   ✓ Dropdown found: PHP Development
+2026-04-08 12:00:13,492 - INFO - Hard wait for 0.5 seconds
+2026-04-08 12:00:14,010 - INFO -   ✓ Dropdown found: JAVA Development
+2026-04-08 12:00:14,062 - INFO - Hard wait for 0.5 seconds
+2026-04-08 12:00:14,582 - INFO -   ✓ Dropdown found: WordPress Development
+2026-04-08 12:00:14,639 - INFO - Hard wait for 0.5 seconds
+2026-04-08 12:00:15,163 - INFO -   ✓ Dropdown found: Magento Development
+2026-04-08 12:00:15,218 - INFO - Hard wait for 0.5 seconds
+2026-04-08 12:00:15,741 - INFO -   ✓ Dropdown found: Machine Learning Development
+2026-04-08 12:00:15,796 - INFO - Hard wait for 0.5 seconds
+2026-04-08 12:00:16,319 - INFO -   ✓ Dropdown found: AI Agents
+2026-04-08 12:00:16,371 - INFO - Hard wait for 0.5 seconds
+2026-04-08 12:00:16,895 - INFO -   ✓ Dropdown found: AI & ML Model Expertise
+2026-04-08 12:00:16,954 - INFO - Hard wait for 0.5 seconds
+2026-04-08 12:00:17,479 - INFO -   ✓ Dropdown found: AWS Services
+2026-04-08 12:00:17,539 - INFO - Hard wait for 0.5 seconds
+2026-04-08 12:00:18,071 - INFO -   ✓ Dropdown found: Google Cloud Services
+2026-04-08 12:00:18,122 - INFO - Hard wait for 0.5 seconds
+2026-04-08 12:00:18,644 - INFO -   ✓ Dropdown found: PWA Development
+2026-04-08 12:00:18,708 - INFO - Hard wait for 0.5 seconds
+2026-04-08 12:00:19,232 - INFO -   ✓ Dropdown found: SEO Services
+2026-04-08 12:00:19,292 - INFO - Hard wait for 0.5 seconds
+2026-04-08 12:00:19,811 - INFO -   ✓ Dropdown found: IOT Development
+2026-04-08 12:00:19,879 - INFO - Hard wait for 0.5 seconds
+2026-04-08 12:00:20,403 - INFO -   ✓ Dropdown found: Hire Experts
+2026-04-08 12:00:20,513 - INFO - Hard wait for 0.5 seconds
+2026-04-08 12:00:21,033 - INFO -   ✓ Dropdown found: Hire iPhone Developer
+2026-04-08 12:00:21,081 - INFO - Hard wait for 0.5 seconds
+2026-04-08 12:00:21,604 - INFO -   ✓ Dropdown found: Hire Android Developer
+2026-04-08 12:00:21,656 - INFO - Hard wait for 0.5 seconds
+2026-04-08 12:00:22,181 - INFO -   ✓ Dropdown found: Hire React Native Developer
+2026-04-08 12:00:22,238 - INFO - Hard wait for 0.5 seconds
+2026-04-08 12:00:22,760 - INFO -   ✓ Dropdown found: Hire Flutter Developer
+2026-04-08 12:00:22,824 - INFO - Hard wait for 0.5 seconds
+2026-04-08 12:00:23,348 - INFO -   ✓ Dropdown found: Hire Phonegap Developer
+2026-04-08 12:00:23,407 - INFO - Hard wait for 0.5 seconds
+2026-04-08 12:00:23,929 - INFO -   ✓ Dropdown found: Hire AngularJS Developer
+2026-04-08 12:00:23,992 - INFO - Hard wait for 0.5 seconds
+2026-04-08 12:00:24,518 - INFO -   ✓ Dropdown found: Hire ReactJS Developer
+2026-04-08 12:00:24,577 - INFO - Hard wait for 0.5 seconds
+2026-04-08 12:00:25,101 - INFO -   ✓ Dropdown found: Hire Node.js Developer
+2026-04-08 12:00:25,161 - INFO - Hard wait for 0.5 seconds
+2026-04-08 12:00:25,685 - INFO -   ✓ Dropdown found: Hire PHP Developer
+2026-04-08 12:00:25,744 - INFO - Hard wait for 0.5 seconds
+2026-04-08 12:00:26,267 - INFO -   ✓ Dropdown found: Hire Laravel Developer
+2026-04-08 12:00:26,328 - INFO - Hard wait for 0.5 seconds
+2026-04-08 12:00:26,851 - INFO -   ✓ Dropdown found: Hire Python Developer
+2026-04-08 12:00:26,911 - INFO - Hard wait for 0.5 seconds
+2026-04-08 12:00:27,431 - INFO -   ✓ Dropdown found: Hire WordPress Developer
+2026-04-08 12:00:27,482 - INFO - Hard wait for 0.5 seconds
+2026-04-08 12:00:28,007 - INFO -   ✓ Dropdown found: Hire ASP Developer
+2026-04-08 12:00:28,098 - INFO - Hard wait for 0.5 seconds
+2026-04-08 12:00:28,620 - INFO -   ✓ Dropdown found: Portfolio
+2026-04-08 12:00:28,681 - INFO - Hard wait for 0.5 seconds
+2026-04-08 12:00:29,206 - INFO -   ✓ Dropdown found: Case Studies
+2026-04-08 12:00:29,267 - INFO - Hard wait for 0.5 seconds
+2026-04-08 12:00:29,790 - INFO -   ✓ Dropdown found: Blog
+2026-04-08 12:00:29,848 - INFO - Hard wait for 0.5 seconds
+2026-04-08 12:00:30,372 - INFO -   ✓ Dropdown found: Join Our Team
+2026-04-08 12:00:30,434 - INFO - Hard wait for 0.5 seconds
+2026-04-08 12:00:30,957 - INFO -   ✓ Dropdown found: Get in Touch
+2026-04-08 12:00:31,010 - INFO - Hard wait for 0.5 seconds
+2026-04-08 12:00:31,524 - INFO -   ✓ Dropdown found: Get A Quote
+2026-04-08 12:00:31,682 - INFO - Total dropdown menus: 47
+2026-04-08 12:00:31,682 - INFO - Navigation container exists: True
+2026-04-08 12:00:31,682 - INFO - Menu items: 98
+2026-04-08 12:00:31,682 - INFO - Dropdowns: 47
+2026-04-08 12:00:31,682 - INFO - All sections accessible: True
+2026-04-08 12:00:31,682 - INFO - Assertion passed: Navigation container should exist
+2026-04-08 12:00:31,682 - INFO - Assertion passed: Should have menu items
+2026-04-08 12:00:31,683 - INFO - ✓ Navigation structure saved to: /Users/vijender/Downloads/PlaywrightFramework/reports/navigation_structure.json
+2026-04-08 12:00:31,683 - INFO - No soft assertion failures!
+2026-04-08 12:00:31,683 - INFO - 
+✅ Navigation Structure Test PASSED
+
+2026-04-08 12:00:31,838 - INFO - 
+================================================================================
+2026-04-08 12:00:31,838 - INFO - TEST COMPLETED
+2026-04-08 12:00:31,838 - INFO - ================================================================================
+2026-04-08 12:00:31,839 - INFO - 
+================================================================================
+2026-04-08 12:00:31,839 - INFO - TEST STARTED
+2026-04-08 12:00:31,839 - INFO - ================================================================================
+2026-04-08 12:00:33,813 - INFO - 
+🧭 Starting Full Navigation Test...
+
+2026-04-08 12:00:33,813 - INFO - STEP 1: Launching Application
+2026-04-08 12:00:33,813 - INFO - Opening URL: https://www.inheritx.com
+2026-04-08 12:00:35,680 - INFO - URL loaded successfully. Title: Top AI, Web, and Mobile App Development for Startups & Enterprises | InheritX
+2026-04-08 12:00:35,681 - INFO - STEP 2: Defined 4 sections to navigate
+2026-04-08 12:00:35,681 - INFO -   1. About Us
+2026-04-08 12:00:35,681 - INFO -   2. Services
+2026-04-08 12:00:35,681 - INFO -   3. Portfolio
+2026-04-08 12:00:35,681 - INFO -   4. Contact
+2026-04-08 12:00:35,681 - INFO - STEP 3: Navigating All Sections
+2026-04-08 12:00:35,681 - INFO - 
+============================================================
+2026-04-08 12:00:35,681 - INFO - NAVIGATING ALL SECTIONS
+2026-04-08 12:00:35,681 - INFO - ============================================================
+2026-04-08 12:00:35,681 - INFO - ------------------------------------------------------------
+2026-04-08 12:00:35,681 - INFO - NAVIGATING TO: About Us
+2026-04-08 12:00:35,681 - INFO - ------------------------------------------------------------
+2026-04-08 12:00:35,702 - INFO - Clicking on: About Us
+2026-04-08 12:00:35,702 - INFO - Clicking on element: text=About Us
+2026-04-08 12:00:36,682 - INFO - Waiting for page load state: networkidle
+2026-04-08 12:00:36,683 - INFO - Hard wait for 1 seconds
+2026-04-08 12:00:37,686 - WARNING - URL did not change for About Us
+2026-04-08 12:00:37,686 - INFO - Returning to home...
+2026-04-08 12:00:37,686 - INFO - Going back to previous page
+2026-04-08 12:00:37,708 - INFO - Waiting for page load state: networkidle
+2026-04-08 12:00:37,709 - INFO - Hard wait for 0.5 seconds
+2026-04-08 12:00:38,211 - INFO - ------------------------------------------------------------
+2026-04-08 12:00:38,212 - INFO - NAVIGATING TO: Services
+2026-04-08 12:00:38,212 - INFO - ------------------------------------------------------------
+2026-04-08 12:00:38,219 - INFO - Clicking on: Services
+2026-04-08 12:00:38,219 - INFO - Clicking on element: text=Services
+2026-04-08 12:00:38,268 - INFO - Waiting for page load state: networkidle
+2026-04-08 12:00:38,270 - INFO - Hard wait for 1 seconds
+2026-04-08 12:00:39,281 - WARNING - URL did not change for Services
+2026-04-08 12:00:39,281 - INFO - Returning to home...
+2026-04-08 12:00:39,281 - INFO - Going back to previous page
+2026-04-08 12:00:39,318 - INFO - Waiting for page load state: networkidle
+2026-04-08 12:00:39,320 - INFO - Hard wait for 0.5 seconds
+2026-04-08 12:00:39,822 - INFO - ------------------------------------------------------------
+2026-04-08 12:00:39,822 - INFO - NAVIGATING TO: Portfolio
+2026-04-08 12:00:39,822 - INFO - ------------------------------------------------------------
+2026-04-08 12:00:39,829 - INFO - Clicking on: Portfolio
+2026-04-08 12:00:39,829 - INFO - Clicking on element: text=Portfolio
+2026-04-08 12:00:39,857 - INFO - Waiting for page load state: networkidle
+2026-04-08 12:00:39,858 - INFO - Hard wait for 1 seconds
+2026-04-08 12:00:40,861 - WARNING - URL did not change for Portfolio
+2026-04-08 12:00:40,861 - INFO - Returning to home...
+2026-04-08 12:00:40,861 - INFO - Going back to previous page
+2026-04-08 12:00:40,885 - INFO - Waiting for page load state: networkidle
+2026-04-08 12:00:40,886 - INFO - Hard wait for 0.5 seconds
+2026-04-08 12:00:41,387 - INFO - ------------------------------------------------------------
+2026-04-08 12:00:41,387 - INFO - NAVIGATING TO: Contact
+2026-04-08 12:00:41,387 - INFO - ------------------------------------------------------------
+2026-04-08 12:00:41,404 - INFO - Clicking on: Contact
+2026-04-08 12:00:41,404 - INFO - Clicking on element: text=Contact
+2026-04-08 12:00:42,344 - INFO - Waiting for page load state: networkidle
+2026-04-08 12:00:42,348 - INFO - Hard wait for 1 seconds
+2026-04-08 12:00:43,354 - WARNING - URL did not change for Contact
+2026-04-08 12:00:43,354 - INFO - Returning to home...
+2026-04-08 12:00:43,354 - INFO - Going back to previous page
+2026-04-08 12:00:43,424 - INFO - Waiting for page load state: networkidle
+2026-04-08 12:00:43,926 - INFO - Hard wait for 0.5 seconds
+2026-04-08 12:00:44,430 - INFO - 
+============================================================
+2026-04-08 12:00:44,431 - INFO - NAVIGATION SUMMARY
+2026-04-08 12:00:44,431 - INFO - ============================================================
+2026-04-08 12:00:44,431 - INFO - Total sections: 4
+2026-04-08 12:00:44,432 - INFO - Successful: 0
+2026-04-08 12:00:44,432 - INFO - Failed: 4
+2026-04-08 12:00:44,432 - INFO - STEP 4: Validating Navigation Results
+2026-04-08 12:00:44,432 - WARNING - Assertion failed: Navigation to 'About Us' should be successful
+2026-04-08 12:00:44,432 - WARNING - Assertion failed: Navigation to 'Services' should be successful
+2026-04-08 12:00:44,432 - WARNING - Assertion failed: Navigation to 'Portfolio' should be successful
+2026-04-08 12:00:44,432 - WARNING - Assertion failed: Navigation to 'Contact' should be successful
+2026-04-08 12:00:44,433 - INFO - STEP 5: Generating Navigation Report
+2026-04-08 12:00:44,433 - INFO - 
+NAVIGATION RESULTS SUMMARY:
+2026-04-08 12:00:44,433 - INFO - ------------------------------------------------------------
+2026-04-08 12:00:44,433 - INFO - 1. About Us: ✗ FAILED
+2026-04-08 12:00:44,433 - INFO -    Error: URL did not change
+2026-04-08 12:00:44,433 - INFO - 2. Services: ✗ FAILED
+2026-04-08 12:00:44,434 - INFO -    Error: URL did not change
+2026-04-08 12:00:44,434 - INFO - 3. Portfolio: ✗ FAILED
+2026-04-08 12:00:44,434 - INFO -    Error: URL did not change
+2026-04-08 12:00:44,434 - INFO - 4. Contact: ✗ FAILED
+2026-04-08 12:00:44,434 - INFO -    Error: URL did not change
+2026-04-08 12:00:44,438 - INFO - ✓ Navigation results saved to: /Users/vijender/Downloads/PlaywrightFramework/reports/navigation_results.json
+2026-04-08 12:00:44,438 - ERROR - 
+========== SOFT ASSERTION FAILURES (4) ==========
+2026-04-08 12:00:44,438 - ERROR - 1. FAILED: Navigation to 'About Us' should be successful
+2026-04-08 12:00:44,438 - ERROR - 2. FAILED: Navigation to 'Services' should be successful
+2026-04-08 12:00:44,439 - ERROR - 3. FAILED: Navigation to 'Portfolio' should be successful
+2026-04-08 12:00:44,439 - ERROR - 4. FAILED: Navigation to 'Contact' should be successful
+2026-04-08 12:00:44,439 - ERROR - ============================================================
+2026-04-08 12:00:44,440 - ERROR - 
+❌ Full Navigation Test FAILED: Navigation test failed
+assert not True
+ +  where True = has_failures()
+ +    where has_failures = <utils.assertions.SoftAssertions object at 0x106878770>.has_failures
+
+2026-04-08 12:00:44,528 - INFO - Screenshot saved: /Users/vijender/Downloads/PlaywrightFramework/screenshots/navigation_failure_20260408_120044.png
+2026-04-08 12:00:44,727 - INFO - 
+================================================================================
+2026-04-08 12:00:44,727 - INFO - TEST COMPLETED
+2026-04-08 12:00:44,727 - INFO - ================================================================================
+2026-04-08 12:00:44,728 - INFO - 
+================================================================================
+2026-04-08 12:00:44,728 - INFO - TEST STARTED
+2026-04-08 12:00:44,728 - INFO - ================================================================================
+2026-04-08 12:00:46,564 - INFO - 
+🚀 Starting Complete Website Validation...
+
+2026-04-08 12:00:46,564 - INFO - ================================================================================
+2026-04-08 12:00:46,564 - INFO - PHASE 1: Header & Company Information
+2026-04-08 12:00:46,564 - INFO - ================================================================================
+2026-04-08 12:00:46,564 - INFO - Opening URL: https://www.inheritx.com
+2026-04-08 12:00:51,438 - INFO - URL loaded successfully. Title: Top AI, Web, and Mobile App Development for Startups & Enterprises | InheritX
+2026-04-08 12:00:51,439 - INFO - Locating header container...
+2026-04-08 12:00:51,439 - INFO - Waiting for element: header
+2026-04-08 12:00:51,459 - INFO - Header found. Highlighting...
+2026-04-08 12:00:51,460 - INFO - Highlighting element: header with color=cyan
+2026-04-08 12:00:51,649 - INFO - Screenshot saved: /Users/vijender/Downloads/PlaywrightFramework/screenshots/header_container_20260408_120051.png
+2026-04-08 12:00:51,649 - INFO - 
+============================================================
+2026-04-08 12:00:51,649 - INFO - COMPLETE HEADER DATA EXTRACTION
+2026-04-08 12:00:51,649 - INFO - ============================================================
+2026-04-08 12:00:51,649 - INFO - ============================================================
+2026-04-08 12:00:51,649 - INFO - VALIDATING PAGE LOAD
+2026-04-08 12:00:51,649 - INFO - ============================================================
+2026-04-08 12:00:51,650 - INFO - Page URL: https://www.inheritx.com/
+2026-04-08 12:00:51,650 - INFO - Page Title: Top AI, Web, and Mobile App Development for Startups & Enterprises | InheritX
+2026-04-08 12:00:51,650 - ERROR - 
+❌ Complete Website Validation FAILED: 'HeaderPage' object has no attribute 'extract_company_info'
+
+2026-04-08 12:00:51,852 - INFO - Screenshot saved: /Users/vijender/Downloads/PlaywrightFramework/screenshots/complete_validation_failure_20260408_120051.png
+2026-04-08 12:00:52,094 - INFO - 
+================================================================================
+2026-04-08 12:00:52,095 - INFO - TEST COMPLETED
+2026-04-08 12:00:52,095 - INFO - ================================================================================
+2026-04-08 12:00:53,824 - INFO - Running legacy About Us navigation test...
+2026-04-08 12:00:53,826 - INFO - Opening URL: https://www.inheritx.com
+2026-04-08 12:00:58,044 - INFO - URL loaded successfully. Title: Top AI, Web, and Mobile App Development for Startups & Enterprises | InheritX
+2026-04-08 12:00:58,045 - INFO - Clicking on element: .item-link[href='/about-us']
+2026-04-08 12:00:58,143 - INFO - About Us page title: About InheritX — Software Experts & Product Team | InheritX

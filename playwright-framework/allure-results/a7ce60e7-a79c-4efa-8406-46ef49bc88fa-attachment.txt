@@ -1,0 +1,163 @@
+[32mINFO    [0m framework:test_login.py:31 
+================================================================================
+[32mINFO    [0m framework:test_login.py:32 TEST STARTED
+[32mINFO    [0m framework:test_login.py:33 ================================================================================
+[32mINFO    [0m framework:test_login.py:138 
+🔎 Starting Phase 1: Header + About Us Validation...
+
+[32mINFO    [0m framework:test_login.py:145 STEP 1: Launch application and verify header
+[32mINFO    [0m framework:base_page.py:18 Opening URL: https://www.inheritx.com
+[32mINFO    [0m framework:base_page.py:21 URL loaded successfully. Title: Top AI, Web, and Mobile App Development for Startups & Enterprises | InheritX
+[32mINFO    [0m framework:header_page.py:29 ============================================================
+[32mINFO    [0m framework:header_page.py:30 VALIDATING PAGE LOAD
+[32mINFO    [0m framework:header_page.py:31 ============================================================
+[32mINFO    [0m framework:header_page.py:36 Page URL: https://www.inheritx.com/
+[32mINFO    [0m framework:header_page.py:37 Page Title: Top AI, Web, and Mobile App Development for Startups & Enterprises | InheritX
+[32mINFO    [0m framework:assertions.py:58 Assertion passed: Page title should not be empty
+[32mINFO    [0m framework:assertions.py:58 Assertion passed: Page URL should not be empty
+[32mINFO    [0m framework:test_login.py:151 STEP 2: Header extraction and visual validation
+[32mINFO    [0m framework:header_page.py:47 Locating header container...
+[32mINFO    [0m framework:base_page.py:79 Waiting for element: header
+[32mINFO    [0m framework:header_page.py:50 Header found. Highlighting...
+[32mINFO    [0m framework:base_page.py:177 Highlighting element: header with color=cyan
+[32mINFO    [0m framework:base_page.py:156 Screenshot saved: /Users/vijender/Downloads/PlaywrightFramework/playwright-framework/screenshots/header_container_20260408_124041.png
+[32mINFO    [0m framework:assertions.py:18 Assertion passed: Header container should exist
+[32mINFO    [0m framework:header_page.py:60 ------------------------------------------------------------
+[32mINFO    [0m framework:header_page.py:61 EXTRACTING LOGO METADATA
+[32mINFO    [0m framework:header_page.py:62 ------------------------------------------------------------
+[32mINFO    [0m framework:base_page.py:177 Highlighting element: header img[alt='InheritX logo'], header a img[alt='InheritX logo'] with color=#00ff99
+[32mINFO    [0m framework:base_page.py:111 Got attribute 'alt' from header img[alt='InheritX logo'], header a img[alt='InheritX logo']: InheritX logo
+[32mINFO    [0m framework:base_page.py:217 Getting dimensions for element: header img[alt='InheritX logo'], header a img[alt='InheritX logo']
+[32mINFO    [0m framework:base_page.py:222 Dimensions: {'width': 296, 'height': 42}
+[32mINFO    [0m framework:base_page.py:241 Checking if element is broken: header img[alt='InheritX logo'], header a img[alt='InheritX logo']
+[32mINFO    [0m framework:header_page.py:80 Logo metadata: {'alt': 'InheritX logo', 'width': 296, 'height': 42, 'visible': True, 'broken': False}
+[32mINFO    [0m framework:base_page.py:167 Element screenshot saved: /Users/vijender/Downloads/PlaywrightFramework/playwright-framework/screenshots/logo_metadata_20260408_124041.png
+[32mINFO    [0m framework:assertions.py:18 Assertion passed: Logo should be visible
+[32mINFO    [0m framework:assertions.py:18 Assertion passed: Logo should not be broken
+[32mINFO    [0m framework:assertions.py:18 Assertion passed: Logo dimensions should be valid
+[32mINFO    [0m framework:test_login.py:159 STEP 3: Top header contact information extraction
+[32mINFO    [0m framework:header_page.py:91 ------------------------------------------------------------
+[32mINFO    [0m framework:header_page.py:92 EXTRACTING TOP HEADER CONTACT EMAILS
+[32mINFO    [0m framework:header_page.py:93 ------------------------------------------------------------
+[32mINFO    [0m framework:base_page.py:177 Highlighting element: .top-bar, .topbar, .top-header, .header-top with color=cyan
+[32mINFO    [0m framework:base_page.py:98 Hard wait for 0.3 seconds
+[32mINFO    [0m framework:data_extractor.py:32 Email 'contact@inheritx.com' validation: True
+[32mINFO    [0m framework:data_extractor.py:32 Email 'contact@inheritx.com' validation: True
+[32mINFO    [0m framework:header_page.py:115 Sales inquiries label found
+[32mINFO    [0m framework:header_page.py:117 Career inquiries label found
+[32mINFO    [0m framework:header_page.py:121 Top header emails: {'contact_email': 'contact@inheritx.com', 'sales_email': '', 'career_email': ''}
+[32mINFO    [0m framework:base_page.py:177 Highlighting element: a[href^='mailto:'] with color=#00ff99
+[32mINFO    [0m framework:base_page.py:177 Highlighting element: text=Sales Inquiries with color=#00ff99
+[32mINFO    [0m framework:base_page.py:177 Highlighting element: text=Career Inquiries with color=#00ff99
+[32mINFO    [0m framework:base_page.py:156 Screenshot saved: /Users/vijender/Downloads/PlaywrightFramework/playwright-framework/screenshots/header_contact_highlights_20260408_124042.png
+[32mINFO    [0m framework:header_page.py:129 ------------------------------------------------------------
+[32mINFO    [0m framework:header_page.py:130 VALIDATING HEADER EMAILS
+[32mINFO    [0m framework:header_page.py:131 ------------------------------------------------------------
+[32mINFO    [0m framework:data_extractor.py:32 Email 'contact@inheritx.com' validation: True
+[32mINFO    [0m framework:header_page.py:138 ✓ contact_email valid: contact@inheritx.com
+[33mWARNING [0m framework:header_page.py:140 ✗ sales_email invalid or missing: 
+[33mWARNING [0m framework:header_page.py:140 ✗ career_email invalid or missing: 
+[32mINFO    [0m framework:assertions.py:18 Assertion passed: Contact email should be present and valid
+[32mINFO    [0m framework:test_login.py:165 STEP 4: Saving header report
+[32mINFO    [0m framework:test_login.py:176 ✓ Header report saved to: /Users/vijender/Downloads/PlaywrightFramework/playwright-framework/reports/phase1_header_report.json
+[32mINFO    [0m framework:test_login.py:178 STEP 5: Navigate to About Us page
+[32mINFO    [0m framework:about_us_page.py:22 Navigating to the About Us page
+[32mINFO    [0m framework:base_page.py:177 Highlighting element: a:has-text('About Us') with color=#00ffcc
+[32mINFO    [0m framework:base_page.py:43 Clicking on element: a:has-text('About Us')
+[32mINFO    [0m framework:base_page.py:94 Waiting for page load state: networkidle
+[32mINFO    [0m framework:base_page.py:98 Hard wait for 1 seconds
+[32mINFO    [0m framework:base_page.py:156 Screenshot saved: /Users/vijender/Downloads/PlaywrightFramework/playwright-framework/screenshots/about_us_navigation_20260408_124043.png
+[32mINFO    [0m framework:assertions.py:18 Assertion passed: About Us navigation should succeed
+[32mINFO    [0m framework:about_us_page.py:38 Validating About Us page load
+[32mINFO    [0m framework:about_us_page.py:52 About Us URL: https://www.inheritx.com/about-us
+[32mINFO    [0m framework:about_us_page.py:53 About Us heading found: Our Exciting Journey So Far
+[32mINFO    [0m framework:assertions.py:18 Assertion passed: Should be on About Us page
+[32mINFO    [0m framework:test_login.py:184 STEP 6: Extract About Us introductory content
+[32mINFO    [0m framework:about_us_page.py:62 Extracting first visible introduction section from About Us
+[32mINFO    [0m framework:base_page.py:177 Highlighting element: <Locator frame=<Frame name= url='https://www.inheritx.com/about-us'> selector='section >> nth=0'> with color=#00ff99
+[32mINFO    [0m framework:base_page.py:167 Element screenshot saved: /Users/vijender/Downloads/PlaywrightFramework/playwright-framework/screenshots/about_us_intro_0_20260408_124043.png
+[32mINFO    [0m framework:about_us_page.py:74 Intro section found at section index 0
+[32mINFO    [0m framework:assertions.py:18 Assertion passed: Intro text should be meaningful
+[32mINFO    [0m framework:test_login.py:188 STEP 7: Locate journey section and timeline
+[32mINFO    [0m framework:about_us_page.py:82 Locating journey section heading
+[32mINFO    [0m framework:base_page.py:177 Highlighting element: text=/journey/i with color=#00ffff
+[32mINFO    [0m framework:base_page.py:167 Element screenshot saved: /Users/vijender/Downloads/PlaywrightFramework/playwright-framework/screenshots/about_us_journey_heading_20260408_124044.png
+[32mINFO    [0m framework:about_us_page.py:90 Journey heading located: Our Exciting Journey So Far
+[32mINFO    [0m framework:assertions.py:18 Assertion passed: Journey heading should be found
+[32mINFO    [0m framework:about_us_page.py:107 Extracting timeline year items from About Us page
+[32mINFO    [0m framework:about_us_page.py:112 Found 15 timeline cards
+[32mINFO    [0m framework:base_page.py:177 Highlighting element: <Locator frame=<Frame name= url='https://www.inheritx.com/about-us'> selector='.journey-card, [data-journey-card="true"] >> nth=0'> with color=#00ff99
+[32mINFO    [0m framework:base_page.py:167 Element screenshot saved: /Users/vijender/Downloads/PlaywrightFramework/playwright-framework/screenshots/timeline_card_2011_20260408_124044.png
+[32mINFO    [0m framework:about_us_page.py:126 Timeline item extracted: year=2011, description=Birth of InheritX
+[32mINFO    [0m framework:about_us_page.py:127 Timeline item location: html.__className_edb924 > body.counter-scroll > div.d-flex.flex-column.min-vh-100 > div.flex-grow-1 > main > div.main-content > section.section-about.tf-spacing-6 > div.tf-container > div.row > div.col-12.col-sm-6.col-lg-4.col-xxl-3.mb-5 > div.journey-card.d-flex.flex-column.gap-4.mb-0.border.border-light.rounded-4.overflow-hidden.p-4.h-100.is-visible
+[32mINFO    [0m framework:base_page.py:177 Highlighting element: <Locator frame=<Frame name= url='https://www.inheritx.com/about-us'> selector='.journey-card, [data-journey-card="true"] >> nth=1'> with color=#00ff99
+[32mINFO    [0m framework:base_page.py:167 Element screenshot saved: /Users/vijender/Downloads/PlaywrightFramework/playwright-framework/screenshots/timeline_card_2012_20260408_124045.png
+[32mINFO    [0m framework:about_us_page.py:126 Timeline item extracted: year=2012, description=Steady Growth
+[32mINFO    [0m framework:about_us_page.py:127 Timeline item location: html.__className_edb924 > body.counter-scroll > div.d-flex.flex-column.min-vh-100 > div.flex-grow-1 > main > div.main-content > section.section-about.tf-spacing-6 > div.tf-container > div.row > div.col-12.col-sm-6.col-lg-4.col-xxl-3.mb-5 > div.journey-card.d-flex.flex-column.gap-4.mb-0.border.border-light.rounded-4.overflow-hidden.p-4.h-100.is-visible
+[32mINFO    [0m framework:base_page.py:177 Highlighting element: <Locator frame=<Frame name= url='https://www.inheritx.com/about-us'> selector='.journey-card, [data-journey-card="true"] >> nth=2'> with color=#00ff99
+[32mINFO    [0m framework:base_page.py:167 Element screenshot saved: /Users/vijender/Downloads/PlaywrightFramework/playwright-framework/screenshots/timeline_card_2013_20260408_124046.png
+[32mINFO    [0m framework:about_us_page.py:126 Timeline item extracted: year=2013, description=Expansion Phase
+[32mINFO    [0m framework:about_us_page.py:127 Timeline item location: html.__className_edb924 > body.counter-scroll > div.d-flex.flex-column.min-vh-100 > div.flex-grow-1 > main > div.main-content > section.section-about.tf-spacing-6 > div.tf-container > div.row > div.col-12.col-sm-6.col-lg-4.col-xxl-3.mb-5 > div.journey-card.d-flex.flex-column.gap-4.mb-0.border.border-light.rounded-4.overflow-hidden.p-4.h-100.is-visible
+[32mINFO    [0m framework:base_page.py:177 Highlighting element: <Locator frame=<Frame name= url='https://www.inheritx.com/about-us'> selector='.journey-card, [data-journey-card="true"] >> nth=3'> with color=#00ff99
+[32mINFO    [0m framework:base_page.py:167 Element screenshot saved: /Users/vijender/Downloads/PlaywrightFramework/playwright-framework/screenshots/timeline_card_2014_20260408_124046.png
+[32mINFO    [0m framework:about_us_page.py:126 Timeline item extracted: year=2014, description=International Presence
+[32mINFO    [0m framework:about_us_page.py:127 Timeline item location: html.__className_edb924 > body.counter-scroll > div.d-flex.flex-column.min-vh-100 > div.flex-grow-1 > main > div.main-content > section.section-about.tf-spacing-6 > div.tf-container > div.row > div.col-12.col-sm-6.col-lg-4.col-xxl-3.mb-5 > div.journey-card.d-flex.flex-column.gap-4.mb-0.border.border-light.rounded-4.overflow-hidden.p-4.h-100.is-visible
+[32mINFO    [0m framework:base_page.py:177 Highlighting element: <Locator frame=<Frame name= url='https://www.inheritx.com/about-us'> selector='.journey-card, [data-journey-card="true"] >> nth=4'> with color=#00ff99
+[32mINFO    [0m framework:base_page.py:167 Element screenshot saved: /Users/vijender/Downloads/PlaywrightFramework/playwright-framework/screenshots/timeline_card_2015_20260408_124046.png
+[32mINFO    [0m framework:about_us_page.py:126 Timeline item extracted: year=2015, description=Gaining Recognition
+[32mINFO    [0m framework:about_us_page.py:127 Timeline item location: html.__className_edb924 > body.counter-scroll > div.d-flex.flex-column.min-vh-100 > div.flex-grow-1 > main > div.main-content > section.section-about.tf-spacing-6 > div.tf-container > div.row > div.col-12.col-sm-6.col-lg-4.col-xxl-3.mb-5 > div.journey-card.d-flex.flex-column.gap-4.mb-0.border.border-light.rounded-4.overflow-hidden.p-4.h-100.is-visible
+[32mINFO    [0m framework:base_page.py:177 Highlighting element: <Locator frame=<Frame name= url='https://www.inheritx.com/about-us'> selector='.journey-card, [data-journey-card="true"] >> nth=5'> with color=#00ff99
+[32mINFO    [0m framework:base_page.py:167 Element screenshot saved: /Users/vijender/Downloads/PlaywrightFramework/playwright-framework/screenshots/timeline_card_2016_20260408_124047.png
+[32mINFO    [0m framework:about_us_page.py:126 Timeline item extracted: year=2016, description=Milestone Achieved
+[32mINFO    [0m framework:about_us_page.py:127 Timeline item location: html.__className_edb924 > body.counter-scroll > div.d-flex.flex-column.min-vh-100 > div.flex-grow-1 > main > div.main-content > section.section-about.tf-spacing-6 > div.tf-container > div.row > div.col-12.col-sm-6.col-lg-4.col-xxl-3.mb-5 > div.journey-card.d-flex.flex-column.gap-4.mb-0.border.border-light.rounded-4.overflow-hidden.p-4.h-100.is-visible
+[32mINFO    [0m framework:base_page.py:177 Highlighting element: <Locator frame=<Frame name= url='https://www.inheritx.com/about-us'> selector='.journey-card, [data-journey-card="true"] >> nth=6'> with color=#00ff99
+[32mINFO    [0m framework:base_page.py:167 Element screenshot saved: /Users/vijender/Downloads/PlaywrightFramework/playwright-framework/screenshots/timeline_card_2017_20260408_124047.png
+[32mINFO    [0m framework:about_us_page.py:126 Timeline item extracted: year=2017, description=Diversifying Expertise
+[32mINFO    [0m framework:about_us_page.py:127 Timeline item location: html.__className_edb924 > body.counter-scroll > div.d-flex.flex-column.min-vh-100 > div.flex-grow-1 > main > div.main-content > section.section-about.tf-spacing-6 > div.tf-container > div.row > div.col-12.col-sm-6.col-lg-4.col-xxl-3.mb-5 > div.journey-card.d-flex.flex-column.gap-4.mb-0.border.border-light.rounded-4.overflow-hidden.p-4.h-100.is-visible
+[32mINFO    [0m framework:base_page.py:177 Highlighting element: <Locator frame=<Frame name= url='https://www.inheritx.com/about-us'> selector='.journey-card, [data-journey-card="true"] >> nth=7'> with color=#00ff99
+[32mINFO    [0m framework:base_page.py:167 Element screenshot saved: /Users/vijender/Downloads/PlaywrightFramework/playwright-framework/screenshots/timeline_card_2018_20260408_124048.png
+[32mINFO    [0m framework:about_us_page.py:126 Timeline item extracted: year=2018, description=Global Recognition
+[32mINFO    [0m framework:about_us_page.py:127 Timeline item location: html.__className_edb924 > body.counter-scroll > div.d-flex.flex-column.min-vh-100 > div.flex-grow-1 > main > div.main-content > section.section-about.tf-spacing-6 > div.tf-container > div.row > div.col-12.col-sm-6.col-lg-4.col-xxl-3.mb-5 > div.journey-card.d-flex.flex-column.gap-4.mb-0.border.border-light.rounded-4.overflow-hidden.p-4.h-100.is-visible
+[32mINFO    [0m framework:base_page.py:177 Highlighting element: <Locator frame=<Frame name= url='https://www.inheritx.com/about-us'> selector='.journey-card, [data-journey-card="true"] >> nth=8'> with color=#00ff99
+[32mINFO    [0m framework:base_page.py:167 Element screenshot saved: /Users/vijender/Downloads/PlaywrightFramework/playwright-framework/screenshots/timeline_card_2019_20260408_124048.png
+[32mINFO    [0m framework:about_us_page.py:126 Timeline item extracted: year=2019, description=Expanding Horizons
+[32mINFO    [0m framework:about_us_page.py:127 Timeline item location: html.__className_edb924 > body.counter-scroll > div.d-flex.flex-column.min-vh-100 > div.flex-grow-1 > main > div.main-content > section.section-about.tf-spacing-6 > div.tf-container > div.row > div.col-12.col-sm-6.col-lg-4.col-xxl-3.mb-5 > div.journey-card.d-flex.flex-column.gap-4.mb-0.border.border-light.rounded-4.overflow-hidden.p-4.h-100.is-visible
+[32mINFO    [0m framework:base_page.py:177 Highlighting element: <Locator frame=<Frame name= url='https://www.inheritx.com/about-us'> selector='.journey-card, [data-journey-card="true"] >> nth=9'> with color=#00ff99
+[32mINFO    [0m framework:base_page.py:167 Element screenshot saved: /Users/vijender/Downloads/PlaywrightFramework/playwright-framework/screenshots/timeline_card_2020_20260408_124049.png
+[32mINFO    [0m framework:about_us_page.py:126 Timeline item extracted: year=2020, description=Resilience and Innovation
+[32mINFO    [0m framework:about_us_page.py:127 Timeline item location: html.__className_edb924 > body.counter-scroll > div.d-flex.flex-column.min-vh-100 > div.flex-grow-1 > main > div.main-content > section.section-about.tf-spacing-6 > div.tf-container > div.row > div.col-12.col-sm-6.col-lg-4.col-xxl-3.mb-5 > div.journey-card.d-flex.flex-column.gap-4.mb-0.border.border-light.rounded-4.overflow-hidden.p-4.h-100.is-visible
+[32mINFO    [0m framework:base_page.py:177 Highlighting element: <Locator frame=<Frame name= url='https://www.inheritx.com/about-us'> selector='.journey-card, [data-journey-card="true"] >> nth=10'> with color=#00ff99
+[32mINFO    [0m framework:base_page.py:167 Element screenshot saved: /Users/vijender/Downloads/PlaywrightFramework/playwright-framework/screenshots/timeline_card_2021_20260408_124049.png
+[32mINFO    [0m framework:about_us_page.py:126 Timeline item extracted: year=2021, description=Technological Leadership
+[32mINFO    [0m framework:about_us_page.py:127 Timeline item location: html.__className_edb924 > body.counter-scroll > div.d-flex.flex-column.min-vh-100 > div.flex-grow-1 > main > div.main-content > section.section-about.tf-spacing-6 > div.tf-container > div.row > div.col-12.col-sm-6.col-lg-4.col-xxl-3.mb-5 > div.journey-card.d-flex.flex-column.gap-4.mb-0.border.border-light.rounded-4.overflow-hidden.p-4.h-100.is-visible
+[32mINFO    [0m framework:base_page.py:177 Highlighting element: <Locator frame=<Frame name= url='https://www.inheritx.com/about-us'> selector='.journey-card, [data-journey-card="true"] >> nth=11'> with color=#00ff99
+[32mINFO    [0m framework:base_page.py:167 Element screenshot saved: /Users/vijender/Downloads/PlaywrightFramework/playwright-framework/screenshots/timeline_card_2022_20260408_124050.png
+[32mINFO    [0m framework:about_us_page.py:126 Timeline item extracted: year=2022, description=Expanding Clientele
+[32mINFO    [0m framework:about_us_page.py:127 Timeline item location: html.__className_edb924 > body.counter-scroll > div.d-flex.flex-column.min-vh-100 > div.flex-grow-1 > main > div.main-content > section.section-about.tf-spacing-6 > div.tf-container > div.row > div.col-12.col-sm-6.col-lg-4.col-xxl-3.mb-5 > div.journey-card.d-flex.flex-column.gap-4.mb-0.border.border-light.rounded-4.overflow-hidden.p-4.h-100.is-visible
+[32mINFO    [0m framework:base_page.py:177 Highlighting element: <Locator frame=<Frame name= url='https://www.inheritx.com/about-us'> selector='.journey-card, [data-journey-card="true"] >> nth=12'> with color=#00ff99
+[32mINFO    [0m framework:base_page.py:167 Element screenshot saved: /Users/vijender/Downloads/PlaywrightFramework/playwright-framework/screenshots/timeline_card_2023_20260408_124050.png
+[32mINFO    [0m framework:about_us_page.py:126 Timeline item extracted: year=2023, description=Strengthening Ecosystem
+[32mINFO    [0m framework:about_us_page.py:127 Timeline item location: html.__className_edb924 > body.counter-scroll > div.d-flex.flex-column.min-vh-100 > div.flex-grow-1 > main > div.main-content > section.section-about.tf-spacing-6 > div.tf-container > div.row > div.col-12.col-sm-6.col-lg-4.col-xxl-3.mb-5 > div.journey-card.d-flex.flex-column.gap-4.mb-0.border.border-light.rounded-4.overflow-hidden.p-4.h-100.is-visible
+[32mINFO    [0m framework:base_page.py:177 Highlighting element: <Locator frame=<Frame name= url='https://www.inheritx.com/about-us'> selector='.journey-card, [data-journey-card="true"] >> nth=13'> with color=#00ff99
+[32mINFO    [0m framework:base_page.py:167 Element screenshot saved: /Users/vijender/Downloads/PlaywrightFramework/playwright-framework/screenshots/timeline_card_2024_20260408_124051.png
+[32mINFO    [0m framework:about_us_page.py:126 Timeline item extracted: year=2024, description=Future-Ready
+[32mINFO    [0m framework:about_us_page.py:127 Timeline item location: html.__className_edb924 > body.counter-scroll > div.d-flex.flex-column.min-vh-100 > div.flex-grow-1 > main > div.main-content > section.section-about.tf-spacing-6 > div.tf-container > div.row > div.col-12.col-sm-6.col-lg-4.col-xxl-3.mb-5 > div.journey-card.d-flex.flex-column.gap-4.mb-0.border.border-light.rounded-4.overflow-hidden.p-4.h-100.is-visible
+[32mINFO    [0m framework:base_page.py:177 Highlighting element: <Locator frame=<Frame name= url='https://www.inheritx.com/about-us'> selector='.journey-card, [data-journey-card="true"] >> nth=14'> with color=#00ff99
+[32mINFO    [0m framework:base_page.py:167 Element screenshot saved: /Users/vijender/Downloads/PlaywrightFramework/playwright-framework/screenshots/timeline_card_2025_20260408_124051.png
+[32mINFO    [0m framework:about_us_page.py:126 Timeline item extracted: year=2025, description=Expanding Horizons
+[32mINFO    [0m framework:about_us_page.py:127 Timeline item location: html.__className_edb924 > body.counter-scroll > div.d-flex.flex-column.min-vh-100 > div.flex-grow-1 > main > div.main-content > section.section-about.tf-spacing-6 > div.tf-container > div.row > div.col-12.col-sm-6.col-lg-4.col-xxl-3.mb-5 > div.journey-card.d-flex.flex-column.gap-4.mb-0.border.border-light.rounded-4.overflow-hidden.p-4.h-100.is-visible
+[32mINFO    [0m framework:base_page.py:156 Screenshot saved: /Users/vijender/Downloads/PlaywrightFramework/playwright-framework/screenshots/about_us_timeline_20260408_124051.png
+[32mINFO    [0m framework:assertions.py:58 Assertion passed: Timeline items should be extracted
+[32mINFO    [0m framework:about_us_page.py:144 Validating timeline data order and completeness
+[32mINFO    [0m framework:assertions.py:18 Assertion passed: Timeline years should be chronological
+[32mINFO    [0m framework:assertions.py:18 Assertion passed: Timeline should contain no duplicate years
+[32mINFO    [0m framework:assertions.py:18 Assertion passed: Each timeline entry should have a description
+[32mINFO    [0m framework:test_login.py:199 STEP 8: Save About Us data
+[32mINFO    [0m framework:test_login.py:210 ✓ About Us report saved to: /Users/vijender/Downloads/PlaywrightFramework/playwright-framework/reports/phase1_about_us_report.json
+[32mINFO    [0m framework:assertions.py:84 No soft assertion failures!
+[32mINFO    [0m framework:test_login.py:215 
+✅ Phase 1 Header + About Us Validation PASSED
+[32mINFO    [0m framework:test_login.py:35 
+================================================================================
+[32mINFO    [0m framework:test_login.py:36 TEST COMPLETED
+[32mINFO    [0m framework:test_login.py:37 ================================================================================

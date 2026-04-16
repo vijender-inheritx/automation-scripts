@@ -1,0 +1,34 @@
+[
+  {
+    "section": "About Us",
+    "success": false,
+    "url_before": "https://www.inheritx.com/",
+    "url_after": "https://www.inheritx.com/",
+    "page_title": "About InheritX \u2014 Software Experts & Product Team | InheritX",
+    "error": "URL did not change"
+  },
+  {
+    "section": "Services",
+    "success": false,
+    "url_before": "https://www.inheritx.com/",
+    "url_after": "https://www.inheritx.com/",
+    "page_title": "Custom Software Development Services | InheritX",
+    "error": "URL did not change"
+  },
+  {
+    "section": "Portfolio",
+    "success": false,
+    "url_before": "https://www.inheritx.com/",
+    "url_after": "https://www.inheritx.com/",
+    "page_title": "Top AI, Web, and Mobile App Development for Startups & Enterprises | InheritX",
+    "error": "URL did not change"
+  },
+  {
+    "section": "Contact",
+    "success": false,
+    "url_before": "https://www.inheritx.com/",
+    "url_after": "https://www.inheritx.com/",
+    "page_title": "Top AI, Web, and Mobile App Development for Startups & Enterprises | InheritX",
+    "error": "URL did not change"
+  }
+]

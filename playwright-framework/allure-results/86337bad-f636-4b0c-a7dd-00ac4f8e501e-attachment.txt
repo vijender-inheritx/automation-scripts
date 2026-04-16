@@ -1,0 +1,34 @@
+[32mINFO    [0m framework:test_login.py:31 
+================================================================================
+[32mINFO    [0m framework:test_login.py:32 TEST STARTED
+[32mINFO    [0m framework:test_login.py:33 ================================================================================
+[32mINFO    [0m framework:test_login.py:56 
+🔍 Starting Header Validation Test...
+
+[32mINFO    [0m framework:test_login.py:64 STEP 1: Launching Application
+[32mINFO    [0m framework:base_page.py:18 Opening URL: https://www.inheritx.com
+[32mINFO    [0m framework:base_page.py:21 URL loaded successfully. Title: Top AI, Web, and Mobile App Development for Startups & Enterprises | InheritX
+[32mINFO    [0m framework:test_login.py:68 STEP 2: Validating Page Load
+[32mINFO    [0m framework:header_page.py:29 ============================================================
+[32mINFO    [0m framework:header_page.py:30 VALIDATING PAGE LOAD
+[32mINFO    [0m framework:header_page.py:31 ============================================================
+[32mINFO    [0m framework:header_page.py:36 Page URL: https://www.inheritx.com/
+[32mINFO    [0m framework:header_page.py:37 Page Title: Top AI, Web, and Mobile App Development for Startups & Enterprises | InheritX
+[32mINFO    [0m framework:assertions.py:58 Assertion passed: Page title should not be empty
+[32mINFO    [0m framework:assertions.py:58 Assertion passed: Page URL should not be empty
+[32mINFO    [0m framework:test_login.py:74 STEP 3: Locating Header Container
+[32mINFO    [0m framework:header_page.py:47 Locating header container...
+[32mINFO    [0m framework:base_page.py:79 Waiting for element: header
+[32mINFO    [0m framework:header_page.py:50 Header found. Highlighting...
+[32mINFO    [0m framework:base_page.py:177 Highlighting element: header with color=cyan
+[32mINFO    [0m framework:base_page.py:156 Screenshot saved: /Users/vijender/Downloads/PlaywrightFramework/playwright-framework/screenshots/header_container_20260408_124034.png
+[32mINFO    [0m framework:assertions.py:18 Assertion passed: Header container should exist
+[32mINFO    [0m framework:test_login.py:79 STEP 4: Extracting Company Information
+[1m[31mERROR   [0m framework:test_login.py:127 
+❌ Header Validation Test FAILED: 'HeaderPage' object has no attribute 'extract_company_info'
+
+[32mINFO    [0m framework:base_page.py:156 Screenshot saved: /Users/vijender/Downloads/PlaywrightFramework/playwright-framework/screenshots/header_test_failure_20260408_124035.png
+[32mINFO    [0m framework:test_login.py:35 
+================================================================================
+[32mINFO    [0m framework:test_login.py:36 TEST COMPLETED
+[32mINFO    [0m framework:test_login.py:37 ================================================================================

@@ -1,0 +1,104 @@
+[32mINFO    [0m framework:test_login.py:30 
+================================================================================
+[32mINFO    [0m framework:test_login.py:31 TEST STARTED
+[32mINFO    [0m framework:test_login.py:32 ================================================================================
+[32mINFO    [0m framework:test_login.py:55 
+🔍 Starting Header Validation Test...
+
+[32mINFO    [0m framework:test_login.py:63 STEP 1: Launching Application
+[32mINFO    [0m framework:base_page.py:18 Opening URL: https://www.inheritx.com
+[32mINFO    [0m framework:base_page.py:21 URL loaded successfully. Title: Top AI, Web, and Mobile App Development for Startups & Enterprises | InheritX
+[32mINFO    [0m framework:test_login.py:67 STEP 2: Validating Page Load
+[32mINFO    [0m framework:header_page.py:25 ============================================================
+[32mINFO    [0m framework:header_page.py:26 VALIDATING PAGE LOAD
+[32mINFO    [0m framework:header_page.py:27 ============================================================
+[32mINFO    [0m framework:header_page.py:32 Page URL: https://www.inheritx.com/
+[32mINFO    [0m framework:header_page.py:33 Page Title: Top AI, Web, and Mobile App Development for Startups & Enterprises | InheritX
+[32mINFO    [0m framework:assertions.py:58 Assertion passed: Page title should not be empty
+[32mINFO    [0m framework:assertions.py:58 Assertion passed: Page URL should not be empty
+[32mINFO    [0m framework:test_login.py:73 STEP 3: Locating Header Container
+[32mINFO    [0m framework:header_page.py:43 Locating header container...
+[32mINFO    [0m framework:base_page.py:78 Waiting for element: header
+[32mINFO    [0m framework:header_page.py:46 Header found. Highlighting...
+[32mINFO    [0m framework:base_page.py:159 Highlighting element: header
+[32mINFO    [0m framework:base_page.py:94 Hard wait for 0.5 seconds
+[32mINFO    [0m framework:base_page.py:154 Element screenshot saved: /Users/vijender/Downloads/PlaywrightFramework/playwright-framework/screenshots/header_highlighted_20260407_175215.png
+[32mINFO    [0m framework:assertions.py:18 Assertion passed: Header container should exist
+[32mINFO    [0m framework:test_login.py:78 STEP 4: Extracting Company Information
+[32mINFO    [0m framework:header_page.py:55 ------------------------------------------------------------
+[32mINFO    [0m framework:header_page.py:56 EXTRACTING COMPANY INFORMATION
+[32mINFO    [0m framework:header_page.py:57 ------------------------------------------------------------
+[32mINFO    [0m framework:base_page.py:100 Got text from h1, span[class*='logo']: Because we deliver the best solutions to stay ahead
+[32mINFO    [0m framework:header_page.py:66 Company Name: Because we deliver the best solutions to stay ahead
+[33mWARNING [0m framework:header_page.py:82 Logo not found
+[32mINFO    [0m framework:assertions.py:58 Assertion passed: Company name should be extracted
+[32mINFO    [0m framework:test_login.py:81 🏢 Company Info: {'name': 'Because we deliver\xa0the\xa0best solutions to stay\xa0ahead', 'logo_alt': 'Not found'}
+[32mINFO    [0m framework:test_login.py:84 STEP 5: Extracting Contact Information
+[32mINFO    [0m framework:header_page.py:91 ------------------------------------------------------------
+[32mINFO    [0m framework:header_page.py:92 EXTRACTING CONTACT INFORMATION
+[32mINFO    [0m framework:header_page.py:93 ------------------------------------------------------------
+[32mINFO    [0m framework:base_page.py:100 Got text from header: About Us
+Services
+Hire Experts
+Portfolio
+Case Studies
+Blog
+Join Our Team
+Get in Touch
+Get A Quote
+[32mINFO    [0m framework:data_extractor.py:16 Extracted 0 email(s): []
+[32mINFO    [0m framework:header_page.py:105 Found 0 email(s)
+[32mINFO    [0m framework:data_extractor.py:24 Extracted 0 phone number(s): []
+[32mINFO    [0m framework:header_page.py:110 Found 0 phone(s)
+[32mINFO    [0m framework:test_login.py:86 Contact info extracted: emails=0, phones=0
+[32mINFO    [0m framework:test_login.py:89 STEP 6: Validating Contact Information
+[32mINFO    [0m framework:header_page.py:119 ------------------------------------------------------------
+[32mINFO    [0m framework:header_page.py:120 VALIDATING CONTACT INFORMATION
+[32mINFO    [0m framework:header_page.py:121 ------------------------------------------------------------
+[32mINFO    [0m framework:test_login.py:105 STEP 7: Generating Header Report
+[32mINFO    [0m framework:header_page.py:152 
+============================================================
+[32mINFO    [0m framework:header_page.py:153 COMPLETE HEADER DATA EXTRACTION
+[32mINFO    [0m framework:header_page.py:154 ============================================================
+[32mINFO    [0m framework:header_page.py:25 ============================================================
+[32mINFO    [0m framework:header_page.py:26 VALIDATING PAGE LOAD
+[32mINFO    [0m framework:header_page.py:27 ============================================================
+[32mINFO    [0m framework:header_page.py:32 Page URL: https://www.inheritx.com/
+[32mINFO    [0m framework:header_page.py:33 Page Title: Top AI, Web, and Mobile App Development for Startups & Enterprises | InheritX
+[32mINFO    [0m framework:header_page.py:55 ------------------------------------------------------------
+[32mINFO    [0m framework:header_page.py:56 EXTRACTING COMPANY INFORMATION
+[32mINFO    [0m framework:header_page.py:57 ------------------------------------------------------------
+[32mINFO    [0m framework:base_page.py:100 Got text from h1, span[class*='logo']: Because we deliver the best solutions to stay ahead
+[32mINFO    [0m framework:header_page.py:66 Company Name: Because we deliver the best solutions to stay ahead
+[33mWARNING [0m framework:header_page.py:82 Logo not found
+[32mINFO    [0m framework:header_page.py:91 ------------------------------------------------------------
+[32mINFO    [0m framework:header_page.py:92 EXTRACTING CONTACT INFORMATION
+[32mINFO    [0m framework:header_page.py:93 ------------------------------------------------------------
+[32mINFO    [0m framework:base_page.py:100 Got text from header: About Us
+Services
+Hire Experts
+Portfolio
+Case Studies
+Blog
+Join Our Team
+Get in Touch
+Get A Quote
+[32mINFO    [0m framework:data_extractor.py:16 Extracted 0 email(s): []
+[32mINFO    [0m framework:header_page.py:105 Found 0 email(s)
+[32mINFO    [0m framework:data_extractor.py:24 Extracted 0 phone number(s): []
+[32mINFO    [0m framework:header_page.py:110 Found 0 phone(s)
+[32mINFO    [0m framework:header_page.py:119 ------------------------------------------------------------
+[32mINFO    [0m framework:header_page.py:120 VALIDATING CONTACT INFORMATION
+[32mINFO    [0m framework:header_page.py:121 ------------------------------------------------------------
+[32mINFO    [0m framework:header_page.py:167 
+============================================================
+[32mINFO    [0m framework:header_page.py:168 HEADER DATA EXTRACTION COMPLETE
+[32mINFO    [0m framework:header_page.py:169 ============================================================
+[32mINFO    [0m framework:test_login.py:113 ✓ Header data saved to: /Users/vijender/Downloads/PlaywrightFramework/playwright-framework/reports/header_data.json
+[32mINFO    [0m framework:assertions.py:84 No soft assertion failures!
+[32mINFO    [0m framework:test_login.py:123 
+✅ Header Validation Test PASSED
+[32mINFO    [0m framework:test_login.py:34 
+================================================================================
+[32mINFO    [0m framework:test_login.py:35 TEST COMPLETED
+[32mINFO    [0m framework:test_login.py:36 ================================================================================

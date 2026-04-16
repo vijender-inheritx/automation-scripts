@@ -1,0 +1,24 @@
+{
+  "page_info": {
+    "url": "https://www.inheritx.com/",
+    "title": "Top AI, Web, and Mobile App Development for Startups & Enterprises | InheritX",
+    "is_loaded": true
+  },
+  "logo_info": {
+    "alt": "InheritX logo",
+    "width": 296,
+    "height": 42,
+    "visible": true,
+    "broken": false
+  },
+  "contact_emails": {
+    "contact_email": "contact@inheritx.com",
+    "sales_email": "",
+    "career_email": ""
+  },
+  "contact_email_validation": {
+    "contact_email": true,
+    "sales_email": false,
+    "career_email": false
+  }
+}

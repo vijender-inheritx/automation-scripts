@@ -1,0 +1,194 @@
+{
+  "menu_items": [
+    "About Us",
+    "Services",
+    "iPhone App Development",
+    "Android App Development",
+    "Kotlin App Development",
+    "Flutter App Development",
+    "React Native App Development",
+    "iPad/Tablet App Development",
+    "Xamarin App Development",
+    "Ionic App Development",
+    "Python Development",
+    "NextJS Development",
+    "Laravel Development",
+    "ReactJS Development",
+    "Node.js Development",
+    "PHP Development",
+    "JAVA Development",
+    "WordPress Development",
+    "Magento Development",
+    "Machine Learning Development",
+    "AI Agents",
+    "AI & ML Model Expertise",
+    "AWS Services",
+    "Google Cloud Services",
+    "PWA Development",
+    "SEO Services",
+    "IOT Development",
+    "Hire Experts",
+    "Hire iPhone Developer",
+    "Hire Android Developer",
+    "Hire React Native Developer",
+    "Hire Flutter Developer",
+    "Hire Phonegap Developer",
+    "Hire AngularJS Developer",
+    "Hire ReactJS Developer",
+    "Hire Node.js Developer",
+    "Hire PHP Developer",
+    "Hire Laravel Developer",
+    "Hire Python Developer",
+    "Hire WordPress Developer",
+    "Hire ASP Developer",
+    "Portfolio",
+    "Case Studies",
+    "Blog",
+    "Join Our Team",
+    "Get in Touch",
+    "Get A Quote"
+  ],
+  "dropdowns": [
+    {
+      "name": "About Us",
+      "index": 1,
+      "has_submenu": true
+    },
+    {
+      "name": "Services",
+      "index": 2,
+      "has_submenu": true
+    },
+    {
+      "name": "iPhone App Development",
+      "index": 3,
+      "has_submenu": true
+    },
+    {
+      "name": "Android App Development",
+      "index": 4,
+      "has_submenu": true
+    },
+    {
+      "name": "Kotlin App Development",
+      "index": 5,
+      "has_submenu": true
+    },
+    {
+      "name": "Flutter App Development",
+      "index": 6,
+      "has_submenu": true
+    },
+    {
+      "name": "React Native App Development",
+      "index": 7,
+      "has_submenu": true
+    },
+    {
+      "name": "iPad/Tablet App Development",
+      "index": 8,
+      "has_submenu": true
+    },
+    {
+      "name": "Xamarin App Development",
+      "index": 9,
+      "has_submenu": true
+    },
+    {
+      "name": "Ionic App Development",
+      "index": 10,
+      "has_submenu": true
+    },
+    {
+      "name": "Python Development",
+      "index": 11,
+      "has_submenu": true
+    },
+    {
+      "name": "NextJS Development",
+      "index": 12,
+      "has_submenu": true
+    },
+    {
+      "name": "Laravel Development",
+      "index": 13,
+      "has_submenu": true
+    },
+    {
+      "name": "ReactJS Development",
+      "index": 14,
+      "has_submenu": true
+    },
+    {
+      "name": "Node.js Development",
+      "index": 15,
+      "has_submenu": true
+    },
+    {
+      "name": "Hire Experts",
+      "index": 28,
+      "has_submenu": true
+    },
+    {
+      "name": "Hire iPhone Developer",
+      "index": 29,
+      "has_submenu": true
+    },
+    {
+      "name": "Hire Android Developer",
+      "index": 30,
+      "has_submenu": true
+    },
+    {
+      "name": "Hire React Native Developer",
+      "index": 31,
+      "has_submenu": true
+    },
+    {
+      "name": "Hire Flutter Developer",
+      "index": 32,
+      "has_submenu": true
+    },
+    {
+      "name": "Hire Phonegap Developer",
+      "index": 33,
+      "has_submenu": true
+    },
+    {
+      "name": "Portfolio",
+      "index": 42,
+      "has_submenu": true
+    },
+    {
+      "name": "Case Studies",
+      "index": 43,
+      "has_submenu": true
+    },
+    {
+      "name": "Blog",
+      "index": 44,
+      "has_submenu": true
+    },
+    {
+      "name": "Join Our Team",
+      "index": 45,
+      "has_submenu": true
+    },
+    {
+      "name": "Get in Touch",
+      "index": 46,
+      "has_submenu": true
+    },
+    {
+      "name": "Get A Quote",
+      "index": 47,
+      "has_submenu": true
+    }
+  ],
+  "validation": {
+    "has_navigation": true,
+    "menu_items_count": 98,
+    "dropdown_count": 47,
+    "all_accessible": true
+  }
+}

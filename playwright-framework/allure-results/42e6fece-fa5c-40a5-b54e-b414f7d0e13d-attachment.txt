@@ -1,0 +1,137 @@
+[32mINFO    [0m framework:test_login.py:30 
+================================================================================
+[32mINFO    [0m framework:test_login.py:31 TEST STARTED
+[32mINFO    [0m framework:test_login.py:32 ================================================================================
+[32mINFO    [0m framework:test_login.py:215 
+🧭 Starting Full Navigation Test...
+
+[32mINFO    [0m framework:test_login.py:222 STEP 1: Launching Application
+[32mINFO    [0m framework:base_page.py:18 Opening URL: https://www.inheritx.com
+[32mINFO    [0m framework:base_page.py:21 URL loaded successfully. Title: Top AI, Web, and Mobile App Development for Startups & Enterprises | InheritX
+[32mINFO    [0m framework:test_login.py:234 STEP 2: Defined 4 sections to navigate
+[32mINFO    [0m framework:test_login.py:236   1. About Us
+[32mINFO    [0m framework:test_login.py:236   2. Services
+[32mINFO    [0m framework:test_login.py:236   3. Portfolio
+[32mINFO    [0m framework:test_login.py:236   4. Contact
+[32mINFO    [0m framework:test_login.py:239 STEP 3: Navigating All Sections
+[32mINFO    [0m framework:navigation_page.py:155 
+============================================================
+[32mINFO    [0m framework:navigation_page.py:156 NAVIGATING ALL SECTIONS
+[32mINFO    [0m framework:navigation_page.py:157 ============================================================
+[32mINFO    [0m framework:navigation_page.py:101 ------------------------------------------------------------
+[32mINFO    [0m framework:navigation_page.py:102 NAVIGATING TO: About Us
+[32mINFO    [0m framework:navigation_page.py:103 ------------------------------------------------------------
+[32mINFO    [0m framework:navigation_page.py:124 Attempting partial match for: About Us
+[32mINFO    [0m framework:base_page.py:43 Clicking on element: text=About Us
+[1m[31mERROR   [0m framework:navigation_page.py:146 Error navigating to About Us: Locator.click: Error: strict mode violation: locator("text=About Us") resolved to 4 elements:
+    1) <span>About Us</span> aka get_by_role("link", name="About Us")
+    2) <a href="/about-us">About Us</a> aka locator("#menu-mobile").get_by_text("About Us")
+    3) <span>Learn More About Us</span> aka get_by_role("link", name="Learn more about InheritX")
+    4) <span class="fw-3">About Us</span> aka get_by_role("main").get_by_text("About Us", exact=True)
+
+Call log:
+  - waiting for locator("text=About Us")
+
+[32mINFO    [0m framework:navigation_page.py:166 Returning to home...
+[32mINFO    [0m framework:base_page.py:34 Going back to previous page
+[32mINFO    [0m framework:base_page.py:90 Waiting for page load state: networkidle
+[32mINFO    [0m framework:base_page.py:94 Hard wait for 0.5 seconds
+[32mINFO    [0m framework:navigation_page.py:101 ------------------------------------------------------------
+[32mINFO    [0m framework:navigation_page.py:102 NAVIGATING TO: Services
+[32mINFO    [0m framework:navigation_page.py:103 ------------------------------------------------------------
+[32mINFO    [0m framework:navigation_page.py:124 Attempting partial match for: Services
+[32mINFO    [0m framework:base_page.py:43 Clicking on element: text=Services
+[1m[31mERROR   [0m framework:navigation_page.py:146 Error navigating to Services: Locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator("text=Services")
+
+[32mINFO    [0m framework:navigation_page.py:166 Returning to home...
+[32mINFO    [0m framework:base_page.py:34 Going back to previous page
+[32mINFO    [0m framework:base_page.py:90 Waiting for page load state: networkidle
+[32mINFO    [0m framework:base_page.py:94 Hard wait for 0.5 seconds
+[32mINFO    [0m framework:navigation_page.py:101 ------------------------------------------------------------
+[32mINFO    [0m framework:navigation_page.py:102 NAVIGATING TO: Portfolio
+[32mINFO    [0m framework:navigation_page.py:103 ------------------------------------------------------------
+[32mINFO    [0m framework:navigation_page.py:124 Attempting partial match for: Portfolio
+[32mINFO    [0m framework:base_page.py:43 Clicking on element: text=Portfolio
+[1m[31mERROR   [0m framework:navigation_page.py:146 Error navigating to Portfolio: Locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator("text=Portfolio")
+
+[32mINFO    [0m framework:navigation_page.py:166 Returning to home...
+[32mINFO    [0m framework:base_page.py:34 Going back to previous page
+[32mINFO    [0m framework:base_page.py:90 Waiting for page load state: networkidle
+[32mINFO    [0m framework:base_page.py:94 Hard wait for 0.5 seconds
+[32mINFO    [0m framework:navigation_page.py:101 ------------------------------------------------------------
+[32mINFO    [0m framework:navigation_page.py:102 NAVIGATING TO: Contact
+[32mINFO    [0m framework:navigation_page.py:103 ------------------------------------------------------------
+[32mINFO    [0m framework:navigation_page.py:124 Attempting partial match for: Contact
+[32mINFO    [0m framework:base_page.py:43 Clicking on element: text=Contact
+[1m[31mERROR   [0m framework:navigation_page.py:146 Error navigating to Contact: Locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator("text=Contact")
+
+[32mINFO    [0m framework:navigation_page.py:166 Returning to home...
+[32mINFO    [0m framework:base_page.py:34 Going back to previous page
+[32mINFO    [0m framework:base_page.py:90 Waiting for page load state: networkidle
+[32mINFO    [0m framework:base_page.py:94 Hard wait for 0.5 seconds
+[32mINFO    [0m framework:navigation_page.py:171 
+============================================================
+[32mINFO    [0m framework:navigation_page.py:172 NAVIGATION SUMMARY
+[32mINFO    [0m framework:navigation_page.py:173 ============================================================
+[32mINFO    [0m framework:navigation_page.py:176 Total sections: 4
+[32mINFO    [0m framework:navigation_page.py:177 Successful: 0
+[32mINFO    [0m framework:navigation_page.py:178 Failed: 4
+[32mINFO    [0m framework:test_login.py:243 STEP 4: Validating Navigation Results
+[33mWARNING [0m framework:assertions.py:16 Assertion failed: Navigation to 'About Us' should be successful
+[33mWARNING [0m framework:assertions.py:16 Assertion failed: Navigation to 'Services' should be successful
+[33mWARNING [0m framework:assertions.py:16 Assertion failed: Navigation to 'Portfolio' should be successful
+[33mWARNING [0m framework:assertions.py:16 Assertion failed: Navigation to 'Contact' should be successful
+[32mINFO    [0m framework:test_login.py:251 STEP 5: Generating Navigation Report
+[32mINFO    [0m framework:navigation_page.py:184 
+NAVIGATION RESULTS SUMMARY:
+[32mINFO    [0m framework:navigation_page.py:185 ------------------------------------------------------------
+[32mINFO    [0m framework:navigation_page.py:189 1. About Us: ✗ FAILED
+[32mINFO    [0m framework:navigation_page.py:191    Error: Locator.click: Error: strict mode violation: locator("text=About Us") resolved to 4 elements:
+    1) <span>About Us</span> aka get_by_role("link", name="About Us")
+    2) <a href="/about-us">About Us</a> aka locator("#menu-mobile").get_by_text("About Us")
+    3) <span>Learn More About Us</span> aka get_by_role("link", name="Learn more about InheritX")
+    4) <span class="fw-3">About Us</span> aka get_by_role("main").get_by_text("About Us", exact=True)
+
+Call log:
+  - waiting for locator("text=About Us")
+
+[32mINFO    [0m framework:navigation_page.py:189 2. Services: ✗ FAILED
+[32mINFO    [0m framework:navigation_page.py:191    Error: Locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator("text=Services")
+
+[32mINFO    [0m framework:navigation_page.py:189 3. Portfolio: ✗ FAILED
+[32mINFO    [0m framework:navigation_page.py:191    Error: Locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator("text=Portfolio")
+
+[32mINFO    [0m framework:navigation_page.py:189 4. Contact: ✗ FAILED
+[32mINFO    [0m framework:navigation_page.py:191    Error: Locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator("text=Contact")
+
+[32mINFO    [0m framework:test_login.py:259 ✓ Navigation results saved to: /Users/vijender/Downloads/PlaywrightFramework/playwright-framework/reports/navigation_results.json
+[1m[31mERROR   [0m framework:assertions.py:79 
+========== SOFT ASSERTION FAILURES (4) ==========
+[1m[31mERROR   [0m framework:assertions.py:81 1. FAILED: Navigation to 'About Us' should be successful
+[1m[31mERROR   [0m framework:assertions.py:81 2. FAILED: Navigation to 'Services' should be successful
+[1m[31mERROR   [0m framework:assertions.py:81 3. FAILED: Navigation to 'Portfolio' should be successful
+[1m[31mERROR   [0m framework:assertions.py:81 4. FAILED: Navigation to 'Contact' should be successful
+[1m[31mERROR   [0m framework:assertions.py:82 ============================================================
+[1m[31mERROR   [0m framework:test_login.py:267 
+❌ Full Navigation Test FAILED: Navigation test failed
+assert not True
+ +  where True = has_failures()
+ +    where has_failures = <utils.assertions.SoftAssertions object at 0x1047d8910>.has_failures
+
+[32mINFO    [0m framework:base_page.py:144 Screenshot saved: /Users/vijender/Downloads/PlaywrightFramework/playwright-framework/screenshots/navigation_failure_20260407_180358.png
+[32mINFO    [0m framework:test_login.py:34 
+================================================================================
+[32mINFO    [0m framework:test_login.py:35 TEST COMPLETED
+[32mINFO    [0m framework:test_login.py:36 ================================================================================

@@ -1,0 +1,291 @@
+INFO     framework:test_login.py:30 
+================================================================================
+INFO     framework:test_login.py:31 TEST STARTED
+INFO     framework:test_login.py:32 ================================================================================
+INFO     framework:test_login.py:145 
+🗺️  Starting Navigation Structure Test...
+
+INFO     framework:test_login.py:152 STEP 1: Launching Application
+INFO     framework:base_page.py:18 Opening URL: https://www.inheritx.com
+INFO     framework:base_page.py:21 URL loaded successfully. Title: Top AI, Web, and Mobile App Development for Startups & Enterprises | InheritX
+INFO     framework:test_login.py:156 STEP 2: Capturing All Menu Items
+INFO     framework:navigation_page.py:23 ============================================================
+INFO     framework:navigation_page.py:24 CAPTURING MENU ITEMS
+INFO     framework:navigation_page.py:25 ============================================================
+INFO     framework:base_page.py:110 Getting all text contents from: nav a, nav button, header a, .menu a, [class*='navbar'] a
+INFO     framework:navigation_page.py:40 Found 47 menu items
+INFO     framework:navigation_page.py:42   1. About Us
+INFO     framework:navigation_page.py:42   2. Services
+INFO     framework:navigation_page.py:42   3. iPhone App Development
+INFO     framework:navigation_page.py:42   4. Android App Development
+INFO     framework:navigation_page.py:42   5. Kotlin App Development
+INFO     framework:navigation_page.py:42   6. Flutter App Development
+INFO     framework:navigation_page.py:42   7. React Native App Development
+INFO     framework:navigation_page.py:42   8. iPad/Tablet App Development
+INFO     framework:navigation_page.py:42   9. Xamarin App Development
+INFO     framework:navigation_page.py:42   10. Ionic App Development
+INFO     framework:navigation_page.py:42   11. Python Development
+INFO     framework:navigation_page.py:42   12. NextJS Development
+INFO     framework:navigation_page.py:42   13. Laravel Development
+INFO     framework:navigation_page.py:42   14. ReactJS Development
+INFO     framework:navigation_page.py:42   15. Node.js Development
+INFO     framework:navigation_page.py:42   16. PHP Development
+INFO     framework:navigation_page.py:42   17. JAVA Development
+INFO     framework:navigation_page.py:42   18. WordPress Development
+INFO     framework:navigation_page.py:42   19. Magento Development
+INFO     framework:navigation_page.py:42   20. Machine Learning Development
+INFO     framework:navigation_page.py:42   21. AI Agents
+INFO     framework:navigation_page.py:42   22. AI & ML Model Expertise
+INFO     framework:navigation_page.py:42   23. AWS Services
+INFO     framework:navigation_page.py:42   24. Google Cloud Services
+INFO     framework:navigation_page.py:42   25. PWA Development
+INFO     framework:navigation_page.py:42   26. SEO Services
+INFO     framework:navigation_page.py:42   27. IOT Development
+INFO     framework:navigation_page.py:42   28. Hire Experts
+INFO     framework:navigation_page.py:42   29. Hire iPhone Developer
+INFO     framework:navigation_page.py:42   30. Hire Android Developer
+INFO     framework:navigation_page.py:42   31. Hire React Native Developer
+INFO     framework:navigation_page.py:42   32. Hire Flutter Developer
+INFO     framework:navigation_page.py:42   33. Hire Phonegap Developer
+INFO     framework:navigation_page.py:42   34. Hire AngularJS Developer
+INFO     framework:navigation_page.py:42   35. Hire ReactJS Developer
+INFO     framework:navigation_page.py:42   36. Hire Node.js Developer
+INFO     framework:navigation_page.py:42   37. Hire PHP Developer
+INFO     framework:navigation_page.py:42   38. Hire Laravel Developer
+INFO     framework:navigation_page.py:42   39. Hire Python Developer
+INFO     framework:navigation_page.py:42   40. Hire WordPress Developer
+INFO     framework:navigation_page.py:42   41. Hire ASP Developer
+INFO     framework:navigation_page.py:42   42. Portfolio
+INFO     framework:navigation_page.py:42   43. Case Studies
+INFO     framework:navigation_page.py:42   44. Blog
+INFO     framework:navigation_page.py:42   45. Join Our Team
+INFO     framework:navigation_page.py:42   46. Get in Touch
+INFO     framework:navigation_page.py:42   47. Get A Quote
+INFO     framework:assertions.py:58 Assertion passed: Menu items should be captured
+INFO     framework:test_login.py:161 STEP 3: Identifying Dropdown Menus
+INFO     framework:navigation_page.py:52 ------------------------------------------------------------
+INFO     framework:navigation_page.py:53 IDENTIFYING DROPDOWN MENUS
+INFO     framework:navigation_page.py:54 ------------------------------------------------------------
+INFO     framework:base_page.py:116 Found 98 elements matching nav a, nav button, header a, .menu a, [class*='navbar'] a
+INFO     framework:base_page.py:94 Hard wait for 0.5 seconds
+INFO     framework:navigation_page.py:86   - Regular item: About Us
+INFO     framework:base_page.py:94 Hard wait for 0.5 seconds
+INFO     framework:navigation_page.py:86   - Regular item: Services
+INFO     framework:base_page.py:94 Hard wait for 0.5 seconds
+INFO     framework:navigation_page.py:86   - Regular item: iPhone App Development
+INFO     framework:base_page.py:94 Hard wait for 0.5 seconds
+INFO     framework:navigation_page.py:86   - Regular item: Android App Development
+INFO     framework:base_page.py:94 Hard wait for 0.5 seconds
+INFO     framework:navigation_page.py:86   - Regular item: Kotlin App Development
+INFO     framework:base_page.py:94 Hard wait for 0.5 seconds
+INFO     framework:navigation_page.py:86   - Regular item: Flutter App Development
+INFO     framework:base_page.py:94 Hard wait for 0.5 seconds
+INFO     framework:navigation_page.py:86   - Regular item: React Native App Development
+INFO     framework:base_page.py:94 Hard wait for 0.5 seconds
+INFO     framework:navigation_page.py:86   - Regular item: iPad/Tablet App Development
+INFO     framework:base_page.py:94 Hard wait for 0.5 seconds
+INFO     framework:navigation_page.py:86   - Regular item: Xamarin App Development
+INFO     framework:base_page.py:94 Hard wait for 0.5 seconds
+INFO     framework:navigation_page.py:86   - Regular item: Ionic App Development
+INFO     framework:base_page.py:94 Hard wait for 0.5 seconds
+INFO     framework:navigation_page.py:86   - Regular item: Python Development
+INFO     framework:base_page.py:94 Hard wait for 0.5 seconds
+INFO     framework:navigation_page.py:86   - Regular item: NextJS Development
+INFO     framework:base_page.py:94 Hard wait for 0.5 seconds
+INFO     framework:navigation_page.py:86   - Regular item: Laravel Development
+INFO     framework:base_page.py:94 Hard wait for 0.5 seconds
+INFO     framework:navigation_page.py:86   - Regular item: ReactJS Development
+INFO     framework:base_page.py:94 Hard wait for 0.5 seconds
+INFO     framework:navigation_page.py:86   - Regular item: Node.js Development
+INFO     framework:base_page.py:94 Hard wait for 0.5 seconds
+INFO     framework:navigation_page.py:86   - Regular item: PHP Development
+INFO     framework:base_page.py:94 Hard wait for 0.5 seconds
+INFO     framework:navigation_page.py:86   - Regular item: JAVA Development
+INFO     framework:base_page.py:94 Hard wait for 0.5 seconds
+INFO     framework:navigation_page.py:86   - Regular item: WordPress Development
+INFO     framework:base_page.py:94 Hard wait for 0.5 seconds
+INFO     framework:navigation_page.py:86   - Regular item: Magento Development
+INFO     framework:base_page.py:94 Hard wait for 0.5 seconds
+INFO     framework:navigation_page.py:86   - Regular item: Machine Learning Development
+INFO     framework:base_page.py:94 Hard wait for 0.5 seconds
+INFO     framework:navigation_page.py:86   - Regular item: AI Agents
+INFO     framework:base_page.py:94 Hard wait for 0.5 seconds
+INFO     framework:navigation_page.py:86   - Regular item: AI & ML Model Expertise
+INFO     framework:base_page.py:94 Hard wait for 0.5 seconds
+INFO     framework:navigation_page.py:86   - Regular item: AWS Services
+INFO     framework:base_page.py:94 Hard wait for 0.5 seconds
+INFO     framework:navigation_page.py:86   - Regular item: Google Cloud Services
+INFO     framework:base_page.py:94 Hard wait for 0.5 seconds
+INFO     framework:navigation_page.py:86   - Regular item: PWA Development
+INFO     framework:base_page.py:94 Hard wait for 0.5 seconds
+INFO     framework:navigation_page.py:86   - Regular item: SEO Services
+INFO     framework:base_page.py:94 Hard wait for 0.5 seconds
+INFO     framework:navigation_page.py:86   - Regular item: IOT Development
+INFO     framework:base_page.py:94 Hard wait for 0.5 seconds
+INFO     framework:navigation_page.py:86   - Regular item: Hire Experts
+INFO     framework:base_page.py:94 Hard wait for 0.5 seconds
+INFO     framework:navigation_page.py:86   - Regular item: Hire iPhone Developer
+INFO     framework:base_page.py:94 Hard wait for 0.5 seconds
+INFO     framework:navigation_page.py:86   - Regular item: Hire Android Developer
+INFO     framework:base_page.py:94 Hard wait for 0.5 seconds
+INFO     framework:navigation_page.py:86   - Regular item: Hire React Native Developer
+INFO     framework:base_page.py:94 Hard wait for 0.5 seconds
+INFO     framework:navigation_page.py:86   - Regular item: Hire Flutter Developer
+INFO     framework:base_page.py:94 Hard wait for 0.5 seconds
+INFO     framework:navigation_page.py:86   - Regular item: Hire Phonegap Developer
+INFO     framework:base_page.py:94 Hard wait for 0.5 seconds
+INFO     framework:navigation_page.py:86   - Regular item: Hire AngularJS Developer
+INFO     framework:base_page.py:94 Hard wait for 0.5 seconds
+INFO     framework:navigation_page.py:86   - Regular item: Hire ReactJS Developer
+INFO     framework:base_page.py:94 Hard wait for 0.5 seconds
+INFO     framework:navigation_page.py:86   - Regular item: Hire Node.js Developer
+INFO     framework:base_page.py:94 Hard wait for 0.5 seconds
+INFO     framework:navigation_page.py:86   - Regular item: Hire PHP Developer
+INFO     framework:base_page.py:94 Hard wait for 0.5 seconds
+INFO     framework:navigation_page.py:86   - Regular item: Hire Laravel Developer
+INFO     framework:base_page.py:94 Hard wait for 0.5 seconds
+INFO     framework:navigation_page.py:86   - Regular item: Hire Python Developer
+INFO     framework:base_page.py:94 Hard wait for 0.5 seconds
+INFO     framework:navigation_page.py:86   - Regular item: Hire WordPress Developer
+INFO     framework:base_page.py:94 Hard wait for 0.5 seconds
+INFO     framework:navigation_page.py:86   - Regular item: Hire ASP Developer
+INFO     framework:base_page.py:94 Hard wait for 0.5 seconds
+INFO     framework:navigation_page.py:86   - Regular item: Portfolio
+INFO     framework:base_page.py:94 Hard wait for 0.5 seconds
+INFO     framework:navigation_page.py:86   - Regular item: Case Studies
+INFO     framework:base_page.py:94 Hard wait for 0.5 seconds
+INFO     framework:navigation_page.py:86   - Regular item: Blog
+INFO     framework:base_page.py:94 Hard wait for 0.5 seconds
+INFO     framework:navigation_page.py:86   - Regular item: Join Our Team
+INFO     framework:base_page.py:94 Hard wait for 0.5 seconds
+INFO     framework:navigation_page.py:86   - Regular item: Get in Touch
+INFO     framework:base_page.py:94 Hard wait for 0.5 seconds
+INFO     framework:navigation_page.py:86   - Regular item: Get A Quote
+INFO     framework:navigation_page.py:92 Total dropdown menus: 0
+INFO     framework:test_login.py:163 Found 0 dropdown menu(s)
+INFO     framework:test_login.py:166 STEP 4: Validating Navigation Structure
+INFO     framework:navigation_page.py:199 
+VALIDATING NAVIGATION STRUCTURE:
+INFO     framework:navigation_page.py:200 ------------------------------------------------------------
+INFO     framework:base_page.py:116 Found 98 elements matching nav a, nav button, header a, .menu a, [class*='navbar'] a
+INFO     framework:navigation_page.py:52 ------------------------------------------------------------
+INFO     framework:navigation_page.py:53 IDENTIFYING DROPDOWN MENUS
+INFO     framework:navigation_page.py:54 ------------------------------------------------------------
+INFO     framework:base_page.py:116 Found 98 elements matching nav a, nav button, header a, .menu a, [class*='navbar'] a
+INFO     framework:base_page.py:94 Hard wait for 0.5 seconds
+INFO     framework:navigation_page.py:86   - Regular item: About Us
+INFO     framework:base_page.py:94 Hard wait for 0.5 seconds
+INFO     framework:navigation_page.py:86   - Regular item: Services
+INFO     framework:base_page.py:94 Hard wait for 0.5 seconds
+INFO     framework:navigation_page.py:86   - Regular item: iPhone App Development
+INFO     framework:base_page.py:94 Hard wait for 0.5 seconds
+INFO     framework:navigation_page.py:86   - Regular item: Android App Development
+INFO     framework:base_page.py:94 Hard wait for 0.5 seconds
+INFO     framework:navigation_page.py:86   - Regular item: Kotlin App Development
+INFO     framework:base_page.py:94 Hard wait for 0.5 seconds
+INFO     framework:navigation_page.py:86   - Regular item: Flutter App Development
+INFO     framework:base_page.py:94 Hard wait for 0.5 seconds
+INFO     framework:navigation_page.py:86   - Regular item: React Native App Development
+INFO     framework:base_page.py:94 Hard wait for 0.5 seconds
+INFO     framework:navigation_page.py:86   - Regular item: iPad/Tablet App Development
+INFO     framework:base_page.py:94 Hard wait for 0.5 seconds
+INFO     framework:navigation_page.py:86   - Regular item: Xamarin App Development
+INFO     framework:base_page.py:94 Hard wait for 0.5 seconds
+INFO     framework:navigation_page.py:86   - Regular item: Ionic App Development
+INFO     framework:base_page.py:94 Hard wait for 0.5 seconds
+INFO     framework:navigation_page.py:86   - Regular item: Python Development
+INFO     framework:base_page.py:94 Hard wait for 0.5 seconds
+INFO     framework:navigation_page.py:86   - Regular item: NextJS Development
+INFO     framework:base_page.py:94 Hard wait for 0.5 seconds
+INFO     framework:navigation_page.py:86   - Regular item: Laravel Development
+INFO     framework:base_page.py:94 Hard wait for 0.5 seconds
+INFO     framework:navigation_page.py:86   - Regular item: ReactJS Development
+INFO     framework:base_page.py:94 Hard wait for 0.5 seconds
+INFO     framework:navigation_page.py:86   - Regular item: Node.js Development
+INFO     framework:base_page.py:94 Hard wait for 0.5 seconds
+INFO     framework:navigation_page.py:86   - Regular item: PHP Development
+INFO     framework:base_page.py:94 Hard wait for 0.5 seconds
+INFO     framework:navigation_page.py:86   - Regular item: JAVA Development
+INFO     framework:base_page.py:94 Hard wait for 0.5 seconds
+INFO     framework:navigation_page.py:86   - Regular item: WordPress Development
+INFO     framework:base_page.py:94 Hard wait for 0.5 seconds
+INFO     framework:navigation_page.py:86   - Regular item: Magento Development
+INFO     framework:base_page.py:94 Hard wait for 0.5 seconds
+INFO     framework:navigation_page.py:86   - Regular item: Machine Learning Development
+INFO     framework:base_page.py:94 Hard wait for 0.5 seconds
+INFO     framework:navigation_page.py:86   - Regular item: AI Agents
+INFO     framework:base_page.py:94 Hard wait for 0.5 seconds
+INFO     framework:navigation_page.py:86   - Regular item: AI & ML Model Expertise
+INFO     framework:base_page.py:94 Hard wait for 0.5 seconds
+INFO     framework:navigation_page.py:86   - Regular item: AWS Services
+INFO     framework:base_page.py:94 Hard wait for 0.5 seconds
+INFO     framework:navigation_page.py:86   - Regular item: Google Cloud Services
+INFO     framework:base_page.py:94 Hard wait for 0.5 seconds
+INFO     framework:navigation_page.py:86   - Regular item: PWA Development
+INFO     framework:base_page.py:94 Hard wait for 0.5 seconds
+INFO     framework:navigation_page.py:86   - Regular item: SEO Services
+INFO     framework:base_page.py:94 Hard wait for 0.5 seconds
+INFO     framework:navigation_page.py:86   - Regular item: IOT Development
+INFO     framework:base_page.py:94 Hard wait for 0.5 seconds
+INFO     framework:navigation_page.py:86   - Regular item: Hire Experts
+INFO     framework:base_page.py:94 Hard wait for 0.5 seconds
+INFO     framework:navigation_page.py:86   - Regular item: Hire iPhone Developer
+INFO     framework:base_page.py:94 Hard wait for 0.5 seconds
+INFO     framework:navigation_page.py:86   - Regular item: Hire Android Developer
+INFO     framework:base_page.py:94 Hard wait for 0.5 seconds
+INFO     framework:navigation_page.py:86   - Regular item: Hire React Native Developer
+INFO     framework:base_page.py:94 Hard wait for 0.5 seconds
+INFO     framework:navigation_page.py:86   - Regular item: Hire Flutter Developer
+INFO     framework:base_page.py:94 Hard wait for 0.5 seconds
+INFO     framework:navigation_page.py:86   - Regular item: Hire Phonegap Developer
+INFO     framework:base_page.py:94 Hard wait for 0.5 seconds
+INFO     framework:navigation_page.py:86   - Regular item: Hire AngularJS Developer
+INFO     framework:base_page.py:94 Hard wait for 0.5 seconds
+INFO     framework:navigation_page.py:86   - Regular item: Hire ReactJS Developer
+INFO     framework:base_page.py:94 Hard wait for 0.5 seconds
+INFO     framework:navigation_page.py:86   - Regular item: Hire Node.js Developer
+INFO     framework:base_page.py:94 Hard wait for 0.5 seconds
+INFO     framework:navigation_page.py:86   - Regular item: Hire PHP Developer
+INFO     framework:base_page.py:94 Hard wait for 0.5 seconds
+INFO     framework:navigation_page.py:86   - Regular item: Hire Laravel Developer
+INFO     framework:base_page.py:94 Hard wait for 0.5 seconds
+INFO     framework:navigation_page.py:86   - Regular item: Hire Python Developer
+INFO     framework:base_page.py:94 Hard wait for 0.5 seconds
+INFO     framework:navigation_page.py:86   - Regular item: Hire WordPress Developer
+INFO     framework:base_page.py:94 Hard wait for 0.5 seconds
+INFO     framework:navigation_page.py:86   - Regular item: Hire ASP Developer
+INFO     framework:base_page.py:94 Hard wait for 0.5 seconds
+INFO     framework:navigation_page.py:86   - Regular item: Portfolio
+INFO     framework:base_page.py:94 Hard wait for 0.5 seconds
+INFO     framework:navigation_page.py:86   - Regular item: Case Studies
+INFO     framework:base_page.py:94 Hard wait for 0.5 seconds
+INFO     framework:navigation_page.py:86   - Regular item: Blog
+INFO     framework:base_page.py:94 Hard wait for 0.5 seconds
+INFO     framework:navigation_page.py:86   - Regular item: Join Our Team
+INFO     framework:base_page.py:94 Hard wait for 0.5 seconds
+INFO     framework:navigation_page.py:86   - Regular item: Get in Touch
+INFO     framework:base_page.py:94 Hard wait for 0.5 seconds
+INFO     framework:navigation_page.py:86   - Regular item: Get A Quote
+INFO     framework:navigation_page.py:92 Total dropdown menus: 0
+INFO     framework:navigation_page.py:209 Navigation container exists: False
+INFO     framework:navigation_page.py:210 Menu items: 98
+INFO     framework:navigation_page.py:211 Dropdowns: 0
+INFO     framework:navigation_page.py:212 All sections accessible: True
+WARNING  framework:assertions.py:16 Assertion failed: Navigation container should exist
+INFO     framework:assertions.py:18 Assertion passed: Should have menu items
+INFO     framework:test_login.py:188 ✓ Navigation structure saved to: /Users/vijender/Downloads/PlaywrightFramework/playwright-framework/reports/navigation_structure.json
+ERROR    framework:assertions.py:79 
+========== SOFT ASSERTION FAILURES (1) ==========
+ERROR    framework:assertions.py:81 1. FAILED: Navigation container should exist
+ERROR    framework:assertions.py:82 ============================================================
+ERROR    framework:test_login.py:196 
+❌ Navigation Structure Test FAILED: Navigation validation failed
+assert not True
+ +  where True = has_failures()
+ +    where has_failures = <utils.assertions.SoftAssertions object at 0x1070a1160>.has_failures
+
+INFO     framework:base_page.py:144 Screenshot saved: /Users/vijender/Downloads/PlaywrightFramework/playwright-framework/screenshots/navigation_test_failure_20260407_174524.png
+INFO     framework:test_login.py:34 
+================================================================================
+INFO     framework:test_login.py:35 TEST COMPLETED
+INFO     framework:test_login.py:36 ================================================================================
